@@ -61,7 +61,7 @@ class Saving(unittest.TestCase):
     def setUpClass(cls):
         cls.folder = Path(tempfile.mkdtemp())
         cls.home = cls.folder / "app-anatomy"
-        shutil.copytree(HOME, cls.home, ignore=shutil.ignore_patterns(".local", "out", "apps", "scans", "known.json", "*.app", "__pycache__"))
+        shutil.copytree(HOME, cls.home, ignore=shutil.ignore_patterns(".git", ".local", "out", "apps", "scans", "known.json", "*.app", "__pycache__"))
         (cls.home / "data/apps").mkdir()
         app = cls.folder / "my-app"
         app.mkdir()

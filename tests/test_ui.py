@@ -24,7 +24,7 @@ class Page(unittest.TestCase):
         cls.folder = tempfile.TemporaryDirectory()
         cls.top = Path(cls.folder.name).resolve()
         cls.home = cls.top / "app-anatomy"
-        shutil.copytree(HOME, cls.home, ignore=shutil.ignore_patterns(".local", "out", "apps", "scans", "known.json", "*.app", "__pycache__"))
+        shutil.copytree(HOME, cls.home, ignore=shutil.ignore_patterns(".git", ".local", "out", "apps", "scans", "known.json", "*.app", "__pycache__"))
         (cls.home / "data/apps").mkdir()
         for name, files in {"my-app": {"package.json": '{"version": "1.4.0", "dependencies": {"react": "19.0.0", "zzz-unknown": "1.0.0"}}', "main.js": "1"}, "empty": {"a.txt": ""}}.items():
             (cls.top / name).mkdir()
