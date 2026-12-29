@@ -26,9 +26,9 @@ What happens each time:
 
 | System | Start |
 |---|---|
-| macOS | Double click `App Anatomy` in this folder |
-| Windows | Double click `App Anatomy.pyw` in the folder `Windows and Linux` |
-| Linux | Right click `App Anatomy.sh` in the folder `Windows and Linux`, "Run as a program" |
+| macOS | Double click `App Anatomy` in the folder `Start` |
+| Windows | Double click `App Anatomy.pyw` in the folder `Start` |
+| Linux | Right click `App Anatomy.sh` in the folder `Start`, "Run as a program" |
 | Any | `python3 app-anatomy.py ui` |
 
 A page opens in the browser: add an app by choosing its folder, open its page, save it as an HTML file or a picture, update it, or hide the app names. "Quit" ends it; without an open page it ends by itself after an hour. The starters have to stay where they are.
@@ -133,8 +133,7 @@ Copy `out/apps/embed/app-anatomy.css` and `app-anatomy.js` to the site and load 
 ## Where things are
 
 ```
-App Anatomy.app      start on macOS
-Windows and Linux/   start on Windows and Linux
+Start/               start with a double click, on macOS, Windows and Linux
 app-anatomy.py       start with commands, the one way into the program
 settings.json        languages, copyright name, look of the website part
 data/                what it knows
