@@ -201,3 +201,7 @@ Licenses come from the package files, or from copies on this computer, or from `
 - It does not look up security holes. `find` answers which apps are affected once you know the library.
 
 Tests: `python3 -m unittest discover tests`
+
+## License
+
+[MIT](LICENSE)
