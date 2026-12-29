@@ -1,0 +1,323 @@
+# One line per library, for all apps. "*" in a package stands for anything.
+# After the texts there may be: language=..., url=https://..., license_group=...
+id | name | function | packages | en | de
+
+# interface
+egui | eframe / egui | interface | cargo:eframe cargo:egui cargo:egui-winit | Window, controls and drawing of the interface | Fenster, Bedienelemente und Zeichnen der Oberfläche
+glutin | glutin | interface | cargo:glutin cargo:glutin-winit | Drawing with OpenGL | Zeichnen mit OpenGL
+rfd | rfd | interface | cargo:rfd | The system's own file dialogs | Dateidialoge des Systems
+raw-window-handle | raw-window-handle | interface | cargo:raw-window-handle | Tells a system dialog which window it belongs to | Sagt einem Systemdialog, zu welchem Fenster er gehört
+tauri | Tauri | interface | cargo:tauri npm:@tauri-apps/api | App window that shows a web interface, tray icon, link to the Rust part | App-Fenster mit Web-Oberfläche, Symbol in der Leiste, Verbindung zum Rust-Teil | language=rust
+tauri-dialog | tauri-plugin-dialog | interface | cargo:tauri-plugin-dialog npm:@tauri-apps/plugin-dialog | Dialogs for opening and saving | Dialoge zum Öffnen und Speichern | language=rust
+react | React | interface | npm:react npm:react-dom | Builds the interface | Baut die Oberfläche auf
+i18next | i18next | interface | npm:i18next npm:react-i18next | Texts in several languages | Texte in mehreren Sprachen
+androidx-ui | AndroidX user interface | interface | gradle:androidx.activity:activity-compose gradle:androidx.appcompat:appcompat gradle:androidx.cardview:cardview gradle:androidx.constraintlayout:constraintlayout gradle:androidx.core:core-ktx gradle:androidx.fragment:fragment-ktx gradle:androidx.lifecycle:lifecycle-livedata-ktx gradle:androidx.lifecycle:lifecycle-viewmodel-ktx gradle:androidx.localbroadcastmanager:localbroadcastmanager gradle:androidx.preference:preference gradle:androidx.recyclerview:recyclerview gradle:androidx.swiperefreshlayout:swiperefreshlayout gradle:androidx.viewpager2:viewpager2 gradle:org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose gradle:org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-navigation3 gradle:org.jetbrains.androidx.navigation3:navigation3-ui | Basic parts of Android screens | Grundbausteine für Android-Bildschirme
+androidx-web | AndroidX Browser and WebKit | interface | gradle:androidx.browser:browser gradle:androidx.webkit:webkit | Shows web pages | Zeigt Webseiten an
+filepicker-android | NoNonsense-FilePicker | interface | gradle:com.github.TeamNewPipe:NoNonsense-FilePicker | Picks files and folders | Wählt Dateien und Ordner aus
+groupie | Groupie | interface | gradle:com.github.lisawray.groupie:groupie gradle:com.github.lisawray.groupie:groupie-viewbinding | Long lists with several kinds of entries | Lange Listen mit verschiedenen Einträgen
+material-android | Material Components | interface | gradle:com.google.android.material:material | Buttons, menus and dialogs in Material Design | Schaltflächen, Menüs und Dialoge im Material Design
+markwon | Markwon | interface | gradle:io.noties.markwon:core gradle:io.noties.markwon:linkify | Shows Markdown text | Zeigt Markdown-Text an
+compose | Compose | interface | gradle:org.jetbrains.compose gradle:org.jetbrains.compose.components:components-resources gradle:org.jetbrains.compose.foundation:foundation gradle:org.jetbrains.compose.material3:material3 gradle:org.jetbrains.compose.runtime:runtime gradle:org.jetbrains.compose.ui:ui gradle:org.jetbrains.compose.ui:ui-tooling-preview | User interface | Oberfläche
+prettytime | PrettyTime | interface | gradle:org.ocpsoft.prettytime:prettytime | Times such as "5 minutes ago" | Zeitangaben wie „vor 5 Minuten“
+gtk | GTK | interface | cargo:gtk | Windows and menus on Linux | Fenster und Menüs unter Linux
+qrcode-rust | qrcode-generator | interface | cargo:qrcode-generator | Creates QR codes | Erstellt QR-Codes
+sciter | Sciter | interface | cargo:sciter-rs | Older user interface | Ältere Oberfläche
+softbuffer | softbuffer and tiny-skia | interface | cargo:softbuffer cargo:tiny-skia cargo:fontdb cargo:ttf-parser | Draws directly on the screen | Zeichnet direkt auf den Bildschirm
+tao | tao and winit | interface | cargo:tao cargo:winit cargo:tray-icon | Windows and tray icon | Fenster und Symbol in der Leiste
+flutter-text | Flutter text | interface | pub:auto_size_text pub:auto_size_text_field pub:extended_text | Shows and fits text | Zeigt Text an und passt ihn ein
+flutter-widgets | Flutter controls | interface | pub:back_button_interceptor pub:bot_toast pub:contextmenu pub:debounce_throttle pub:draggable_float_widget pub:dropdown_button2 pub:dynamic_layouts pub:flex_color_picker pub:flutter_breadcrumb pub:flutter_keyboard_visibility pub:password_strength pub:percent_indicator pub:pull_down_button pub:scroll_pos pub:settings_ui pub:toggle_switch pub:visibility_detector | Menus, switches, colors and other controls | Menüs, Schalter, Farben und andere Bedienelemente
+dash-chat | dash_chat_2 | interface | pub:dash_chat_2 | Chat view | Chat-Ansicht
+flutter-files | Flutter file pickers | interface | pub:file_picker pub:image_picker | Picks files and pictures | Wählt Dateien und Bilder aus
+flutter-qr | QR codes in Flutter | interface | pub:qr_code_scanner pub:qr_flutter pub:zxing2 | Reads and shows QR codes | Liest und zeigt QR-Codes
+xterm-dart | xterm | interface | pub:xterm | Terminal view | Terminal-Ansicht
+angular | Angular | interface | npm:@angular/cdk npm:@angular/common npm:@angular/compiler npm:@angular/core npm:@angular/forms npm:@angular/localize npm:@angular/platform-browser npm:@angular/router | User interface in the browser | Oberfläche im Browser
+bootstrap | Bootstrap | interface | npm:@ng-bootstrap/ng-bootstrap npm:@popperjs/core npm:bootstrap | Look and controls | Aussehen und Bedienelemente
+angular-widgets | Angular controls | interface | npm:@ng-select/ng-select npm:@ngneat/dirty-check-forms npm:ngx-color npm:ngx-ui-tour-ng-bootstrap | Selection, colors, tour and unsaved forms | Auswahl, Farben, Rundgang und ungespeicherte Formulare
+marked | marked | interface | npm:marked | Shows Markdown text | Zeigt Markdown-Text an
+mustache | GRMustache.swift | interface | swift:grmustache.swift | Fills text templates | Füllt Textvorlagen
+
+# media
+image | image | media | cargo:image | Reads JPEG, PNG, GIF, TIFF, WebP and more | Liest JPEG, PNG, GIF, TIFF, WebP und mehr
+jpeg2k | jpeg2k | media | cargo:jpeg2k | Reads JPEG 2000 | Liest JPEG 2000
+psd | psd | media | cargo:psd | Reads Photoshop files | Liest Photoshop-Dateien
+pcx | pcx | media | cargo:pcx | Reads PCX files | Liest PCX-Dateien
+moxcms | moxcms | media | cargo:moxcms | Color profiles | Farbprofile
+lofty | lofty | media | cargo:lofty | Reads tags and covers from audio files | Liest Tags und Cover aus Musikdateien
+androidx-media | AndroidX Media | media | gradle:androidx.media:media | Playback controls of the system | Wiedergabe-Steuerung des Systems
+androidsvg | AndroidSVG | media | gradle:com.caverock:androidsvg-aar | Shows SVG pictures | Zeigt SVG-Bilder an
+exoplayer | ExoPlayer | media | gradle:com.google.android.exoplayer:exoplayer-core gradle:com.google.android.exoplayer:exoplayer-dash gradle:com.google.android.exoplayer:exoplayer-database gradle:com.google.android.exoplayer:exoplayer-datasource gradle:com.google.android.exoplayer:exoplayer-hls gradle:com.google.android.exoplayer:exoplayer-smoothstreaming gradle:com.google.android.exoplayer:exoplayer-ui gradle:com.google.android.exoplayer:extension-mediasession | Plays video and sound | Spielt Video und Ton ab
+coil | Coil | media | gradle:io.coil-kt.coil3:coil-compose gradle:io.coil-kt.coil3:coil-network-okhttp | Loads and shows pictures | Lädt und zeigt Bilder
+cpal | cpal and audio helpers | media | cargo:cpal cargo:dasp cargo:fon cargo:ringbuf cargo:rubato cargo:samplerate cargo:libsamplerate-sys | Records and plays sound | Nimmt Ton auf und spielt ihn ab
+pulseaudio | PulseAudio | media | cargo:libpulse-binding cargo:libpulse-simple-binding cargo:rust-pulsectl | Sound on Linux | Ton unter Linux
+magnum-opus | Opus for Rust | media | cargo:magnum-opus | Compresses speech and sound | Komprimiert Sprache und Ton
+hwcodec | hwcodec | media | cargo:hwcodec | Video with the graphics card | Video über die Grafikkarte
+gstreamer | GStreamer | media | cargo:gstreamer cargo:gstreamer-app cargo:gstreamer-video | Records the screen on Linux | Nimmt den Bildschirm unter Linux auf
+nokhwa | nokhwa | media | cargo:nokhwa | Pictures from the camera | Bilder von der Kamera
+webm | webm | media | cargo:webm cargo:hound cargo:repng | Writes video recordings | Schreibt Videoaufnahmen
+flutter-textures | Flutter textures | media | pub:flutter_gpu_texture_renderer pub:texture_rgba_renderer | Shows the remote picture | Zeigt das entfernte Bild
+flutter-svg | flutter_svg | media | pub:flutter_svg pub:image | Shows SVG pictures | Zeigt SVG-Bilder an
+pdfjs | PDF.js | media | npm:pdfjs-dist | Shows PDF files | Zeigt PDF-Dateien an
+utif | UTIF | media | npm:utif | Shows TIFF pictures | Zeigt TIFF-Bilder an
+ocrmypdf | OCRmyPDF | media | pypi:ocrmypdf | Makes scans searchable | Macht Scans durchsuchbar
+pikepdf | pikepdf and pdf2image | media | pypi:pikepdf pypi:pdf2image | Reads and changes PDF files | Liest und ändert PDF-Dateien
+zxing-cpp | zxing-cpp | media | pypi:zxing-cpp | Reads barcodes | Liest Strichcodes
+
+# data
+serde | serde, serde_json | data | cargo:serde cargo:serde_json | Saves and reads data as JSON | Speichert und liest Daten als JSON
+quick-xml | quick-xml | data | cargo:quick-xml | Reads and writes XML | Liest und schreibt XML
+kamadak-exif | kamadak-exif | data | cargo:kamadak-exif | Reads camera data (EXIF) from photos | Liest Kameradaten (EXIF) aus Fotos
+flate2 | flate2 | data | cargo:flate2 | Compresses and unpacks data | Packt und entpackt Daten
+rusqlite | rusqlite (SQLite) | data | cargo:rusqlite | Database in a single file, with SQLite built in | Datenbank in einer Datei, mit eingebautem SQLite
+sha2 | sha2 | data | cargo:sha2 | Fingerprints of files (SHA-2) | Fingerabdrücke von Dateien (SHA-2)
+uuid | uuid | data | cargo:uuid | Creates unique ids | Erzeugt eindeutige Kennungen
+room | Room and SQLite | data | gradle:androidx.room3 gradle:androidx.room3:room3-compiler gradle:androidx.room3:room3-runtime gradle:androidx.room3:room3-rxjava3 gradle:androidx.room3:room3-testing gradle:androidx.sqlite:sqlite-bundled | Local database | Lokale Datenbank
+nanojson | nanojson | data | gradle:com.github.TeamNewPipe:nanojson | Reads and writes JSON | Liest und schreibt JSON
+multiplatform-settings | Multiplatform Settings | data | gradle:com.russhwolf:multiplatform-settings | Stores settings | Speichert Einstellungen
+jsoup | jsoup | data | gradle:org.jsoup:jsoup | Reads web pages | Liest Webseiten
+protobuf | Protocol Buffers | data | gradle:com.google.protobuf gradle:com.google.protobuf:protobuf-javalite cargo:protobuf cargo:protobuf-codegen | Compact data format | Kompaktes Datenformat
+brotli | Brotli | data | cargo:brotli pypi:brotli | Compresses data | Komprimiert Daten
+zstd | Zstandard | data | cargo:zstd | Compresses data | Komprimiert Daten
+bytes-rust | Basic data types | data | cargo:bytemuck cargo:bytes cargo:percent-encoding cargo:unicode-segmentation cargo:utf16string cargo:xxhash-rust cargo:md5 cargo:serde_derive cargo:serde_repr cargo:url cargo:cfg-if cargo:include_dir cargo:hex | Handles bytes and text | Verarbeitet Bytes und Text
+chrono | chrono | data | cargo:chrono cargo:filetime | Date and time | Datum und Uhrzeit
+rand | rand | data | cargo:rand | Random numbers | Zufallszahlen
+dart-data | Dart data helpers | data | pub:intl pub:tuple pub:uuid pub:vector_math | Numbers, dates and ids | Zahlen, Datum und Kennungen
+sqflite | sqflite | data | pub:sqflite | Local database | Lokale Datenbank
+js-helpers | JavaScript helpers | data | npm:lodash-es npm:mime-names npm:normalize-diacritics npm:tslib npm:uuid | Lists, text, ids and file types | Listen, Text, Kennungen und Dateitypen
+redis-py | redis | data | pypi:redis | Connection to the Redis store | Verbindung zum Redis-Speicher
+python-db | Database drivers | data | pypi:mysqlclient pypi:psycopg pypi:psycopg-c pypi:psycopg-pool | Connection to PostgreSQL and MySQL | Verbindung zu PostgreSQL und MySQL
+python-text | Python text and dates | data | pypi:babel pypi:dateparser pypi:humanize pypi:langdetect pypi:python-dateutil pypi:rapidfuzz pypi:regex pypi:ijson pypi:jinja2 pypi:lxml pypi:turbohtml | Dates, languages, numbers and text | Datum, Sprachen, Zahlen und Text
+tantivy | Tantivy | data | pypi:tantivy pypi:whoosh-compat | Full-text search | Volltextsuche
+sqlite-vec | sqlite-vec | data | pypi:sqlite-vec | Search by meaning in SQLite | Suche nach Bedeutung in SQLite
+
+# system
+windows | windows | system | cargo:windows | Access to functions of Windows | Zugriff auf Funktionen von Windows
+objc2 | objc2 | system | cargo:objc2 cargo:block2 cargo:objc2-foundation cargo:objc2-app-kit cargo:objc2-core-foundation cargo:objc2-core-graphics cargo:objc2-image-io cargo:objc2-uniform-type-identifiers | Access to functions of macOS | Zugriff auf Funktionen von macOS
+rustix | rustix | system | cargo:rustix | Files and rights on macOS and Linux | Dateien und Rechte unter macOS und Linux
+libc | libc | system | cargo:libc | Basic functions of macOS and Linux | Grundfunktionen von macOS und Linux
+libloading | libloading | system | cargo:libloading | Loads native libraries while the app runs | Lädt native Bibliotheken, während die App läuft
+x11rb | x11rb | system | cargo:x11rb | Talks to the X11 display system | Spricht mit dem Anzeigesystem X11
+webbrowser | webbrowser | system | cargo:webbrowser | Opens a link in the browser | Öffnet einen Link im Browser
+souvlaki | souvlaki | system | cargo:souvlaki | Media keys and the system's small player | Medientasten und die kleine Mediensteuerung des Systems
+notify | notify | system | cargo:notify | Notices when files change | Bemerkt, wenn sich Dateien ändern
+walkdir | walkdir | system | cargo:walkdir | Goes through folders | Durchläuft Ordner
+tauri-single-instance | tauri-plugin-single-instance | system | cargo:tauri-plugin-single-instance | Keeps the app from running twice | Verhindert, dass die App doppelt läuft
+tauri-global-shortcut | tauri-plugin-global-shortcut | system | cargo:tauri-plugin-global-shortcut | Shortcuts that work in other programs too | Tastenkürzel, die auch in anderen Programmen wirken
+androidx-documentfile | AndroidX DocumentFile | system | gradle:androidx.documentfile:documentfile | Access to files the user picked | Zugriff auf ausgewählte Dateien
+workmanager | WorkManager | system | gradle:androidx.work:work-runtime gradle:androidx.work:work-rxjava3 | Work in the background | Arbeiten im Hintergrund
+acra | ACRA | system | gradle:ch.acra:acra-core | Reports crashes | Meldet Abstürze
+kermit | Kermit | system | gradle:co.touchlab:kermit | Log messages | Protokollmeldungen
+desugar | Android desugaring | system | gradle:com.android.tools:desugar_jdk_libs gradle:com.android.tools:desugar_jdk_libs_nio | Newer Java functions on old Android versions | Neuere Java-Funktionen auf alten Android-Versionen
+android-state | Android-State and Bridge | system | gradle:com.evernote:android-state gradle:com.evernote:android-state-processor gradle:com.github.livefront:bridge | Keeps the state of a screen | Merkt sich den Zustand eines Bildschirms
+xxpermissions | XXPermissions | system | gradle:com.github.getActivity:XXPermissions | Asks for permissions | Fragt Berechtigungen ab
+rxjava | RxJava | system | gradle:io.reactivex.rxjava3:rxandroid gradle:io.reactivex.rxjava3:rxjava gradle:com.jakewharton.rxbinding4:rxbinding | Several tasks at the same time | Mehrere Aufgaben gleichzeitig
+process-phoenix | ProcessPhoenix | system | gradle:com.jakewharton:process-phoenix | Restarts the app | Startet die App neu
+koin | Koin | system | gradle:io.insert-koin.compiler.plugin gradle:io.insert-koin:koin-annotations gradle:io.insert-koin:koin-compose-navigation3 gradle:io.insert-koin:koin-compose-viewmodel | Connects the parts of the app | Verbindet die Teile der App
+kotlin-stdlib | Kotlin libraries | system | gradle:org.jetbrains.kotlin:kotlin-stdlib gradle:org.jetbrains.kotlinx:kotlinx-coroutines-rx3 gradle:org.jetbrains.kotlinx:kotlinx-coroutines-swing gradle:org.jetbrains.kotlinx:kotlinx-serialization-json | Basic functions, parallel tasks and data formats | Grundfunktionen, parallele Aufgaben und Datenformate
+android-rust | Android for Rust | system | cargo:android-wakelock cargo:android_logger cargo:jni cargo:ndk cargo:ndk-context | Access to Android functions | Zugriff auf Android-Funktionen
+anyhow | anyhow and thiserror | system | cargo:anyhow cargo:thiserror cargo:errno cargo:backtrace | Error handling | Fehlerbehandlung
+clipboard-rust | Clipboard | system | cargo:arboard cargo:clipboard-master cargo:x11-clipboard | Copy and paste | Kopieren und Einfügen
+tokio | Tokio | system | cargo:tokio cargo:async-process cargo:async-trait cargo:crossbeam-queue cargo:dashmap cargo:parking_lot cargo:once_cell cargo:lazy_static cargo:num_cpus cargo:parity-tokio-ipc | Many tasks at the same time | Viele Aufgaben gleichzeitig
+apple-rust | macOS for Rust | system | cargo:block cargo:cacao cargo:cocoa cargo:core-foundation cargo:core-graphics cargo:dispatch cargo:foreign-types cargo:fruitbasket cargo:fsevent cargo:objc cargo:objc_id cargo:osascript cargo:piet cargo:piet-coregraphics | Access to macOS functions | Zugriff auf macOS-Funktionen
+dbus | D-Bus | system | cargo:dbus cargo:dbus-crossroads cargo:zbus | Talks to other programs on Linux | Spricht unter Linux mit anderen Programmen
+linux-desktop | X11 and Wayland | system | cargo:drm cargo:evdev cargo:smithay-client-toolkit cargo:wayland-client cargo:wayland-protocols cargo:wayland-protocols-wlr cargo:xkbcommon-dl | Windows and input on Linux | Fenster und Eingaben unter Linux
+input-rust | Keyboard and mouse | system | cargo:rdev cargo:tfc | Reads and creates keyboard and mouse input | Liest und erzeugt Tastatur- und Mauseingaben
+fuse | FUSE | system | cargo:fuser cargo:xattr | Provides files as a drive | Stellt Dateien als Laufwerk bereit
+ctrlc | System helpers | system | cargo:ctrlc cargo:dirs cargo:nix cargo:shutdown_hooks cargo:system_shutdown cargo:sys-locale cargo:users cargo:keepawake cargo:terminfo cargo:termios cargo:wallpaper | Users, language, shutdown and similar | Benutzer, Sprache, Herunterfahren und Ähnliches
+terminal-rust | portable-pty | system | cargo:portable-pty | Runs a terminal | Führt ein Terminal aus
+flutter-rust-bridge | flutter_rust_bridge | system | cargo:flutter_rust_bridge pub:flutter_rust_bridge | Connects Flutter and Rust | Verbindet Flutter und Rust
+windows-rust | Windows helpers for Rust | system | cargo:impersonate_system cargo:native-windows-gui cargo:tauri-winrt-notification cargo:winapi cargo:windows-service cargo:windows-strings cargo:winreg | Access to Windows functions | Zugriff auf Windows-Funktionen
+rust-logging | log and tracing | system | cargo:log cargo:tracing | Log messages | Protokollmeldungen
+totp | totp-rs | system | cargo:totp-rs | Codes for two-step sign-in | Codes für die Anmeldung in zwei Schritten
+flutter-desktop | Flutter on the desktop | system | pub:desktop_drop pub:desktop_multi_window pub:flutter_custom_cursor pub:window_manager pub:window_size | Windows, cursor and dropped files | Fenster, Mauszeiger und hineingezogene Dateien
+flutter-system | Flutter system access | system | pub:device_info_plus pub:ffi pub:flutter_plugin_android_lifecycle pub:package_info_plus pub:path pub:path_provider pub:uni_links pub:uni_links_desktop pub:url_launcher pub:url_launcher_ios pub:wakelock_plus pub:win32 | Device, folders, links and staying awake | Gerät, Ordner, Links und Wachbleiben
+flutter-state | State in Flutter | system | pub:freezed_annotation pub:get pub:provider | Connects data and view | Verbindet Daten und Ansicht
+angular-browser | Angular browser access | system | npm:ngx-cookie-service npm:ngx-device-detector npm:file-saver | Cookies and kind of device | Cookies und Art des Geräts
+rxjs | RxJS | system | npm:rxjs | Several tasks at the same time | Mehrere Aufgaben gleichzeitig
+django | Django | system | pypi:django pypi:django-auditlog pypi:django-cachalot pypi:django-compression-middleware pypi:django-cors-headers pypi:django-extensions pypi:django-filter pypi:django-guardian pypi:django-multiselectfield pypi:django-rich pypi:django-soft-delete pypi:whitenoise pypi:python-ipware | Base of the web application | Grundlage der Webanwendung
+allauth | django-allauth | system | pypi:django-allauth pypi:httpx-oauth | Sign-in and accounts | Anmeldung und Konten
+drf | Django REST framework | system | pypi:djangorestframework pypi:drf-spectacular pypi:drf-spectacular-sidecar pypi:drf-writable-nested | Interface for other programs | Schnittstelle für andere Programme
+celery | Celery | system | pypi:celery pypi:flower | Work in the background | Arbeiten im Hintergrund
+channels | Django Channels | system | pypi:channels pypi:channels-redis | Live updates in the browser | Live-Aktualisierung im Browser
+granian | Granian | system | pypi:granian | Web server | Webserver
+python-system | Python system helpers | system | pypi:concurrent-log-handler pypi:filelock pypi:python-dotenv pypi:setproctitle pypi:watchfiles pypi:pathvalidate pypi:python-magic | Files, log, settings and processes | Dateien, Protokoll, Einstellungen und Prozesse
+cryptography-py | cryptography | system | pypi:cryptography pypi:python-gnupg | Encryption | Verschlüsselung
+promisekit | PromiseKit | system | swift:promisekit | Several tasks at the same time | Mehrere Aufgaben gleichzeitig
+
+# ai
+llama-index | LlamaIndex | ai | pypi:llama-index-core pypi:llama-index-embeddings-huggingface pypi:llama-index-embeddings-ollama pypi:llama-index-embeddings-openai-like pypi:llama-index-llms-ollama pypi:llama-index-llms-openai-like | Questions about documents | Fragen zu Dokumenten
+llm-clients | Ollama and OpenAI clients | ai | pypi:ollama pypi:openai | Connection to language models, if turned on | Verbindung zu Sprachmodellen, falls eingeschaltet
+torch | PyTorch and Sentence Transformers | ai | pypi:torch pypi:sentence-transformers | Computes with neural networks | Rechnet mit neuronalen Netzen
+scikit-learn | scikit-learn | ai | pypi:scikit-learn | Learns to sort documents | Lernt, Dokumente zuzuordnen
+
+# assets
+lucide | Lucide | assets | npm:lucide-react | Icons | Icons
+google-fonts | google_fonts | assets | pub:google_fonts | Fonts from Google Fonts | Schriften von Google Fonts
+bootstrap-icons | Bootstrap Icons | assets | npm:bootstrap-icons | Icons | Symbole
+
+# online
+newpipe-extractor | NewPipe Extractor | online | gradle:com.github.TeamNewPipe:NewPipeExtractor | Reads videos and lists from the video services | Liest Videos und Listen aus den Videodiensten
+okhttp | OkHttp | online | gradle:com.squareup.okhttp3:okhttp gradle:com.squareup.okhttp3:okhttp-brotli | Connections to the internet | Verbindungen ins Internet
+rustls-verifier | rustls platform verifier | online | gradle:rustls:rustls-platform-verifier cargo:webpki* cargo:rustls* | Checks certificates of connections | Prüft Zertifikate von Verbindungen
+network-info | Network information | online | cargo:cidr-utils cargo:default-net cargo:mac_address cargo:stunclient cargo:wol-rs | Reads and checks network addresses | Liest und prüft Netzwerkadressen
+kcp | KCP | online | cargo:kcp-sys | Fast connection over unstable networks | Schnelle Verbindung über unruhige Netze
+openssl | OpenSSL | online | cargo:openssl | Encrypted connections | Verschlüsselte Verbindungen
+reqwest | reqwest | online | cargo:reqwest | Connections to the internet | Verbindungen ins Internet
+dart-http | http | online | pub:http | Connections to the internet | Verbindungen ins Internet
+azure-di | Azure Document Intelligence | online | pypi:azure-ai-documentintelligence | Text recognition at Microsoft, if turned on | Texterkennung bei Microsoft, falls eingeschaltet
+imap-tools | imap-tools | online | pypi:imap-tools | Fetches mail | Ruft E-Mails ab
+gotenberg-client | Gotenberg and Tika clients | online | pypi:gotenberg-client pypi:tika-client | Hands documents to the conversion services | Gibt Dokumente an die Umwandlungsdienste
+sparkle | Sparkle | online | swift:sparkle | Looks for updates and installs them | Sucht und installiert Updates
+just | Just | online | swift:just | Connections to the internet | Verbindungen ins Internet
+
+# build
+tauri-build | Tauri CLI | build | cargo:tauri-build npm:@tauri-apps/cli | Builds the app and its installers | Baut die App und ihre Installationsdateien | language=rust
+vite | Vite | build | npm:vite npm:@vitejs/plugin-react | Bundles the web interface | Bündelt die Web-Oberfläche
+typescript | TypeScript | build | npm:typescript npm:@types/react npm:@types/react-dom | Checks the types in the code | Prüft die Typen im Code
+tempfile | tempfile | build | cargo:tempfile | Temporary folders for tests | Temporäre Ordner für Tests
+android-gradle | Android Gradle Plugin | build | gradle:com.android.application gradle:com.android.kotlin.multiplatform.library gradle:com.android.legacy-kapt | Builds the Android app | Baut die Android-App
+android-tests | Android tests | build | gradle:androidx.compose.ui:ui-test-junit4-android gradle:androidx.compose.ui:ui-test-manifest gradle:androidx.test.espresso:espresso-core gradle:androidx.test.ext:junit gradle:androidx.test:runner gradle:org.jetbrains.compose.ui:ui-test gradle:junit:junit gradle:org.assertj:assertj-core gradle:org.mockito:mockito-core gradle:org.jetbrains.kotlin:kotlin-test gradle:org.jetbrains.kotlinx:kotlinx-coroutines-test gradle:com.russhwolf:multiplatform-settings-test | Tests the app | Testet die App
+leakcanary | LeakCanary | build | gradle:com.android.tools.studio.leakcanary:leakcanary gradle:com.squareup.leakcanary:leakcanary-android-core gradle:com.squareup.leakcanary:leakcanary-object-watcher-android gradle:com.squareup.leakcanary:plumber-android | Finds memory leaks during development | Findet Speicherlecks beim Entwickeln
+stetho | Stetho | build | gradle:com.facebook.stetho:stetho gradle:com.facebook.stetho:stetho-okhttp3 | Looks into the running app during development | Blick in die laufende App beim Entwickeln
+autoservice | AutoService | build | gradle:com.google.auto.service:auto-service-annotations gradle:dev.zacsweers.autoservice:auto-service-ksp gradle:com.google.devtools.ksp | Generates code while building | Erzeugt Code beim Bauen
+aboutlibraries | AboutLibraries | build | gradle:com.mikepenz.aboutlibraries.plugin | Collects the licenses | Sammelt die Lizenzen
+kotlin | Kotlin | build | gradle:org.jetbrains.kotlin.jvm gradle:org.jetbrains.kotlin.multiplatform gradle:org.jetbrains.kotlin.plugin.compose gradle:org.jetbrains.kotlin.plugin.parcelize gradle:org.jetbrains.kotlin.plugin.serialization | Programming language and compiler | Programmiersprache und Compiler
+sonarqube | SonarQube | build | gradle:org.sonarqube | Checks the code | Prüft den Code
+native-build | Native build helpers | build | cargo:bindgen cargo:cc cargo:pkg-config cargo:target_build_utils cargo:os-version cargo:winres | Builds and connects native parts | Baut und verbindet native Teile
+rust-cli | Command line helpers | build | cargo:docopt cargo:quest | Commands of helper programs | Befehle von Hilfsprogrammen
+flutter-build | Flutter build tools | build | pub:build_runner pub:ffigen pub:flutter_lints pub:freezed pub:icons_launcher pub:flutter_launcher_icons | Generates and checks code | Erzeugt und prüft Code
+angular-tools | Angular tools | build | npm:@angular-builders/jest npm:@angular-devkit/core npm:@angular-devkit/schematics npm:@angular-eslint/builder npm:@angular-eslint/eslint-plugin npm:@angular-eslint/eslint-plugin-template npm:@angular-eslint/schematics npm:@angular-eslint/template-parser npm:@angular/build npm:@angular/cli npm:@angular/compiler-cli | Builds and checks the user interface | Baut und prüft die Oberfläche
+js-tests | Web tests | build | npm:@playwright/test npm:@types/jest npm:jest npm:jest-environment-jsdom npm:jest-junit npm:jest-preset-angular npm:jest-websocket-mock | Tests the user interface | Testet die Oberfläche
+js-lint | Web code checks | build | npm:@typescript-eslint/eslint-plugin npm:@typescript-eslint/parser npm:@typescript-eslint/utils npm:eslint npm:prettier npm:prettier-plugin-organize-imports npm:@types/node npm:ts-node | Checks and formats the code | Prüft und formatiert den Code
+tailwind | Tailwind CSS | build | npm:tailwindcss | Styles for pages and mails | Gestaltung von Seiten und E-Mails
+python-tests | Python tests | build | pypi:pytest pypi:pytest-cov pypi:pytest-django pypi:pytest-env pypi:pytest-httpx pypi:pytest-mock pypi:pytest-randomly pypi:pytest-rerunfailures pypi:pytest-sugar pypi:pytest-xdist pypi:factory-boy pypi:faker pypi:imagehash pypi:time-machine pypi:daphne | Tests the server | Testet den Server
+python-checks | Python code checks | build | pypi:celery-types pypi:django-filter-stubs pypi:django-stubs pypi:djangorestframework-stubs pypi:lxml-stubs pypi:microsoft-python-type-stubs pypi:mypy pypi:mypy-baseline pypi:pyrefly pypi:types-channels pypi:types-colorama pypi:types-dateparser pypi:types-markdown pypi:types-pygments pypi:types-python-dateutil pypi:types-pytz pypi:types-redis pypi:types-regex pypi:types-setuptools pypi:prek pypi:ruff | Checks the code | Prüft den Code
+zensical | Zensical | build | pypi:zensical | Builds the documentation | Baut die Dokumentation
+
+# ---- Families: well-known libraries under all the names they have in package files
+
+# native libraries, also as system packages (apt), in Xcode projects, vcpkg, CMake or as files
+ffmpeg | FFmpeg | media | *:libav* *:libswscale* *:libswresample* *:libpostproc* *:ffmpeg* *:FFmpeg* | Reads and converts video and sound | Liest und wandelt Video und Ton um
+mpv | libmpv | media | *:libmpv* *:mpv* | Plays video and sound | Spielt Video und Ton ab
+video-codecs | Video formats | media | *:libdav1d* file:x265* file:de265* *:libde265* *:libSvtAv1* *:libaom* *:libvpx* *:libx264* *:libx265* *:x264 *:x265 *:libtheora* *:libhwy* *:mfx-dispatch *:libyuv | Reads and writes video formats | Liest und schreibt Videoformate
+audio-codecs | Audio formats | media | *:libopus* *:opus *:libogg* *:libvorbis* *:libmp3lame* *:libspeex* *:libopencore* *:libsoxr* *:librubberband* *:libbs2b* *:libFLAC* *:libflac* | Reads, writes and changes sound | Liest, schreibt und verändert Ton
+image-formats | Image formats | media | *:libjpeg* *:libpng* *:libspng* *:libwebp* *:libsharpyuv* *:libjxl* *:libheif* file:heif file:libheif *:libtiff* *:libcgif* *:libgif* *:libexif* *:libimagequant* *:liblcms2* *:libplacebo* *:libzimg* *:icc-profiles* *:libvips* *:libraw* | Reads and writes pictures and colors | Liest und schreibt Bilder und Farben
+subtitles | Subtitles and text layout | media | *:libass* *:libaribcaption* *:libfribidi* *:libharfbuzz* *:HarfBuzz* *:libfreetype* *:freetype* *:libfontconfig* *:libunibreak* *:libuchardet* | Draws text and subtitles | Zeichnet Text und Untertitel
+bluray | Blu-ray | media | *:libbluray* *:libudfread* nuget:BDInfo | Reads Blu-ray discs | Liest Blu-rays
+compression | Compression | data | *:libz *:zlib* *:libzstd* *:libbrotli* *:liblz4* *:liblzma* *:libarchive* *:libsnappy* *:minizip* *:libbz2* cargo:cab gem:rubyzip npm:gunzip-maybe go:github.com/ulikunitz/xz | Packs and unpacks data | Packt und entpackt Daten
+openssl-native | OpenSSL | online | *:libssl* *:libcrypto* *:openssl* *:OpenSSL* | Encrypted connections | Verschlüsselte Verbindungen
+ssh | SSH | online | *:libssh* apt:openssh* | Encrypted access to other computers | Verschlüsselter Zugang zu anderen Computern
+xml-native | XML and text helpers | data | *:libxml2* *:libxslt* *:libexpat* *:libyaml* *:libicu* *:libidn* *:libmagic* vcpkg:readline *:libreadline* cmake:Readline | Reads text formats and languages | Liest Textformate und Sprachen
+qt | Qt | interface | cmake:Qt* vcpkg:qt* pypi:pyqt* pypi:pyside* | User interface | Oberfläche
+gtk-native | GTK | interface | cmake:gtk* *:libgtk* apt:libglib* gem:gtk* | User interface on Linux | Oberfläche unter Linux
+x11 | X11 and Wayland | system | cmake:X11* *:libxi *:libxtst *:libxkbcommon* *:libx11* *:libwayland* | Windows and input on Linux | Fenster und Eingaben unter Linux
+usb-cards | USB and smart cards | system | *:libusb* cmake:PCSC* *:pcsc* | Access to USB devices and cards | Zugriff auf USB-Geräte und Karten
+botan | Botan and libsodium | data | *:botan* *:libsodium* | Encryption | Verschlüsselung
+qrencode | QR codes | interface | *:libqrencode* cmake:QREncode | Creates QR codes | Erstellt QR-Codes
+sqlite-native | SQLite | data | *:sqlite3 *:libsqlite3* pod:FMDB pub:sqlite3* pub:sqlite_async go:modernc.org/sqlite go:github.com/mattn/go-sqlite3 | Local database | Lokale Datenbank
+postgres-client | PostgreSQL access | data | apt:libpq* apt:postgresql-client* gem:pg npm:pg npm:postgres go:github.com/lib/pq go:github.com/jackc/pgx* nuget:Npgsql* | Connection to PostgreSQL | Verbindung zu PostgreSQL
+scripting | Built-in scripts | system | *:libluajit* *:liblua* *:libmujs* npm:quickjs* | Runs small scripts | Führt kleine Skripte aus
+memory | jemalloc | system | *:libjemalloc* *:mimalloc* | Manages memory | Verwaltet den Speicher
+ocr | OCR | ai | *:tesseract* apt:unpaper apt:jbig2dec pypi:rapidocr* | Recognizes text in pictures | Erkennt Text in Bildern
+pdf-tools | PDF tools | media | apt:qpdf apt:poppler* apt:ghostscript *:libpoppler* pypi:pypdf* | Reads and converts PDF files | Liest und wandelt PDF-Dateien um
+pam | PAM | system | *:*linux-pam* go:github.com/msteinert/pam* gem:devise_pam* | Sign-in with system accounts | Anmeldung mit Systemkonten
+container-start | Start of the container | system | apt:dumb-init apt:s6* apt:nodejs apt:python3 docker:*distroless* docker:*ubi* docker:debian docker:alpine docker:ubuntu docker:node docker:python docker:ruby docker:php docker:*/uv docker:nvidia/cuda docker:*busybox* | Base of the server | Grundlage des Servers
+
+# servers that run beside an app
+postgres-server | PostgreSQL | data | docker:*postgres* | Database | Datenbank
+mysql-server | MariaDB and MySQL | data | docker:*mariadb* docker:*mysql* | Database | Datenbank
+redis-server | Redis or Valkey | data | docker:*redis* docker:*valkey* | Fast store and list of waiting work | Schneller Zwischenspeicher und Arbeitsliste
+web-server | Web server | system | docker:*nginx* docker:*caddy* docker:*traefik* | Hands the pages to the browser | Liefert die Seiten an den Browser
+gotenberg-server | Gotenberg and Tika | system | docker:gotenberg/* docker:apache/tika* | Reads and converts documents | Liest und wandelt Dokumente um
+monitoring | Prometheus and Grafana | system | docker:*prometheus* docker:*grafana* gem:*opentelemetry* npm:@opentelemetry/* maven:io.opentelemetry* nuget:prometheus* npm:prom-client | Measures how the server is doing | Misst, wie es dem Server geht
+
+# Rust
+rust-basics | Rust helpers | system | cargo:itertools cargo:paste cargo:proc-macro2 cargo:quote cargo:syn cargo:num-traits cargo:enum-* cargo:widestring cargo:whoami cargo:sysinfo cargo:dlopen cargo:rayon cargo:confy cargo:default_net | Basic functions | Grundfunktionen
+rust-text | Rust text helpers | data | cargo:regex cargo:base64 cargo:mime* cargo:askama* | Handles text | Verarbeitet Text
+rust-bridges | Rust for the web and Node.js | system | cargo:napi* cargo:wasm-bindgen* cargo:js-sys cargo:web-sys | Connects Rust and JavaScript | Verbindet Rust und JavaScript
+rust-color | palette | media | cargo:palette cargo:rav1d | Computes colors and pictures | Berechnet Farben und Bilder
+
+# Go
+go-basics | Go helpers | system | go:golang.org/x/* go:github.com/huandu/xstrings go:github.com/dustin/go-humanize go:github.com/mattn/go-isatty go:github.com/kballard/* go:github.com/fsnotify/* go:github.com/felixge/* go:github.com/google/pprof go:gopkg.in/ini* go:github.com/bohde/* go:gitea.com/lunny/* go:github.com/go-co-op/* go:github.com/spf13/* go:github.com/google/uuid | Basic functions | Grundfunktionen
+go-web | Go web server | system | go:github.com/go-chi/* go:github.com/gin-gonic/* go:github.com/labstack/* go:github.com/gorilla/* go:connectrpc.com/* go:github.com/getkin/* | Answers requests from the browser | Beantwortet Anfragen des Browsers
+go-login | Go sign-in | system | go:github.com/golang-jwt/* go:github.com/go-webauthn/* go:github.com/markbates/goth go:github.com/pquerna/otp go:github.com/quasoft/* go:github.com/42wim/* | Sign-in and security keys | Anmeldung und Sicherheitsschlüssel
+go-certificates | Go certificates | online | go:github.com/caddyserver/certmagic go:github.com/mholt/acmez* go:github.com/letsencrypt/* | Gets certificates for encrypted connections | Holt Zertifikate für verschlüsselte Verbindungen
+go-text | Go text and markup | data | go:github.com/yuin/goldmark* go:github.com/alecthomas/chroma* go:github.com/PuerkitoBio/goquery go:github.com/microcosm-cc/* go:github.com/dlclark/* go:github.com/sergi/* go:mvdan.cc/* go:github.com/gogs/chardet go:*/html2text go:*/go-org* go:*/terminal-to-html* go:github.com/go-enry/* go:*/licenseclassifier* go:github.com/jhillyerd/* | Shows and compares text | Zeigt und vergleicht Text
+go-data | Go databases | data | go:xorm.io/* go:gorm.io/* go:github.com/microsoft/go-mssqldb go:github.com/syndtr/* go:github.com/bradfitz/* go:github.com/go-redsync/* go:github.com/opencontainers/* | Stores data | Speichert Daten
+go-services | Go clients for other services | online | go:github.com/minio/minio-go* go:github.com/google/go-github* go:gitlab.com/* go:*/go-gogs-client go:gitea.dev/* go:github.com/charmbracelet/git-lfs* go:github.com/github/smimesign | Talks to other services | Spricht mit anderen Diensten
+
+# Java and Android
+jakarta | Jakarta EE | system | maven:jakarta.* maven:javax.* maven:org.eclipse.microprofile* | Interfaces of Java servers | Schnittstellen von Java-Servern
+bouncycastle | Bouncy Castle | data | maven:org.bouncycastle* gradle:org.bouncycastle* | Encryption | Verschlüsselung
+java-server | Java server | system | maven:org.jboss* maven:org.wildfly* maven:io.quarkus* maven:io.smallrye* maven:org.infinispan* maven:io.vertx* maven:org.springframework* maven:io.netty* maven:io.fabric8* maven:info.picocli* | Runs the server | Führt den Server aus
+java-basics | Java helpers | system | maven:com.google.guava* maven:org.apache.commons* maven:commons-* maven:net.java.dev.jna* maven:org.checkerframework* maven:org.slf4j* gradle:com.google.guava* gradle:org.apache.commons* | Basic functions | Grundfunktionen
+java-http | Apache HttpClient | online | maven:org.apache.httpcomponents* gradle:org.apache.httpcomponents* | Connections to the internet | Verbindungen ins Internet
+java-security | Java sign-in and safety | system | maven:com.webauthn4j* maven:org.apache.kerby* maven:com.googlecode.owasp* maven:io.setl* | Sign-in and checks of input | Anmeldung und Prüfung von Eingaben
+androidx | AndroidX | system | gradle:androidx.* | Basic parts for Android apps | Grundbausteine für Android-Apps
+compose-android | Jetpack Compose | interface | gradle:androidx.compose* gradle:androidx.glance* gradle:androidx.navigation* | User interface | Oberfläche
+media3 | Media3 | media | gradle:androidx.media3* | Plays video and sound | Spielt Video und Ton ab
+room-old | Room | data | gradle:androidx.room:* gradle:androidx.datastore* gradle:androidx.paging* | Local database | Lokale Datenbank
+hilt | Hilt and Dagger | system | gradle:com.google.dagger* gradle:androidx.hilt* | Connects the parts of the app | Verbindet die Teile der App
+firebase | Firebase | online | gradle:com.google.firebase* pub:firebase* npm:firebase* npm:@firebase/* pod:Firebase* swift:firebase* | Google service for messages, reports or data | Google-Dienst für Nachrichten, Berichte oder Daten
+play-services | Google Play services | online | gradle:com.google.android.gms* gradle:com.google.android.play* gradle:com.android.billingclient* | Functions of Google Play, such as payments or location | Funktionen von Google Play, etwa Bezahlen oder Standort
+ktor-retrofit | Ktor and Retrofit | online | gradle:io.ktor* gradle:com.squareup.retrofit2* | Connections to the internet | Verbindungen ins Internet
+glide | Glide | media | gradle:com.github.bumptech.glide* | Loads and shows pictures | Lädt und zeigt Bilder
+gson | Gson and Moshi | data | gradle:com.google.code.gson* gradle:com.squareup.moshi* maven:com.fasterxml.jackson* gradle:com.fasterxml.jackson* | Reads and writes JSON | Liest und schreibt JSON
+timber | Timber | system | gradle:com.jakewharton.timber* | Log messages | Protokollmeldungen
+
+# Web
+patternfly | PatternFly | interface | npm:@patternfly/* | Look and controls | Aussehen und Bedienelemente
+docusaurus | Docusaurus | build | npm:@docusaurus/* | Builds the documentation | Baut die Dokumentation
+web-build | Web build tools | build | npm:@vitejs/* npm:vite-* npm:rollup* npm:@rolldown/* npm:rolldown* npm:postcss* npm:sass npm:nodemon npm:typedoc npm:html-minifier npm:source-map-support npm:builtin-modules npm:yeoman* npm:yosay npm:gh-release-assets npm:@formatjs/unplugin npm:@babel/* npm:webpack* gem:fastlane* gem:strong_migrations | Builds the user interface | Baut die Oberfläche
+svelte | Svelte | interface | npm:svelte* npm:@sveltejs/* | User interface | Oberfläche
+vue | Vue | interface | npm:vue npm:vue-* npm:@vue/* npm:nuxt npm:pinia | User interface | Oberfläche
+next | Next.js | system | npm:next npm:@next/* | Base of the web application | Grundlage der Webanwendung
+electron | Electron | interface | npm:electron npm:@electron/* | Window and system access | Fenster und Systemzugriff
+react-native | React Native | interface | npm:react-native npm:@react-native/* gradle:com.facebook.react* pod:React* | User interface on the phone | Oberfläche auf dem Handy
+expo | Expo | system | npm:expo npm:expo-* | Access to functions of the phone | Zugriff auf Funktionen des Handys
+redux | Redux | system | npm:redux* npm:@reduxjs/* npm:reselect npm:immer npm:history | Keeps the state of the user interface | Merkt sich den Zustand der Oberfläche
+alpine | Alpine.js and small page helpers | interface | npm:@alpinejs/* npm:alpinejs npm:idiomorph npm:delegated-events npm:tabbable npm:wicg-inert npm:detect-passive-events npm:@github/* npm:tributejs npm:use-debounce | Brings pages to life | Macht Seiten interaktiv
+admin-lte | AdminLTE | interface | npm:admin-lte | Look and controls | Aussehen und Bedienelemente
+web-widgets | Calendar, colors, tours and tables | interface | npm:cally npm:fullcalendar npm:@fullcalendar/* npm:vanilla-colorful npm:shepherd.js npm:wunderbaum npm:tkwidgets npm:@dnd-kit/* | Controls for special tasks | Bedienelemente für besondere Aufgaben
+diagrams | Mermaid and diagrams | interface | npm:mermaid npm:@mermaid-js/* npm:@dagrejs/* npm:transformation-matrix | Draws diagrams | Zeichnet Diagramme
+photo-sphere | Photo Sphere Viewer | media | npm:@photo-sphere-viewer/* | Shows panorama photos | Zeigt Panoramafotos
+viewer-3d | 3D and drawing | media | npm:online-3d-viewer npm:three npm:js-draw npm:color* npm:datauri gem:color_diff | Shows 3D models, drawings and colors | Zeigt 3D-Modelle, Zeichnungen und Farben
+text-web | Text in the browser | data | npm:highlight.js npm:@lezer/* npm:katex npm:diff npm:html-entities npm:escape-html npm:domhandler npm:domelementtype npm:jsdom npm:@mixmark-io/* npm:eld npm:slugify npm:string* npm:punycode npm:sprintf-js npm:strip-ansi npm:word-wrap npm:substring-trie npm:camelize-ts npm:pretty-bytes npm:prettycron npm:relative npm:fuzzysort npm:*uts58 pub:diacritic pub:punycode | Handles and shows text | Verarbeitet und zeigt Text
+node-helpers | Node.js helpers | system | npm:assert-browserify npm:buffer npm:events npm:stream* npm:constants-browserify npm:url npm:web-streams-polyfill npm:requestidlecallback npm:chalk npm:chokidar npm:execa npm:fast* npm:flat npm:generic-pool npm:micromatch npm:open npm:raw-body npm:stacktrace-js npm:orderedmap npm:query-string npm:store npm:idb npm:tcp-port-used npm:nanoid | Basic functions | Grundfunktionen
+web-login | Sign-in on the web | system | npm:jose npm:@simplewebauthn/* npm:bcryptjs npm:otplib npm:zxcvbn npm:keycloak-js npm:aaguids gem:devise* gem:omniauth* gem:webauthn gem:pundit npm:rate-limiter-flexible npm:@mcaptcha/* gem:hcaptcha pub:flutter_web_auth_2 pub:local_auth pub:pinput | Sign-in, passwords and rights | Anmeldung, Passwörter und Rechte
+simple-git | Git access | data | npm:simple-git | Reads and changes Git repositories | Liest und ändert Git-Repositories
+kiota | Kiota | online | npm:@microsoft/kiota* | Talks to the app's own server | Spricht mit dem eigenen Server
+
+# Ruby, .NET, Dart, Python, Swift
+rails-helpers | Rails helpers | system | gem:addressable gem:base58 gem:bloom_fit gem:bootsnap gem:browser gem:cocoon gem:connection_pool gem:discard gem:fast_blank gem:htmlentities gem:ipaddr gem:kaminari gem:mime-types gem:mutex_m gem:propshaft gem:stoplight gem:uts58 gem:xorcist gem:rack* gem:rdf* | Parts of the web application | Bausteine der Webanwendung
+rails-files | Uploaded files and search | data | gem:kt-paperclip gem:fog-* gem:chewy | Stores files and finds content | Speichert Dateien und findet Inhalte
+aspnet | ASP.NET Core | system | nuget:Microsoft.AspNetCore* nuget:Swashbuckle* nuget:Microsoft.Extensions* nuget:Polly* | Base of the server | Grundlage des Servers
+dotnet-text | .NET text helpers | data | nuget:Diacritics nuget:UTF.Unknown nuget:Morestachio nuget:NEbml nuget:PlaylistsNET nuget:libse nuget:ICU4N* | Reads text and lists | Liest Texte und Listen
+dotnet-skia | SkiaSharp | media | nuget:SkiaSharp* nuget:HarfBuzzSharp* nuget:Svg.Skia* | Draws pictures | Zeichnet Bilder
+tmdb | TMDb and similar | online | nuget:TMDbLib* | Fetches film data | Holt Filmdaten
+flutter-more | More Flutter controls | interface | pub:dynamic_color pub:flutter_displaymode pub:fluttertoast pub:sliver_tools | Look and controls | Aussehen und Bedienelemente
+flutter-online | Downloads and devices in the network | online | pub:background_downloader pub:cast pub:dio | Loads and sends data | Lädt und sendet Daten
+pictures-ios | Picture and code readers for iOS | media | pod:DKImagePickerController pod:DKPhotoGallery pod:MTBBarcodeScanner pod:SDWebImage* | Picks pictures and reads codes | Wählt Bilder aus und liest Codes
+python-numbers | NumPy and Pillow | media | pypi:numpy pypi:pillow* pypi:opencv* | Computes with pictures | Rechnet mit Bildern
+python-ai | Python AI libraries | ai | pypi:tokenizers pypi:onnx* pypi:transformers pypi:huggingface* pypi:insightface | Runs AI models | Führt KI-Modelle aus
+python-basics | Python helpers | system | pypi:cffi pypi:pycparser pypi:pydantic* pypi:fastapi pypi:uvicorn pypi:gunicorn pypi:flask* | Base of the server | Grundlage des Servers
+swift-pointfree | Swift helpers | system | swift:combine-schedulers swift:swift-* swift:xctest-dynamic-overlay pub:objective_c | Basic functions | Grundfunktionen
+tests-dotnet | .NET tests | build | nuget:AutoFixture* nuget:xunit* nuget:Moq* | Tests the app | Testet die App
+
+# Go tests
+tests-go | Go tests | build | go:github.com/stretchr/* go:github.com/onsi/* | Tests the app | Testet die App
+
+# Files that come with Windows programs
+vc-runtime | Visual C++ runtime | system | file:msvcp* file:vcruntime* file:vcomp* file:concrt* file:ucrtbase* file:api-ms-win* | Base files from Microsoft | Grunddateien von Microsoft | license=Microsoft redistributable license | license_group=special
+mingw-runtime | MinGW-w64 runtime | system | file:gcc_s* file:stdc++* file:winpthread* file:libgcc* file:libstdc++* | Base files for programs from the GNU compiler | Grunddateien für Programme vom GNU-Compiler
+webview2 | WebView2 | system | file:WebView2Loader* nuget:Microsoft.Web.WebView2* | Shows web pages in a window | Zeigt Webseiten in einem Fenster
+sqlite-dll | SQLite | data | file:sqlite3* file:e_sqlite3* | Local database | Lokale Datenbank
+libraw | LibRaw | media | file:raw file:raw_r cmake:LibRaw vcpkg:libraw | Reads RAW files of cameras | Liest RAW-Dateien von Kameras
+tabler-icons | Tabler Icons | assets | file:tabler-icons npm:@tabler/icons* | Icons | Icons | url=https://tabler.io/icons
+
+# Found in own projects
+openpyxl | openpyxl | data | pypi:openpyxl | Reads and writes Excel files | Liest und schreibt Excel-Dateien
+pyarrow | Apache Arrow | data | pypi:pyarrow | Handles large tables | Verarbeitet große Tabellen
+truststore | truststore | online | pypi:truststore | Uses the system's certificates for encrypted connections | Nutzt die Zertifikate des Systems für verschlüsselte Verbindungen
+yfinance | yfinance | online | pypi:yfinance | Fetches stock prices from Yahoo Finance | Holt Börsenkurse von Yahoo Finance
+similar | similar | data | cargo:similar | Compares texts | Vergleicht Texte
+tauri-opener | tauri-plugin-opener | system | cargo:tauri-plugin-opener npm:@tauri-apps/plugin-opener | Opens files and web pages in other programs | Öffnet Dateien und Webseiten in anderen Programmen

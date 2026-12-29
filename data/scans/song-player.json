@@ -1,0 +1,7251 @@
+{
+ "date": "2026-12-28",
+ "app_version": "0.6.0",
+ "readers": [
+  "cargo",
+  "file",
+  "npm"
+ ],
+ "complete": true,
+ "gaps": [],
+ "direct": [
+  {
+   "id": "cargo:block2",
+   "version": "0.6.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "Apple's C language extension of blocks"
+  },
+  {
+   "id": "cargo:libc",
+   "version": "0.2.191",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "parts": [
+    "crates/player-infrastructure"
+   ],
+   "about": "Raw FFI bindings to platform libraries like libc."
+  },
+  {
+   "id": "cargo:libloading",
+   "version": "0.8.9",
+   "license": "ISC",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "crates/player-infrastructure"
+   ],
+   "about": "Bindings around the platform's dynamic library loading primitives with greatly improved memory safety."
+  },
+  {
+   "id": "cargo:lofty",
+   "version": "0.25.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "crates/player-infrastructure"
+   ],
+   "about": "Audio metadata library"
+  },
+  {
+   "id": "cargo:notify",
+   "version": "8.2.2",
+   "license": "CC0-1.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "Cross-platform filesystem notification library"
+  },
+  {
+   "id": "cargo:objc2",
+   "version": "0.6.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "Objective-C interface and runtime bindings"
+  },
+  {
+   "id": "cargo:objc2-app-kit",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "Bindings to the AppKit framework"
+  },
+  {
+   "id": "cargo:objc2-foundation",
+   "version": "0.3.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "Bindings to the Foundation framework"
+  },
+  {
+   "id": "cargo:objc2-uniform-type-identifiers",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "Bindings to the UniformTypeIdentifiers framework"
+  },
+  {
+   "id": "cargo:rusqlite",
+   "version": "0.38.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "crates/player-infrastructure"
+   ],
+   "about": "Ergonomic wrapper for SQLite"
+  },
+  {
+   "id": "cargo:serde",
+   "version": "1.0.229",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "crates/player-application",
+    "crates/player-domain",
+    "crates/player-infrastructure",
+    "src-tauri"
+   ],
+   "about": "A generic serialization/deserialization framework"
+  },
+  {
+   "id": "cargo:serde_json",
+   "version": "1.0.154",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "crates/player-application",
+    "crates/player-infrastructure",
+    "src-tauri"
+   ],
+   "about": "A JSON serialization file format"
+  },
+  {
+   "id": "cargo:sha2",
+   "version": "0.10.9",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "crates/player-infrastructure"
+   ],
+   "about": "Pure Rust implementation of the SHA-2 hash function family including SHA-224, SHA-256, SHA-384, and SHA-512."
+  },
+  {
+   "id": "cargo:souvlaki",
+   "version": "0.8.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "A cross-platform media key and metadata handling library."
+  },
+  {
+   "id": "cargo:tauri",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "Make tiny, secure apps for all desktop platforms with Tauri"
+  },
+  {
+   "id": "cargo:tauri-build",
+   "version": "2.8.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "systems": null,
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "build time code to pair with https://crates.io/crates/tauri"
+  },
+  {
+   "id": "cargo:tauri-plugin-dialog",
+   "version": "2.9.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "Native system dialogs for opening and saving files along with message dialogs on your Tauri application."
+  },
+  {
+   "id": "cargo:tauri-plugin-global-shortcut",
+   "version": "2.4.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "Register global hotkeys listeners on your Tauri application."
+  },
+  {
+   "id": "cargo:tauri-plugin-single-instance",
+   "version": "2.5.5",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "src-tauri"
+   ],
+   "about": "Ensure a single instance of your tauri app is running."
+  },
+  {
+   "id": "cargo:tempfile",
+   "version": "3.27.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "build",
+   "systems": null,
+   "parts": [
+    "crates/player-infrastructure"
+   ],
+   "about": "A library for managing temporary files and directories."
+  },
+  {
+   "id": "cargo:uuid",
+   "version": "1.29.2",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "crates/player-application",
+    "crates/player-domain",
+    "crates/player-infrastructure"
+   ],
+   "about": "A library to generate and parse UUIDs."
+  },
+  {
+   "id": "cargo:walkdir",
+   "version": "2.5.0",
+   "license": "Unlicense/MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "crates/player-infrastructure"
+   ],
+   "about": "Recursively walk a directory."
+  },
+  {
+   "id": "file:mpv",
+   "version": "",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "src-tauri/macos/runtime"
+   ],
+   "sort": "native"
+  },
+  {
+   "id": "npm:@tauri-apps/api",
+   "version": "2.13.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "Tauri API definitions"
+  },
+  {
+   "id": "npm:@tauri-apps/cli",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "Command line interface for building Tauri apps"
+  },
+  {
+   "id": "npm:@tauri-apps/plugin-dialog",
+   "version": "2.9.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "."
+   ]
+  },
+  {
+   "id": "npm:@types/react",
+   "version": "19.3.0",
+   "license": "MIT",
+   "kind": "build",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "TypeScript definitions for react"
+  },
+  {
+   "id": "npm:@types/react-dom",
+   "version": "19.3.0",
+   "license": "MIT",
+   "kind": "build",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "TypeScript definitions for react-dom"
+  },
+  {
+   "id": "npm:@vitejs/plugin-react",
+   "version": "5.2.0",
+   "license": "MIT",
+   "kind": "build",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "The default Vite plugin for React projects"
+  },
+  {
+   "id": "npm:i18next",
+   "version": "25.10.10",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "i18next internationalization framework"
+  },
+  {
+   "id": "npm:lucide-react",
+   "version": "0.468.0",
+   "license": "ISC",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "A Lucide icon library package for React applications"
+  },
+  {
+   "id": "npm:react",
+   "version": "19.3.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "React is a JavaScript library for building user interfaces."
+  },
+  {
+   "id": "npm:react-dom",
+   "version": "19.3.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "React package for working with the DOM."
+  },
+  {
+   "id": "npm:react-i18next",
+   "version": "16.6.6",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "Internationalization for react done right. Using the i18next i18n ecosystem."
+  },
+  {
+   "id": "npm:typescript",
+   "version": "5.9.3",
+   "license": "Apache-2.0",
+   "kind": "build",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "TypeScript is a language for application scale JavaScript development"
+  },
+  {
+   "id": "npm:vite",
+   "version": "7.3.8",
+   "license": "MIT",
+   "kind": "build",
+   "systems": null,
+   "parts": [
+    "."
+   ],
+   "about": "Native-ESM powered web dev build tool"
+  }
+ ],
+ "indirect": [
+  {
+   "id": "cargo:adler2",
+   "version": "2.0.1",
+   "license": "0BSD OR MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:aho-corasick",
+   "version": "1.1.5",
+   "license": "Unlicense OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:alloc-no-stdlib",
+   "version": "3.0.0",
+   "license": "BSD-3-Clause",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:alloc-stdlib",
+   "version": "0.3.0",
+   "license": "BSD-3-Clause",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:anyhow",
+   "version": "1.0.104",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:async-broadcast",
+   "version": "0.7.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:async-channel",
+   "version": "2.5.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:async-executor",
+   "version": "1.14.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:async-io",
+   "version": "2.6.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:async-lock",
+   "version": "3.5.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:async-process",
+   "version": "2.5.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:async-recursion",
+   "version": "1.2.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:async-signal",
+   "version": "0.2.14",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:async-task",
+   "version": "4.7.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:async-trait",
+   "version": "0.1.92",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:atk",
+   "version": "0.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:atk-sys",
+   "version": "0.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:atomic-waker",
+   "version": "1.1.2",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:autocfg",
+   "version": "1.5.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:base64",
+   "version": "0.21.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:base64",
+   "version": "0.22.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:base64",
+   "version": "0.23.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:bit-set",
+   "version": "0.11.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:bit-vec",
+   "version": "0.10.2",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:bitflags",
+   "version": "1.3.2",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:bitflags",
+   "version": "2.13.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "notify",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile"
+   ]
+  },
+  {
+   "id": "cargo:block",
+   "version": "0.1.6",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:block-buffer",
+   "version": "0.10.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "sha2"
+   ]
+  },
+  {
+   "id": "cargo:block-buffer",
+   "version": "0.12.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:blocking",
+   "version": "1.7.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:brotli",
+   "version": "9.1.1",
+   "license": "BSD-3-Clause AND MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:brotli-decompressor",
+   "version": "6.3.1",
+   "license": "BSD-3-Clause/MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:bumpalo",
+   "version": "3.20.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:byteorder",
+   "version": "1.5.0",
+   "license": "Unlicense OR MIT",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:bytes",
+   "version": "1.12.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cairo-rs",
+   "version": "0.22.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cairo-sys-rs",
+   "version": "0.22.9",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:camino",
+   "version": "1.2.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cargo-platform",
+   "version": "0.3.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cargo_metadata",
+   "version": "0.23.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cargo_toml",
+   "version": "1.0.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cc",
+   "version": "1.11.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "block2",
+    "notify",
+    "objc2",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cesu8",
+   "version": "1.1.0",
+   "license": "Apache-2.0/MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cfb",
+   "version": "0.14.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cfg-expr",
+   "version": "0.20.11",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cfg-if",
+   "version": "1.0.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "libloading",
+    "lofty",
+    "rusqlite",
+    "sha2",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:cocoa",
+   "version": "0.24.1",
+   "license": "MIT / Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:cocoa-foundation",
+   "version": "0.1.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:combine",
+   "version": "4.6.9",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:concurrent-queue",
+   "version": "2.5.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:const-oid",
+   "version": "0.10.3",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cookie",
+   "version": "0.18.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:core-foundation",
+   "version": "0.10.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:core-foundation",
+   "version": "0.9.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:core-foundation-sys",
+   "version": "0.8.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:core-graphics",
+   "version": "0.22.3",
+   "license": "MIT / Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:core-graphics",
+   "version": "0.25.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:core-graphics-types",
+   "version": "0.1.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:core-graphics-types",
+   "version": "0.2.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cpufeatures",
+   "version": "0.2.17",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "sha2"
+   ]
+  },
+  {
+   "id": "cargo:cpufeatures",
+   "version": "0.3.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:crc32fast",
+   "version": "1.5.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:crossbeam-channel",
+   "version": "0.5.17",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:crossbeam-utils",
+   "version": "0.8.23",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:crypto-common",
+   "version": "0.1.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "sha2"
+   ]
+  },
+  {
+   "id": "cargo:crypto-common",
+   "version": "0.2.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cssparser",
+   "version": "0.38.0",
+   "license": "MPL-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:cssparser-macros",
+   "version": "0.7.1",
+   "license": "MPL-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:ctor",
+   "version": "1.0.14",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:darling",
+   "version": "0.24.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:darling_core",
+   "version": "0.24.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:darling_macro",
+   "version": "0.24.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:data-encoding",
+   "version": "2.11.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "lofty"
+   ]
+  },
+  {
+   "id": "cargo:dbus",
+   "version": "0.9.12",
+   "license": "Apache-2.0/MIT",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dbus-crossroads",
+   "version": "0.5.3",
+   "license": "Apache-2.0/MIT",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:deranged",
+   "version": "0.5.9",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:derive_more",
+   "version": "2.1.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:derive_more-impl",
+   "version": "2.1.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:digest",
+   "version": "0.10.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "sha2"
+   ]
+  },
+  {
+   "id": "cargo:digest",
+   "version": "0.11.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dirs",
+   "version": "7.0.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dirs-sys",
+   "version": "0.5.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dispatch",
+   "version": "0.2.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:dispatch2",
+   "version": "0.3.1",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "notify",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:displaydoc",
+   "version": "0.2.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dlopen2",
+   "version": "0.8.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dlopen2_derive",
+   "version": "0.4.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dom_query",
+   "version": "0.30.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dpi",
+   "version": "0.1.2",
+   "license": "Apache-2.0 AND MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dtoa",
+   "version": "1.0.11",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dtoa-short",
+   "version": "0.3.5",
+   "license": "MPL-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dunce",
+   "version": "1.0.5",
+   "license": "CC0-1.0 OR MIT-0 OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:dyn-clone",
+   "version": "1.0.20",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:embed-resource",
+   "version": "3.0.12",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:embed_plist",
+   "version": "1.2.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:endi",
+   "version": "1.1.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:enumflags2",
+   "version": "0.7.12",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:enumflags2_derive",
+   "version": "0.7.12",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:equivalent",
+   "version": "1.0.3",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:erased-serde",
+   "version": "0.4.11",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:errno",
+   "version": "0.3.15",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile"
+   ]
+  },
+  {
+   "id": "cargo:event-listener",
+   "version": "5.4.2",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:event-listener-strategy",
+   "version": "0.5.4",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:fallible-iterator",
+   "version": "0.3.0",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite"
+   ]
+  },
+  {
+   "id": "cargo:fallible-streaming-iterator",
+   "version": "0.1.9",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite"
+   ]
+  },
+  {
+   "id": "cargo:fastrand",
+   "version": "2.5.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile"
+   ]
+  },
+  {
+   "id": "cargo:fdeflate",
+   "version": "0.3.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:field-offset",
+   "version": "0.3.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:find-msvc-tools",
+   "version": "0.1.15",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "block2",
+    "notify",
+    "objc2",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:flate2",
+   "version": "1.1.11",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:fnv",
+   "version": "1.0.7",
+   "license": "Apache-2.0 / MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:foldhash",
+   "version": "0.2.0",
+   "license": "Zlib",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:foreign-types",
+   "version": "0.3.2",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:foreign-types",
+   "version": "0.5.0",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:foreign-types-macros",
+   "version": "0.2.4",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:foreign-types-shared",
+   "version": "0.1.1",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:foreign-types-shared",
+   "version": "0.3.1",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:form_urlencoded",
+   "version": "1.2.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:futures-channel",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:futures-core",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:futures-executor",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:futures-io",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:futures-lite",
+   "version": "2.6.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:futures-macro",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:futures-sink",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:futures-task",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:futures-util",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:gdk",
+   "version": "0.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:gdk-pixbuf",
+   "version": "0.22.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:gdk-pixbuf-sys",
+   "version": "0.22.9",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:gdk-sys",
+   "version": "0.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:gdkwayland-sys",
+   "version": "0.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:gdkx11",
+   "version": "0.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:gdkx11-sys",
+   "version": "0.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:generic-array",
+   "version": "0.14.7",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "sha2"
+   ]
+  },
+  {
+   "id": "cargo:gethostname",
+   "version": "1.1.0",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:getrandom",
+   "version": "0.3.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:getrandom",
+   "version": "0.4.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:gio",
+   "version": "0.22.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:gio-sys",
+   "version": "0.22.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:glib",
+   "version": "0.22.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:glib-macros",
+   "version": "0.22.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:glib-sys",
+   "version": "0.22.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:glob",
+   "version": "0.3.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:global-hotkey",
+   "version": "0.8.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:gobject-sys",
+   "version": "0.22.9",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:gtk",
+   "version": "0.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:gtk-sys",
+   "version": "0.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:gtk3-macros",
+   "version": "0.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:hashbrown",
+   "version": "0.12.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:hashbrown",
+   "version": "0.16.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite"
+   ]
+  },
+  {
+   "id": "cargo:hashbrown",
+   "version": "0.17.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:hashlink",
+   "version": "0.11.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite"
+   ]
+  },
+  {
+   "id": "cargo:heck",
+   "version": "0.5.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:hermit-abi",
+   "version": "0.5.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:hex",
+   "version": "0.4.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:html5ever",
+   "version": "0.40.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:http",
+   "version": "1.5.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:http-body",
+   "version": "1.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:http-body-util",
+   "version": "0.1.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:http-range",
+   "version": "0.1.6",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:httparse",
+   "version": "1.10.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:hybrid-array",
+   "version": "0.4.16",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:hyper",
+   "version": "1.12.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:hyper-util",
+   "version": "0.1.21",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:ico",
+   "version": "0.6.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:icu_collections",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:icu_locale_core",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:icu_normalizer",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:icu_normalizer_data",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:icu_properties",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:icu_properties_data",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:icu_provider",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:ident_case",
+   "version": "1.0.1",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:idna",
+   "version": "1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:idna_adapter",
+   "version": "1.2.2",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:indexmap",
+   "version": "1.9.3",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:indexmap",
+   "version": "2.14.2",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:infer",
+   "version": "0.22.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:inotify",
+   "version": "0.11.5",
+   "license": "ISC",
+   "kind": "runtime",
+   "via": [
+    "notify"
+   ]
+  },
+  {
+   "id": "cargo:inotify-sys",
+   "version": "0.1.8",
+   "license": "ISC",
+   "kind": "runtime",
+   "via": [
+    "notify"
+   ]
+  },
+  {
+   "id": "cargo:ipnet",
+   "version": "2.12.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:itoa",
+   "version": "1.0.19",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "serde_json",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:javascriptcore-rs",
+   "version": "2.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:javascriptcore-rs-sys",
+   "version": "2.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:jni",
+   "version": "0.21.1",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:jni-sys",
+   "version": "0.3.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:jni-sys",
+   "version": "0.4.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:jni-sys-macros",
+   "version": "0.4.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:js-sys",
+   "version": "0.3.107",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:json-patch",
+   "version": "5.0.0",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:jsonptr",
+   "version": "0.8.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:keyboard-types",
+   "version": "0.7.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:keyboard-types",
+   "version": "0.8.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:kqueue",
+   "version": "1.2.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "notify"
+   ]
+  },
+  {
+   "id": "cargo:kqueue-sys",
+   "version": "1.1.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "notify"
+   ]
+  },
+  {
+   "id": "cargo:libappindicator",
+   "version": "0.10.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:libappindicator-sys",
+   "version": "0.10.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:libdbus-sys",
+   "version": "0.2.7",
+   "license": "Apache-2.0/MIT",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:libloading",
+   "version": "0.9.1",
+   "license": "ISC",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:libredox",
+   "version": "0.1.25",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:libsqlite3-sys",
+   "version": "0.36.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "rusqlite"
+   ]
+  },
+  {
+   "id": "cargo:link-section",
+   "version": "0.19.4",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:linux-raw-sys",
+   "version": "0.12.1",
+   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile"
+   ]
+  },
+  {
+   "id": "cargo:litemap",
+   "version": "0.8.3",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:lock_api",
+   "version": "0.4.14",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:lofty_attr",
+   "version": "0.13.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty"
+   ]
+  },
+  {
+   "id": "cargo:log",
+   "version": "0.4.35",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "notify",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:malloc_buf",
+   "version": "0.0.6",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:markup5ever",
+   "version": "0.40.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:memchr",
+   "version": "2.8.3",
+   "license": "Unlicense OR MIT",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "serde_json",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:memoffset",
+   "version": "0.9.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:mime",
+   "version": "0.3.18",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:miniz_oxide",
+   "version": "0.8.9",
+   "license": "MIT OR Zlib OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:miniz_oxide",
+   "version": "0.9.1",
+   "license": "MIT OR Zlib OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:mio",
+   "version": "1.2.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "notify",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:muda",
+   "version": "0.22.3",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:ndk",
+   "version": "0.9.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:ndk-context",
+   "version": "0.1.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:ndk-sys",
+   "version": "0.6.0+11769913",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:new_debug_unreachable",
+   "version": "1.0.6",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:notify-types",
+   "version": "2.3.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "notify"
+   ]
+  },
+  {
+   "id": "cargo:num-conv",
+   "version": "0.2.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:num_enum",
+   "version": "0.7.6",
+   "license": "BSD-3-Clause OR MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:num_enum_derive",
+   "version": "0.7.6",
+   "license": "BSD-3-Clause OR MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc",
+   "version": "0.2.7",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:objc2-cloud-kit",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-core-data",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-core-foundation",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "notify",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-core-graphics",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-core-image",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-core-location",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-core-services",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "notify"
+   ]
+  },
+  {
+   "id": "cargo:objc2-core-text",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-encode",
+   "version": "4.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "block2",
+    "notify",
+    "objc2",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-exception-helper",
+   "version": "0.1.1",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "block2",
+    "notify",
+    "objc2",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-io-surface",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-quartz-core",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "objc2-app-kit",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-ui-kit",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-user-notifications",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:objc2-web-kit",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:ogg_pager",
+   "version": "0.8.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty"
+   ]
+  },
+  {
+   "id": "cargo:once_cell",
+   "version": "1.21.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile"
+   ]
+  },
+  {
+   "id": "cargo:option-ext",
+   "version": "0.2.0",
+   "license": "MPL-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:ordered-stream",
+   "version": "0.2.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:pango",
+   "version": "0.22.9",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:pango-sys",
+   "version": "0.22.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:parking",
+   "version": "2.2.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:parking_lot",
+   "version": "0.12.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:parking_lot_core",
+   "version": "0.9.12",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:paste",
+   "version": "1.0.15",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty"
+   ]
+  },
+  {
+   "id": "cargo:percent-encoding",
+   "version": "2.3.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:phf",
+   "version": "0.14.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:phf_codegen",
+   "version": "0.14.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:phf_generator",
+   "version": "0.14.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:phf_macros",
+   "version": "0.14.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:phf_shared",
+   "version": "0.14.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:pin-project-lite",
+   "version": "0.2.17",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:piper",
+   "version": "0.2.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:pkg-config",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:plist",
+   "version": "1.10.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:png",
+   "version": "0.18.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:polling",
+   "version": "3.11.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:potential_utf",
+   "version": "0.1.6",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:powerfmt",
+   "version": "0.2.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:precomputed-hash",
+   "version": "0.1.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:proc-macro-crate",
+   "version": "3.5.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:proc-macro2",
+   "version": "1.0.107",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "notify",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "rusqlite",
+    "serde",
+    "serde_json",
+    "souvlaki",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:quick-xml",
+   "version": "0.42.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:quote",
+   "version": "1.0.47",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "notify",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "rusqlite",
+    "serde",
+    "serde_json",
+    "souvlaki",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:r-efi",
+   "version": "5.3.0",
+   "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:r-efi",
+   "version": "6.0.0",
+   "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:raw-window-handle",
+   "version": "0.6.2",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:redox_syscall",
+   "version": "0.5.18",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:redox_users",
+   "version": "0.5.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:regex",
+   "version": "1.13.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:regex-automata",
+   "version": "0.4.18",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:regex-syntax",
+   "version": "0.8.11",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:reqwest",
+   "version": "0.13.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:rfd",
+   "version": "0.18.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-dialog"
+   ]
+  },
+  {
+   "id": "cargo:rsqlite-vfs",
+   "version": "0.1.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "rusqlite"
+   ]
+  },
+  {
+   "id": "cargo:rustc-hash",
+   "version": "2.1.3",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:rustc_version",
+   "version": "0.4.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:rustix",
+   "version": "1.1.6",
+   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile"
+   ]
+  },
+  {
+   "id": "cargo:rustversion",
+   "version": "1.0.23",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:same-file",
+   "version": "1.0.6",
+   "license": "Unlicense/MIT",
+   "kind": "runtime",
+   "via": [
+    "notify",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "walkdir"
+   ]
+  },
+  {
+   "id": "cargo:schemars",
+   "version": "0.8.22",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:schemars_derive",
+   "version": "0.8.22",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:scopeguard",
+   "version": "1.2.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:selectors",
+   "version": "0.41.0",
+   "license": "MPL-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:semver",
+   "version": "1.0.28",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:serde-untagged",
+   "version": "0.1.9",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:serde_core",
+   "version": "1.0.229",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "notify",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "rusqlite",
+    "serde",
+    "serde_json",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:serde_derive",
+   "version": "1.0.229",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "notify",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "rusqlite",
+    "serde",
+    "serde_json",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:serde_derive_internals",
+   "version": "0.29.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:serde_repr",
+   "version": "0.1.21",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:serde_spanned",
+   "version": "1.1.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:serde_with",
+   "version": "3.24.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:serde_with_macros",
+   "version": "3.24.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:serialize-to-javascript",
+   "version": "0.1.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:serialize-to-javascript-impl",
+   "version": "0.1.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:servo_arc",
+   "version": "0.5.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:sha1_smol",
+   "version": "1.0.1",
+   "license": "BSD-3-Clause",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:sha2",
+   "version": "0.11.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:shlex",
+   "version": "2.0.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "block2",
+    "notify",
+    "objc2",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:signal-hook-registry",
+   "version": "1.4.8",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:simd-adler32",
+   "version": "0.3.10",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:siphasher",
+   "version": "1.0.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:slab",
+   "version": "0.4.12",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:smallvec",
+   "version": "1.16.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:socket2",
+   "version": "0.6.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:soup3",
+   "version": "0.9.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:soup3-sys",
+   "version": "0.9.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:sqlite-wasm-rs",
+   "version": "0.5.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "rusqlite"
+   ]
+  },
+  {
+   "id": "cargo:stable_deref_trait",
+   "version": "1.2.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:static_vcruntime",
+   "version": "3.0.0",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:string_cache",
+   "version": "0.11.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:string_cache_codegen",
+   "version": "0.11.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:strsim",
+   "version": "0.11.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:swift-rs",
+   "version": "1.0.9",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:syn",
+   "version": "2.0.119",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:syn",
+   "version": "3.0.10",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "notify",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "rusqlite",
+    "serde",
+    "serde_json",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:sync_wrapper",
+   "version": "1.0.2",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:synstructure",
+   "version": "0.14.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:system-deps",
+   "version": "7.0.8",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:system-deps",
+   "version": "9.0.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tao",
+   "version": "0.38.0",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tao-macros",
+   "version": "0.1.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:target-lexicon",
+   "version": "0.13.5",
+   "license": "Apache-2.0 WITH LLVM-exception",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tauri-codegen",
+   "version": "2.8.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tauri-macros",
+   "version": "2.8.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tauri-plugin",
+   "version": "2.8.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:tauri-plugin-fs",
+   "version": "2.8.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-dialog"
+   ]
+  },
+  {
+   "id": "cargo:tauri-runtime",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tauri-runtime-wry",
+   "version": "2.14.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tauri-utils",
+   "version": "2.11.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tauri-winres",
+   "version": "0.3.7",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tendril",
+   "version": "0.5.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:thiserror",
+   "version": "1.0.69",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:thiserror",
+   "version": "2.0.21",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:thiserror-impl",
+   "version": "1.0.69",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:thiserror-impl",
+   "version": "2.0.21",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:time",
+   "version": "0.3.55",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:time-core",
+   "version": "0.1.9",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:time-macros",
+   "version": "0.2.32",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tinystr",
+   "version": "0.8.5",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tokio",
+   "version": "1.54.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tokio-util",
+   "version": "0.7.20",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:toml",
+   "version": "1.2.1+spec-1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:toml_datetime",
+   "version": "1.1.3+spec-1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:toml_edit",
+   "version": "0.25.19+spec-1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:toml_parser",
+   "version": "1.1.5+spec-1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:toml_writer",
+   "version": "1.2.0+spec-1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tower",
+   "version": "0.5.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tower-http",
+   "version": "0.6.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tower-layer",
+   "version": "0.3.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tower-service",
+   "version": "0.3.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tracing",
+   "version": "0.1.44",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tracing-attributes",
+   "version": "0.1.31",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tracing-core",
+   "version": "0.1.36",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:tray-icon",
+   "version": "0.27.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:try-lock",
+   "version": "0.2.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:typeid",
+   "version": "1.0.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:typenum",
+   "version": "1.20.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "sha2",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:uds_windows",
+   "version": "1.2.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:unicode-ident",
+   "version": "1.0.27",
+   "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "notify",
+    "objc2-app-kit",
+    "objc2-foundation",
+    "objc2-uniform-type-identifiers",
+    "rusqlite",
+    "serde",
+    "serde_json",
+    "souvlaki",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:unicode-segmentation",
+   "version": "1.13.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:url",
+   "version": "2.5.8",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:urlpattern",
+   "version": "0.6.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:utf8_iter",
+   "version": "1.1.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:utf_types",
+   "version": "1.0.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:vcpkg",
+   "version": "0.2.15",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite"
+   ]
+  },
+  {
+   "id": "cargo:version-compare",
+   "version": "0.2.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:version_check",
+   "version": "0.9.5",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "sha2",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:vswhom",
+   "version": "0.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:vswhom-sys",
+   "version": "0.1.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:want",
+   "version": "0.3.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:wasi",
+   "version": "0.11.1+wasi-snapshot-preview1",
+   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "notify",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:wasip2",
+   "version": "1.0.4+wasi-0.2.12",
+   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:wasm-bindgen",
+   "version": "0.2.130",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:wasm-bindgen-futures",
+   "version": "0.4.80",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:wasm-bindgen-macro",
+   "version": "0.2.130",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:wasm-bindgen-macro-support",
+   "version": "0.2.130",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:wasm-bindgen-shared",
+   "version": "0.2.130",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rusqlite",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "uuid"
+   ]
+  },
+  {
+   "id": "cargo:wasm-streams",
+   "version": "0.5.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:web-sys",
+   "version": "0.3.107",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:web-time",
+   "version": "1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:web_atoms",
+   "version": "0.3.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:webkit2gtk",
+   "version": "3.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:webkit2gtk-sys",
+   "version": "3.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:webview2-com",
+   "version": "0.39.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:webview2-com-macros",
+   "version": "0.8.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:webview2-com-sys",
+   "version": "0.39.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:winapi",
+   "version": "0.3.9",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:winapi-i686-pc-windows-gnu",
+   "version": "0.4.0",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:winapi-util",
+   "version": "0.1.11",
+   "license": "Unlicense OR MIT",
+   "kind": "runtime",
+   "via": [
+    "notify",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "walkdir"
+   ]
+  },
+  {
+   "id": "cargo:winapi-x86_64-pc-windows-gnu",
+   "version": "0.4.0",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:window-vibrancy",
+   "version": "0.8.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows",
+   "version": "0.44.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki"
+   ]
+  },
+  {
+   "id": "cargo:windows",
+   "version": "0.62.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-collections",
+   "version": "0.3.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-core",
+   "version": "0.62.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-future",
+   "version": "0.3.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-implement",
+   "version": "0.60.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-interface",
+   "version": "0.59.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-link",
+   "version": "0.2.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "libloading",
+    "notify",
+    "souvlaki",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "walkdir"
+   ]
+  },
+  {
+   "id": "cargo:windows-numerics",
+   "version": "0.3.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-result",
+   "version": "0.4.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-strings",
+   "version": "0.5.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-sys",
+   "version": "0.45.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-sys",
+   "version": "0.59.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:windows-sys",
+   "version": "0.61.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "notify",
+    "souvlaki",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance",
+    "tempfile",
+    "walkdir"
+   ]
+  },
+  {
+   "id": "cargo:windows-targets",
+   "version": "0.42.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-targets",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:windows-threading",
+   "version": "0.2.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows-version",
+   "version": "0.1.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows_aarch64_gnullvm",
+   "version": "0.42.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows_aarch64_gnullvm",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:windows_aarch64_msvc",
+   "version": "0.42.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows_aarch64_msvc",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:windows_i686_gnu",
+   "version": "0.42.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows_i686_gnu",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:windows_i686_gnullvm",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:windows_i686_msvc",
+   "version": "0.42.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows_i686_msvc",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:windows_x86_64_gnu",
+   "version": "0.42.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows_x86_64_gnu",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:windows_x86_64_gnullvm",
+   "version": "0.42.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows_x86_64_gnullvm",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:windows_x86_64_msvc",
+   "version": "0.42.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "souvlaki",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:windows_x86_64_msvc",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:winnow",
+   "version": "1.0.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:winreg",
+   "version": "0.56.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:wit-bindgen",
+   "version": "0.57.1",
+   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:writeable",
+   "version": "0.6.4",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:wry",
+   "version": "0.58.2",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:x11",
+   "version": "2.21.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:x11-dl",
+   "version": "2.21.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:x11rb",
+   "version": "0.13.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:x11rb-protocol",
+   "version": "0.13.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:xkeysym",
+   "version": "0.2.1",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-global-shortcut"
+   ]
+  },
+  {
+   "id": "cargo:yoke",
+   "version": "0.8.4",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:yoke-derive",
+   "version": "0.8.4",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zbus",
+   "version": "5.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zbus_macros",
+   "version": "5.19.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zbus_names",
+   "version": "4.3.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zcheapstr",
+   "version": "1.2.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zerofrom",
+   "version": "0.1.8",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zerofrom-derive",
+   "version": "0.1.8",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zerotrie",
+   "version": "0.2.5",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zerovec",
+   "version": "0.11.9",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zerovec-derive",
+   "version": "0.11.7",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zlib-rs",
+   "version": "0.6.8",
+   "license": "Zlib",
+   "kind": "runtime",
+   "via": [
+    "lofty",
+    "tauri",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zmij",
+   "version": "1.0.23",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "serde_json",
+    "tauri",
+    "tauri-build",
+    "tauri-plugin-dialog",
+    "tauri-plugin-global-shortcut",
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zvariant",
+   "version": "5.15.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zvariant_derive",
+   "version": "5.15.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "cargo:zvariant_utils",
+   "version": "4.2.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "tauri-plugin-single-instance"
+   ]
+  },
+  {
+   "id": "npm:@babel/code-frame",
+   "version": "7.29.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/compat-data",
+   "version": "7.29.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/core",
+   "version": "7.29.13",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/generator",
+   "version": "7.29.14",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/helper-compilation-targets",
+   "version": "7.29.13",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/helper-globals",
+   "version": "7.29.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/helper-module-imports",
+   "version": "7.29.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/helper-module-transforms",
+   "version": "7.29.14",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/helper-plugin-utils",
+   "version": "7.29.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/helper-string-parser",
+   "version": "7.29.14",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/helper-validator-identifier",
+   "version": "7.29.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/helper-validator-option",
+   "version": "7.29.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/helpers",
+   "version": "7.29.14",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/parser",
+   "version": "7.29.14",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/plugin-transform-react-jsx-self",
+   "version": "7.29.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/plugin-transform-react-jsx-source",
+   "version": "7.29.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/runtime",
+   "version": "7.29.14",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "i18next",
+    "react-i18next"
+   ]
+  },
+  {
+   "id": "npm:@babel/template",
+   "version": "7.29.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/traverse",
+   "version": "7.29.14",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@babel/types",
+   "version": "7.29.14",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/aix-ppc64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/android-arm",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/android-arm64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/android-x64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/darwin-arm64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/darwin-x64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/freebsd-arm64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/freebsd-x64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/linux-arm",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/linux-arm64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/linux-ia32",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/linux-loong64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/linux-mips64el",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/linux-ppc64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/linux-riscv64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/linux-s390x",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/linux-x64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/netbsd-arm64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/netbsd-x64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/openbsd-arm64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/openbsd-x64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/openharmony-arm64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/sunos-x64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/win32-arm64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/win32-ia32",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@esbuild/win32-x64",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@jridgewell/gen-mapping",
+   "version": "0.3.13",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@jridgewell/remapping",
+   "version": "2.3.5",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@jridgewell/resolve-uri",
+   "version": "3.1.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@jridgewell/sourcemap-codec",
+   "version": "1.6.0",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@jridgewell/trace-mapping",
+   "version": "0.3.31",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@rolldown/pluginutils",
+   "version": "1.0.0-rc.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-android-arm-eabi",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-android-arm64",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-android-x64",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-darwin-arm64",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-darwin-x64",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-freebsd-arm64",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-freebsd-x64",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-arm-gnueabihf",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-arm-musleabihf",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-arm64-gnu",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-arm64-musl",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-loong64-gnu",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-loong64-musl",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-ppc64-gnu",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-ppc64-musl",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-riscv64-gnu",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-riscv64-musl",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-s390x-gnu",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-x64-gnu",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-linux-x64-musl",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-openbsd-x64",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-openharmony-arm64",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-win32-arm64-msvc",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-win32-ia32-msvc",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-win32-x64-gnu",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@rollup/rollup-win32-x64-msvc",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-darwin-arm64",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-darwin-x64",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-linux-arm-gnueabihf",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-linux-arm64-gnu",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-linux-arm64-musl",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-linux-riscv64-gnu",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-linux-x64-gnu",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-linux-x64-musl",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-win32-arm64-msvc",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-win32-ia32-msvc",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@tauri-apps/cli-win32-x64-msvc",
+   "version": "2.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "build",
+   "via": [
+    "@tauri-apps/cli"
+   ]
+  },
+  {
+   "id": "npm:@types/babel__core",
+   "version": "7.20.5",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@types/babel__generator",
+   "version": "7.27.0",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@types/babel__template",
+   "version": "7.4.4",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@types/babel__traverse",
+   "version": "7.28.0",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:@types/estree",
+   "version": "1.0.10",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:baseline-browser-mapping",
+   "version": "2.11.37",
+   "license": "Apache-2.0",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:browserslist",
+   "version": "4.29.5",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:caniuse-lite",
+   "version": "1.0.30001826",
+   "license": "CC-BY-4.0",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:convert-source-map",
+   "version": "2.0.0",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:csstype",
+   "version": "3.2.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@types/react",
+    "@types/react-dom"
+   ]
+  },
+  {
+   "id": "npm:debug",
+   "version": "4.4.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:electron-to-chromium",
+   "version": "1.5.485",
+   "license": "ISC",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:esbuild",
+   "version": "0.28.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:escalade",
+   "version": "3.2.0",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:fdir",
+   "version": "6.5.0",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:fsevents",
+   "version": "2.3.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:gensync",
+   "version": "1.0.0-beta.2",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:html-parse-stringify",
+   "version": "3.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "react-i18next"
+   ]
+  },
+  {
+   "id": "npm:js-tokens",
+   "version": "4.0.0",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:jsesc",
+   "version": "3.1.0",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:json5",
+   "version": "2.2.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:lru-cache",
+   "version": "5.1.1",
+   "license": "ISC",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:ms",
+   "version": "2.1.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:nanoid",
+   "version": "3.3.20",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:node-releases",
+   "version": "2.0.64",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:picocolors",
+   "version": "1.1.1",
+   "license": "ISC",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:picomatch",
+   "version": "4.0.7",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:postcss",
+   "version": "8.5.33",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:react-refresh",
+   "version": "0.18.0",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:rollup",
+   "version": "4.68.3",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:scheduler",
+   "version": "0.28.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "react-dom"
+   ]
+  },
+  {
+   "id": "npm:semver",
+   "version": "6.3.2",
+   "license": "ISC",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:source-map-js",
+   "version": "1.2.2",
+   "license": "BSD-3-Clause",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:tinyglobby",
+   "version": "0.2.17",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react",
+    "vite"
+   ]
+  },
+  {
+   "id": "npm:update-browserslist-db",
+   "version": "1.3.4",
+   "license": "MIT",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  },
+  {
+   "id": "npm:use-sync-external-store",
+   "version": "1.7.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "react-i18next"
+   ]
+  },
+  {
+   "id": "npm:void-elements",
+   "version": "3.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "react-i18next"
+   ]
+  },
+  {
+   "id": "npm:yallist",
+   "version": "3.1.1",
+   "license": "ISC",
+   "kind": "build",
+   "via": [
+    "@vitejs/plugin-react"
+   ]
+  }
+ ]
+}

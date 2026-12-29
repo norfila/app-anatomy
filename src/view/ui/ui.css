@@ -1,0 +1,41 @@
+/* Only the page to click on. Colors and controls come from page.css and app-anatomy.css. */
+h3{margin:18px 0 6px;font-size:14px;font-weight:600}
+.soft{color:var(--as-soft);font-size:14px}
+.bar{flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.bar .as-check{margin-left:auto}
+.as-tools a{display:inline-flex;align-items:center;height:40px;padding:0 14px;border:1px solid var(--p-edge);border-radius:4px;color:inherit;text-decoration:none;white-space:nowrap}
+.as-tools a:hover{background:var(--p-tint)}
+#status,.error{margin:12px 0;padding:10px 14px;border-radius:4px;background:var(--as-tint);border-left:3px solid var(--as-accent);overflow-wrap:anywhere}
+#status.bad,.error{border-left-color:#d33c3c}
+.error.busy{border-left-color:var(--as-accent)}
+:is(#status,.error).busy::before{content:"";display:inline-block;width:13px;height:13px;margin-right:10px;vertical-align:-2px;border:2px solid var(--as-edge);border-top-color:var(--as-text);border-radius:50%;animation:turn .8s linear infinite}
+@keyframes turn{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){:is(#status,.error).busy::before{animation-duration:4s}}
+#anonymous-note{margin:-6px 0 16px}
+.app{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;align-items:center;padding:16px 0;border-top:1px solid var(--as-line)}
+.app:last-child{border-bottom:1px solid var(--as-line)}
+.app h2{margin:0;font-size:17px}
+.app .as-tools{flex-wrap:wrap}
+.notes{grid-column:1/-1;display:grid;gap:4px;font-size:14px}
+.notes button,.link{padding:0;background:none;border:0;color:var(--as-accent);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.empty{padding:40px 0;border-top:1px solid var(--as-line);color:var(--as-soft)}
+.end .left{margin-right:auto}
+.folders{max-height:250px;overflow:auto;border:1px solid var(--as-line);border-radius:4px}
+.folders li{display:flex;align-items:center;gap:12px;min-height:40px;padding:4px 12px}
+.folders li+li{border-top:1px solid var(--as-line)}
+.folders .name{flex:1;min-width:0;padding:4px 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left;background:none;border:0}
+.folders button.name{cursor:pointer}
+.folders button.name:hover{text-decoration:underline}
+.folders .tag{font-size:12px;color:var(--as-soft);white-space:nowrap}
+.path{margin-bottom:8px}
+.path input,.field input{height:40px;min-width:0;padding:0 12px;font:inherit;color:inherit;background:none;border:1px solid var(--as-edge);border-radius:4px}
+.path input{flex:1}
+#drives{flex-wrap:wrap}
+#drives:not(:empty){margin-bottom:8px}
+.field{display:grid;gap:5px;margin:14px 0}
+.field>span{font-size:14px;font-weight:600}
+.field select{justify-self:start;min-width:220px}
+#ask-more{margin-top:12px;font-size:14px}
+#ask-more summary{cursor:pointer}
+#ask-more ul{max-height:200px;margin-top:8px;overflow:auto;overflow-wrap:anywhere;color:var(--as-soft)}
+@media (max-width:640px){.app{grid-template-columns:minmax(0,1fr)}.bar .as-check{margin-left:0}.as-tools a,.as-tools button{padding:0 11px}}

@@ -1,0 +1,5718 @@
+{
+"cargo:android-wakelock@0.1.0": {
+"license": "MIT",
+"about": "Safe and ergonomic Rust bindings to the Android WakeLock API"
+},
+"cargo:android_logger@0.13.3": {
+"license": "MIT OR Apache-2.0",
+"about": "A logging implementation for `log` which hooks to android log output."
+},
+"cargo:anyhow@1.0.66": {
+"license": "MIT OR Apache-2.0",
+"about": "Flexible concrete Error type built on std::error::Error"
+},
+"cargo:anyhow@1.0.98": {
+"license": "MIT OR Apache-2.0",
+"about": "Flexible concrete Error type built on std::error::Error"
+},
+"cargo:arboard@3.4.0": {
+"license": "MIT OR Apache-2.0",
+"about": "Image and text handling for the OS clipboard."
+},
+"cargo:askama@0.14.0": {
+"license": "MIT OR Apache-2.0",
+"about": "Type-safe, compiled Jinja-like templates for Rust"
+},
+"cargo:async-process@1.8.1": {
+"license": "Apache-2.0 OR MIT",
+"about": "Async interface for working with processes"
+},
+"cargo:async-recursion@1.1.1": {
+"license": "MIT OR Apache-2.0",
+"about": "Recursion for async functions"
+},
+"cargo:async-trait@0.1.80": {
+"license": "MIT OR Apache-2.0",
+"about": "Type erasure for async trait methods"
+},
+"cargo:backtrace@0.3.73": {
+"license": "MIT OR Apache-2.0",
+"about": "A library to acquire a stack trace (backtrace) at runtime in a Rust program."
+},
+"cargo:brotli@3.3.4": {
+"license": "BSD-3-Clause/MIT",
+"about": "A brotli compressor and decompressor that with an interface avoiding the rust stdlib. This makes it suitable for embedded devices and kernels. It is designed with a pluggable allocator so that the sta"
+},
+"cargo:brotli@3.5.0": {
+"license": "BSD-3-Clause OR MIT",
+"about": "A brotli compressor and decompressor that with an interface avoiding the rust stdlib. This makes it suitable for embedded devices and kernels. It is designed with a pluggable allocator so that the sta"
+},
+"cargo:bytemuck@1.23.2": {
+"license": "Zlib OR Apache-2.0 OR MIT",
+"about": "A crate for mucking around with piles of bytes."
+},
+"cargo:bytes@1.10.1": {
+"license": "MIT",
+"about": "Types and traits for working with bytes"
+},
+"cargo:bytes@1.11.1": {
+"license": "MIT",
+"about": "Types and traits for working with bytes"
+},
+"cargo:bytes@1.2.1": {
+"license": "MIT",
+"about": "Types and traits for working with bytes"
+},
+"cargo:cab@0.6.0": {
+"license": "MIT",
+"about": "Read/write Windows cabinet (CAB) files"
+},
+"cargo:cacao@0.4.0-beta2": {
+"license": "MIT OR MPL-2.0+",
+"about": "Rust bindings for AppKit (macOS/Airyx/GNUStep, beta) and UIKit (iOS/tvOS, alpha)."
+},
+"cargo:cfg-if@1.0.0": {
+"license": "MIT/Apache-2.0",
+"about": "A macro to ergonomically define an item depending on a large number of #[cfg] parameters. Structured like an if-else chain, the first matching branch is the item that gets emitted."
+},
+"cargo:chrono@0.4.23": {
+"license": "MIT/Apache-2.0",
+"about": "Date and time library for Rust"
+},
+"cargo:chrono@0.4.41": {
+"license": "MIT OR Apache-2.0",
+"about": "Date and time library for Rust"
+},
+"cargo:cidr-utils@0.5.11": {
+"license": "MIT",
+"about": "This crate provides data structures and functions to deal with IPv4 CIDRs and IPv6 CIDRs."
+},
+"cargo:clap@4.5.53": {
+"license": "MIT OR Apache-2.0",
+"about": "A simple to use, efficient, and full-featured Command Line Argument Parser"
+},
+"cargo:clipboard-master@4.0.0-beta.6": {
+"license": "MIT",
+"about": "Simple utility crate to monitor clipboard changes"
+},
+"cargo:color-eyre@0.5.11": {
+"license": "MIT OR Apache-2.0",
+"about": "An error report handler for panics and eyre::Reports for colorful, consistent, and well formatted error reports for all kinds of errors."
+},
+"cargo:confy@0.4.0": {
+"license": "MIT/X11 OR Apache-2.0",
+"about": "Boilerplate-free configuration management"
+},
+"cargo:console_error_panic_hook@0.1.7": {
+"license": "Apache-2.0/MIT",
+"about": "A panic hook for `wasm32-unknown-unknown` that logs panics to `console.error`"
+},
+"cargo:cpal@0.15.3": {
+"license": "Apache-2.0",
+"about": "Low-level cross-platform audio I/O library in pure Rust."
+},
+"cargo:crossbeam-queue@0.3.11": {
+"license": "MIT OR Apache-2.0",
+"about": "Concurrent queues"
+},
+"cargo:ctrlc@3.4.4": {
+"license": "MIT/Apache-2.0",
+"about": "Easy Ctrl-C handler for Rust projects"
+},
+"cargo:dashmap@5.5.3": {
+"license": "MIT",
+"about": "Blazing fast concurrent HashMap for Rust."
+},
+"cargo:dasp@0.11.0": {
+"license": "MIT OR Apache-2.0",
+"about": "A crate providing the fundamentals for working with audio PCM DSP."
+},
+"cargo:dbus-crossroads@0.5.2": {
+"license": "Apache-2.0/MIT",
+"about": "Framework for writing D-Bus method handlers"
+},
+"cargo:dbus@0.9.7": {
+"license": "Apache-2.0/MIT",
+"about": "Bindings to D-Bus, which is a bus commonly used on Linux for inter-process communication."
+},
+"cargo:default-net@0.22.0": {
+"license": "MIT",
+"about": "Cross-platform library for network interface and gateway"
+},
+"cargo:directories-next@2.0.0": {
+"license": "MIT OR Apache-2.0",
+"about": "A tiny mid-level library that provides platform-specific standard locations of directories for config, cache and other data on Linux, Windows and macOS by leveraging the mechanisms defined by the XDG "
+},
+"cargo:dirs-next@2.0.0": {
+"license": "MIT OR Apache-2.0",
+"about": "A tiny low-level library that provides platform-specific standard locations of directories for config, cache and other data on Linux, Windows, macOS and Redox by leveraging the mechanisms defined by t"
+},
+"cargo:dirs@4.0.0": {
+"license": "MIT OR Apache-2.0",
+"about": "A tiny low-level library that provides platform-specific standard locations of directories for config, cache and other data on Linux, Windows, macOS and Redox by leveraging the mechanisms defined by t"
+},
+"cargo:dirs@5.0.1": {
+"license": "MIT OR Apache-2.0",
+"about": "A tiny low-level library that provides platform-specific standard locations of directories for config, cache and other data on Linux, Windows, macOS and Redox by leveraging the mechanisms defined by t"
+},
+"cargo:dlopen@0.1.8": {
+"license": "MIT",
+"about": "Library for opening and operating on dynamic link libraries (also known as shared objects or shared libraries). This is a modern and more flexible alternative to the already existing libraries like li"
+},
+"cargo:drm@0.12.0": {
+"license": "MIT",
+"about": "Safe, low-level bindings to the Direct Rendering Manager API"
+},
+"cargo:encoding_rs@0.8.35": {
+"license": "(Apache-2.0 OR MIT) AND BSD-3-Clause",
+"about": "A Gecko-oriented implementation of the Encoding Standard"
+},
+"cargo:enum-primitive-derive@0.2.2": {
+"license": "MIT",
+"about": "enum_primitive implementation using procedural macros to have a custom derive"
+},
+"cargo:env_logger@0.11.6": {
+"license": "MIT OR Apache-2.0",
+"about": "A logging implementation for `log` which is configured via an environment variable."
+},
+"cargo:env_logger@0.9.3": {
+"license": "MIT OR Apache-2.0",
+"about": "A logging implementation for `log` which is configured via an environment variable."
+},
+"cargo:evdev@0.11.5": {
+"license": "Apache-2.0 OR MIT",
+"about": "evdev interface for Linux"
+},
+"cargo:filetime@0.2.18": {
+"license": "MIT/Apache-2.0",
+"about": "Platform-agnostic accessors of timestamps in File metadata"
+},
+"cargo:filetime@0.2.23": {
+"license": "MIT/Apache-2.0",
+"about": "Platform-agnostic accessors of timestamps in File metadata"
+},
+"cargo:flexi_logger@0.27.4": {
+"license": "MIT OR Apache-2.0",
+"about": "An easy-to-configure and flexible logger that writes logs to stderr or stdout and/or to files. It allows custom logline formats, and it allows changing the log specification at runtime. It also allows"
+},
+"cargo:flutter_rust_bridge@1.80.1": {
+"license": "MIT",
+"about": "High-level memory-safe binding generator for Flutter/Dart   Rust"
+},
+"cargo:fon@0.6.0": {
+"license": "Apache-2.0 OR MIT OR BSL-1.0",
+"about": "Rust audio types, resampling, processing and mixing library."
+},
+"cargo:fontdb@0.23.0": {
+"license": "MIT",
+"about": "A simple, in-memory font database with CSS-like queries."
+},
+"cargo:fruitbasket@0.10.0": {
+"license": "Apache-2.0",
+"about": "Framework for running Rust programs in a Mac 'app bundle' environment."
+},
+"cargo:fsevent@2.1.2": {
+"license": "MIT",
+"about": "Rust bindings to the fsevent-sys macOS API for file changes notifications"
+},
+"cargo:fuser@0.16.0": {
+"license": "MIT",
+"about": "Filesystem in Userspace (FUSE) for Rust"
+},
+"cargo:futures-util@0.3.25": {
+"license": "MIT OR Apache-2.0",
+"about": "Common utilities and extension traits for the futures-rs library."
+},
+"cargo:futures-util@0.3.31": {
+"license": "MIT OR Apache-2.0",
+"about": "Common utilities and extension traits for the futures-rs library."
+},
+"cargo:futures@0.3.25": {
+"license": "MIT OR Apache-2.0",
+"about": "An implementation of futures and streams featuring zero allocations, composability, and iterator-like interfaces."
+},
+"cargo:futures@0.3.30": {
+"license": "MIT OR Apache-2.0",
+"about": "An implementation of futures and streams featuring zero allocations, composability, and iterator-like interfaces."
+},
+"cargo:gstreamer-app@0.16.5": {
+"license": "MIT/Apache-2.0",
+"about": "Rust bindings for GStreamer App library"
+},
+"cargo:gstreamer-video@0.16.7": {
+"license": "MIT/Apache-2.0",
+"about": "Rust bindings for GStreamer Video library"
+},
+"cargo:gstreamer@0.16.7": {
+"license": "MIT/Apache-2.0",
+"about": "Rust bindings for GStreamer"
+},
+"cargo:gtk@0.18.1": {
+"license": "MIT",
+"about": "Rust bindings for the GTK+ 3 library"
+},
+"cargo:image@0.24.9": {
+"license": "MIT OR Apache-2.0",
+"about": "Imaging library. Provides basic image processing and encoders/decoders for common image formats."
+},
+"cargo:include_dir@0.7.4": {
+"license": "MIT",
+"about": "Embed the contents of a directory in your binary"
+},
+"cargo:itertools@0.10.5": {
+"license": "MIT/Apache-2.0",
+"about": "Extra iterator adaptors, iterator methods, free functions, and macros."
+},
+"cargo:jni@0.22.5": {
+"license": "MIT OR Apache-2.0",
+"about": "Rust bindings to the JNI"
+},
+"cargo:jxl@0.8.0": {
+"license": "BSD-3-Clause",
+"about": "High performance Rust implementation of a JPEG XL decoder"
+},
+"cargo:kcp-sys@0.1.0": {
+"license": "MIT",
+"about": "Safe bindings for KCP transport protocol"
+},
+"cargo:keepawake@0.4.3": {
+"license": "MIT",
+"about": "Keep your computer awake"
+},
+"cargo:lazy_static@1.4.0": {
+"license": "MIT/Apache-2.0",
+"about": "A macro for declaring lazily evaluated statics in Rust."
+},
+"cargo:lazy_static@1.5.0": {
+"license": "MIT OR Apache-2.0",
+"about": "A macro for declaring lazily evaluated statics in Rust."
+},
+"cargo:libc@0.2.171": {
+"license": "MIT OR Apache-2.0",
+"about": "Raw FFI bindings to platform libraries like libc."
+},
+"cargo:libloading@0.8.4": {
+"license": "ISC",
+"about": "Bindings around the platform's dynamic library loading primitives with greatly improved memory safety."
+},
+"cargo:libpulse-binding@2.28.1": {
+"license": "MIT OR Apache-2.0",
+"about": "A Rust language binding for the PulseAudio libpulse library."
+},
+"cargo:libpulse-simple-binding@2.28.1": {
+"license": "MIT OR Apache-2.0",
+"about": "A Rust language binding for the PulseAudio libpulse-simple library."
+},
+"cargo:libsamplerate-sys@0.1.12": {
+"license": "BSD-2-Clause",
+"about": "FFI bindings for libsamplerate"
+},
+"cargo:log@0.4.17": {
+"license": "MIT OR Apache-2.0",
+"about": "A lightweight logging facade for Rust"
+},
+"cargo:log@0.4.22": {
+"license": "MIT OR Apache-2.0",
+"about": "A lightweight logging facade for Rust"
+},
+"cargo:log@0.4.27": {
+"license": "MIT OR Apache-2.0",
+"about": "A lightweight logging facade for Rust"
+},
+"cargo:mac_address@1.1.4": {
+"license": "MIT OR Apache-2.0",
+"about": "Cross-platform retrieval of a network interface MAC address."
+},
+"cargo:mac_address@1.1.7": {
+"license": "MIT OR Apache-2.0",
+"about": "Cross-platform retrieval of a network interface MAC address."
+},
+"cargo:machine-uid@0.2.0": {
+"license": "MIT",
+"about": "Get os native machine id without root permission."
+},
+"cargo:machine-uid@0.3.0": {
+"license": "MIT",
+"about": "Get os native machine id without root permission."
+},
+"cargo:md5@0.7.0": {
+"license": "Apache-2.0/MIT",
+"about": "The package provides the MD5 hash function."
+},
+"cargo:mime_guess@2.0.4": {
+"license": "MIT",
+"about": "A simple crate for detection of a file's MIME type by its extension."
+},
+"cargo:moxcms@0.9.3": {
+"license": "BSD-3-Clause OR Apache-2.0",
+"about": "Simple Color Management in Rust"
+},
+"cargo:mp4parse@0.17.0": {
+"license": "MPL-2.0",
+"about": "Parser for ISO base media file format (mp4)"
+},
+"cargo:napi-derive@3.8.0": {
+"license": "MIT",
+"about": "N-API procedural macros"
+},
+"cargo:napi@3.17.0": {
+"license": "MIT",
+"about": "N-API bindings"
+},
+"cargo:native-windows-gui@1.0.13": {
+"license": "MIT",
+"about": "A rust library to develop native GUI applications on the desktop for Microsoft Windows. Native-windows-gui wraps the native win32 window controls in a rustic API"
+},
+"cargo:ndk@0.7.0": {
+"license": "MIT OR Apache-2.0",
+"about": "Safe Rust bindings to the Android NDK"
+},
+"cargo:nix@0.29.0": {
+"license": "MIT",
+"about": "Rust friendly bindings to *nix APIs"
+},
+"cargo:nokhwa@0.10.7": {
+"license": "Apache-2.0",
+"about": "A Simple-to-use, cross-platform Rust Webcam Capture Library"
+},
+"cargo:num_cpus@1.16.0": {
+"license": "MIT OR Apache-2.0",
+"about": "Get the number of CPUs on a machine."
+},
+"cargo:objc2@0.5.2": {
+"license": "MIT",
+"about": "Objective-C interface and runtime bindings"
+},
+"cargo:objc_id@0.1.1": {
+"license": "MIT",
+"about": "Rust smart pointers for Objective-C reference counting."
+},
+"cargo:once_cell@1.19.0": {
+"license": "MIT OR Apache-2.0",
+"about": "Single assignment cells and lazy values."
+},
+"cargo:openssl@0.10.78": {
+"license": "Apache-2.0",
+"about": "OpenSSL bindings"
+},
+"cargo:osascript@0.3.0": {
+"license": "BSD-3-Clause",
+"about": "Provides simplified access to JavaScript via OSA on macOS."
+},
+"cargo:palette@0.5.0": {
+"license": "MIT OR Apache-2.0",
+"about": "Makes linear color calculations and conversion easy and accessible for anyone."
+},
+"cargo:parking_lot@0.12.3": {
+"license": "MIT OR Apache-2.0",
+"about": "More compact and efficient implementations of the standard synchronization primitives."
+},
+"cargo:percent-encoding@2.3.1": {
+"license": "MIT OR Apache-2.0",
+"about": "Percent encoding and decoding"
+},
+"cargo:pic-scale@0.7.17": {
+"license": "BSD-3-Clause OR Apache-2.0",
+"about": "High performance image scaling"
+},
+"cargo:piet-coregraphics@0.6.2": {
+"license": "MIT/Apache-2.0",
+"about": "CoreGraphics backend for piet 2D graphics abstraction."
+},
+"cargo:piet@0.6.2": {
+"license": "MIT/Apache-2.0",
+"about": "An abstraction for 2D graphics."
+},
+"cargo:portable-pty@0.8.1": {
+"license": "MIT",
+"about": "Cross platform pty interface"
+},
+"cargo:proc-macro2@1.0.101": {
+"license": "MIT OR Apache-2.0",
+"about": "A substitute implementation of the compiler's `proc_macro` API to decouple token-based libraries from the procedural macro use case."
+},
+"cargo:protobuf-codegen@3.2.0": {
+"license": "MIT",
+"about": "Code generator for rust-protobuf. Includes a library to invoke programmatically (e. g. from `build.rs`) and `protoc-gen-rust` binary."
+},
+"cargo:protobuf-codegen@3.7.2": {
+"license": "MIT",
+"about": "Code generator for rust-protobuf. Includes a library to invoke programmatically (e. g. from `build.rs`) and `protoc-gen-rs` binary."
+},
+"cargo:protobuf@3.2.0": {
+"license": "MIT",
+"about": "Rust implementation of Google protocol buffers"
+},
+"cargo:protobuf@3.7.2": {
+"license": "MIT",
+"about": "Rust implementation of Google protocol buffers"
+},
+"cargo:qrcode-generator@4.1.9": {
+"license": "MIT",
+"about": "Generate QR Code matrices and images in RAW, PNG and SVG formats."
+},
+"cargo:quick_cache@0.8.0": {
+"license": "MIT",
+"about": "Lightweight and high performance concurrent cache"
+},
+"cargo:quote@1.0.41": {
+"license": "MIT OR Apache-2.0",
+"about": "Quasi-quoting macro quote!(...)"
+},
+"cargo:rand@0.8.5": {
+"license": "MIT OR Apache-2.0",
+"about": "Random number generators and other randomness functionality."
+},
+"cargo:rawler@0.8.0": {
+"license": "LGPL-2.1",
+"about": "A library to extract images and metadata from camera raw formats"
+},
+"cargo:rayon@1.12.0": {
+"license": "MIT OR Apache-2.0",
+"about": "Simple work-stealing parallelism for Rust"
+},
+"cargo:regex@1.11.1": {
+"license": "MIT OR Apache-2.0",
+"about": "An implementation of regular expressions for Rust. This implementation uses finite automata and guarantees linear time matching on all inputs."
+},
+"cargo:regex@1.4.6": {
+"license": "MIT OR Apache-2.0",
+"about": "An implementation of regular expressions for Rust. This implementation uses finite automata and guarantees linear time matching on all inputs."
+},
+"cargo:regex@1.7.0": {
+"license": "MIT OR Apache-2.0",
+"about": "An implementation of regular expressions for Rust. This implementation uses finite automata and guarantees linear time matching on all inputs."
+},
+"cargo:repng@0.2.2": {
+"license": "MIT",
+"about": "The PNG encoder that no one asked for."
+},
+"cargo:reqwest@0.12.28": {
+"license": "MIT OR Apache-2.0",
+"about": "higher level HTTP client library"
+},
+"cargo:ringbuf@0.3.3": {
+"license": "MIT/Apache-2.0",
+"about": "Lock-free SPSC FIFO ring buffer with direct access to inner data"
+},
+"cargo:rs-vips@0.7.0": {
+"license": "MIT",
+"about": "Safe bindings for libvips"
+},
+"cargo:rubato@0.12.0": {
+"license": "MIT",
+"about": "Asynchronous resampling library intended for audio data"
+},
+"cargo:rustls-native-certs@0.8.1": {
+"license": "Apache-2.0 OR ISC OR MIT",
+"about": "rustls-native-certs allows rustls to use the platform native certificate store"
+},
+"cargo:rustls-pki-types@1.15.1": {
+"license": "MIT OR Apache-2.0",
+"about": "Shared types for the rustls PKI ecosystem"
+},
+"cargo:rustls-platform-verifier@0.6.2": {
+"license": "MIT OR Apache-2.0",
+"about": "rustls-platform-verifier supports verifying TLS certificates in rustls with the operating system verifier"
+},
+"cargo:samplerate@0.2.4": {
+"license": "BSD-2-Clause",
+"about": "A library based on libsamplerate for converting samplerates"
+},
+"cargo:sanitize-filename@0.3.0": {
+"license": "MIT",
+"about": "A simple filename sanitizer, based on Node's sanitize-filename"
+},
+"cargo:sciter-rs@0.5.57": {
+"license": "MIT",
+"about": "Rust bindings for Sciter - Embeddable HTML/CSS/script engine (cross-platform desktop GUI toolkit). Also capable with DirectX / OpenGL."
+},
+"cargo:serde@1.0.147": {
+"license": "MIT OR Apache-2.0",
+"about": "A generic serialization/deserialization framework"
+},
+"cargo:serde@1.0.228": {
+"license": "MIT OR Apache-2.0",
+"about": "A generic serialization/deserialization framework"
+},
+"cargo:serde_derive@1.0.147": {
+"license": "MIT OR Apache-2.0",
+"about": "Macros 1.1 implementation of #[derive(Serialize, Deserialize)]"
+},
+"cargo:serde_derive@1.0.228": {
+"license": "MIT OR Apache-2.0",
+"about": "Macros 1.1 implementation of #[derive(Serialize, Deserialize)]"
+},
+"cargo:serde_json@1.0.118": {
+"license": "MIT OR Apache-2.0",
+"about": "A JSON serialization file format"
+},
+"cargo:serde_repr@0.1.19": {
+"license": "MIT OR Apache-2.0",
+"about": "Derive Serialize and Deserialize that delegates to the underlying repr of a C-like enum."
+},
+"cargo:sha2@0.10.8": {
+"license": "MIT OR Apache-2.0",
+"about": "Pure Rust implementation of the SHA-2 hash function family including SHA-224, SHA-256, SHA-384, and SHA-512."
+},
+"cargo:shutdown_hooks@0.1.0": {
+"license": "MIT",
+"about": "Shutdown hooks for Rust. Currently a friendly wrapper around atexit, will eventually allow you to remove hooks"
+},
+"cargo:socket2@0.3.19": {
+"license": "MIT/Apache-2.0",
+"about": "Utilities for handling networking sockets with a maximal amount of configuration possible intended."
+},
+"cargo:sodiumoxide@0.2.7": {
+"license": "MIT OR Apache-2.0",
+"about": "Fast cryptographic library for Rust (bindings to libsodium)"
+},
+"cargo:softbuffer@0.4.5": {
+"license": "MIT OR Apache-2.0",
+"about": "Cross-platform software buffer"
+},
+"cargo:stunclient@0.4.1": {
+"license": "MIT/Apache-2.0",
+"about": "Simple STUN client for resolving external IP address and port of a UDP socket"
+},
+"cargo:syn@2.0.106": {
+"license": "MIT OR Apache-2.0",
+"about": "Parser for Rust source code"
+},
+"cargo:sys-locale@0.3.1": {
+"license": "MIT OR Apache-2.0",
+"about": "Small and lightweight library to obtain the active system locale"
+},
+"cargo:sysinfo@0.29.10": {
+"license": "MIT",
+"about": "Library to get system information such as processes, CPUs, disks, components and networks"
+},
+"cargo:system_shutdown@4.0.1": {
+"license": "MIT/Apache-2.0",
+"about": "Rust library for shut down, reboot or log out operations."
+},
+"cargo:tao@0.25.0": {
+"license": "Apache-2.0",
+"about": "Cross-platform window manager library."
+},
+"cargo:tauri-winrt-notification@0.1.3": {
+"license": "MIT OR Apache-2.0",
+"about": "An incomplete wrapper over the WinRT toast api"
+},
+"cargo:terminfo@0.8.0": {
+"license": "WTFPL",
+"about": "Terminal information."
+},
+"cargo:termios@0.3.3": {
+"license": "MIT",
+"about": "Safe bindings for the termios library."
+},
+"cargo:tfc@0.7.0": {
+"license": "MIT OR Apache-2.0",
+"about": "The Fat Controller. A library for simulating mouse and keyboard events."
+},
+"cargo:thiserror@1.0.37": {
+"license": "MIT OR Apache-2.0",
+"about": "derive(Error)"
+},
+"cargo:thiserror@1.0.61": {
+"license": "MIT OR Apache-2.0",
+"about": "derive(Error)"
+},
+"cargo:time@0.3.44": {
+"license": "MIT OR Apache-2.0",
+"about": "Date and time library. Fully interoperable with the standard library. Mostly compatible with #![no_std]."
+},
+"cargo:tiny-skia@0.11.4": {
+"license": "BSD-3-Clause",
+"about": "A tiny Skia subset ported to Rust."
+},
+"cargo:tokio-native-tls@0.3.1": {
+"license": "MIT",
+"about": "An implementation of TLS/SSL streams for Tokio using native-tls giving an implementation of TLS for nonblocking I/O streams."
+},
+"cargo:tokio-rustls@0.26.0": {
+"license": "MIT/Apache-2.0",
+"about": "Asynchronous TLS/SSL streams for Tokio using Rustls."
+},
+"cargo:tokio-tungstenite@0.29.0": {
+"license": "MIT",
+"about": "Tokio binding for Tungstenite, the Lightweight stream-based WebSocket implementation"
+},
+"cargo:tokio-util@0.7.15": {
+"license": "MIT",
+"about": "Additional utilities for working with Tokio."
+},
+"cargo:tokio-util@0.7.4": {
+"license": "MIT",
+"about": "Additional utilities for working with Tokio."
+},
+"cargo:tokio@1.21.2": {
+"license": "MIT",
+"about": "An event-driven, non-blocking I/O platform for writing asynchronous I/O backed applications."
+},
+"cargo:tokio@1.44.2": {
+"license": "MIT",
+"about": "An event-driven, non-blocking I/O platform for writing asynchronous I/O backed applications."
+},
+"cargo:toml@0.7.8": {
+"license": "MIT OR Apache-2.0",
+"about": "A native Rust encoder and decoder of TOML-formatted files and streams. Provides implementations of the standard Serialize/Deserialize traits for TOML data to facilitate deserializing and serializing R"
+},
+"cargo:totp-rs@5.5.1": {
+"license": "MIT",
+"about": "RFC-compliant TOTP implementation with ease of use as a goal and additionnal QoL features."
+},
+"cargo:tracing@0.1.41": {
+"license": "MIT",
+"about": "Application-level tracing for Rust."
+},
+"cargo:tray-icon@0.21.3": {
+"license": "MIT OR Apache-2.0",
+"about": "Create tray icons for desktop applications"
+},
+"cargo:ttf-parser@0.25.1": {
+"license": "MIT OR Apache-2.0",
+"about": "A high-level, safe, zero-allocation font parser for TrueType, OpenType, and AAT."
+},
+"cargo:tungstenite@0.29.0": {
+"license": "MIT OR Apache-2.0",
+"about": "Lightweight stream-based WebSocket implementation"
+},
+"cargo:unicode-segmentation@1.11.0": {
+"license": "MIT/Apache-2.0",
+"about": "This crate provides Grapheme Cluster, Word and Sentence boundaries according to Unicode Standard Annex #29 rules."
+},
+"cargo:url@2.5.2": {
+"license": "MIT OR Apache-2.0",
+"about": "URL library for Rust, based on the WHATWG URL Standard"
+},
+"cargo:users@0.11.0": {
+"license": "MIT",
+"about": "Library for accessing Unix users and groups"
+},
+"cargo:utf16string@0.2.0": {
+"license": "MIT OR Apache-2.0",
+"about": "String types to work directly with UTF-16 encoded strings"
+},
+"cargo:uuid@1.16.0": {
+"license": "Apache-2.0 OR MIT",
+"about": "A library to generate and parse UUIDs."
+},
+"cargo:uuid@1.8.0": {
+"license": "Apache-2.0 OR MIT",
+"about": "A library to generate and parse UUIDs."
+},
+"cargo:wallpaper@3.2.0": {
+"license": "Unlicense",
+"about": "Gets and sets the desktop wallpaper/background."
+},
+"cargo:wasm-bindgen@0.2.100": {
+"license": "MIT OR Apache-2.0",
+"about": "Easy support for interacting between JS and Rust."
+},
+"cargo:wayland-client@0.31.11": {
+"license": "MIT",
+"about": "Bindings to the standard C implementation of the wayland protocol, client side."
+},
+"cargo:wayland-protocols-wlr@0.3.9": {
+"license": "MIT",
+"about": "Generated API for the WLR wayland protocol extensions"
+},
+"cargo:wayland-protocols@0.32.9": {
+"license": "MIT",
+"about": "Generated API for the officials wayland protocol extensions"
+},
+"cargo:web-sys@0.3.77": {
+"license": "MIT OR Apache-2.0",
+"about": "Bindings for all Web APIs, a procedurally generated crate from WebIDL"
+},
+"cargo:webm@1.1.0": {
+"license": "MPL-2.0",
+"about": "Rust idiomatic wrapper to libwebm"
+},
+"cargo:webpki-roots@1.0.12": {
+"license": "CDLA-Permissive-2.0",
+"about": "Mozilla's CA root certificates for use with webpki"
+},
+"cargo:webrtc@0.13.0": {
+"license": "MIT OR Apache-2.0",
+"about": "A pure Rust implementation of WebRTC API"
+},
+"cargo:whoami@1.6.0": {
+"license": "Apache-2.0 OR BSL-1.0 OR MIT",
+"about": "Retrieve the current user and environment."
+},
+"cargo:widestring@1.1.0": {
+"license": "MIT OR Apache-2.0",
+"about": "A wide string Rust library for converting to and from wide strings, such as those often used in Windows API or other FFI libaries. Both `u16` and `u32` string types are provided, including support for"
+},
+"cargo:windows-service@0.6.0": {
+"license": "MIT OR Apache-2.0",
+"about": "A crate that provides facilities for management and implementation of windows services"
+},
+"cargo:windows-strings@0.3.1": {
+"license": "MIT OR Apache-2.0",
+"about": "Windows string types"
+},
+"cargo:windows@0.61.1": {
+"license": "MIT OR Apache-2.0",
+"about": "Rust for Windows"
+},
+"cargo:winit@0.30.9": {
+"license": "Apache-2.0",
+"about": "Cross-platform window creation library."
+},
+"cargo:winreg@0.11.0": {
+"license": "MIT",
+"about": "Rust bindings to MS Windows Registry API"
+},
+"cargo:wol-rs@1.0.1": {
+"license": "MIT",
+"about": "Wake-on-LAN utility"
+},
+"cargo:x11-clipboard@0.8.1": {
+"license": "MIT",
+"about": "x11 clipboard support for Rust."
+},
+"cargo:x11rb@0.12.0": {
+"license": "MIT OR Apache-2.0",
+"about": "Rust bindings to X11"
+},
+"cargo:x11rb@0.13.1": {
+"license": "MIT OR Apache-2.0",
+"about": "Rust bindings to X11"
+},
+"cargo:xattr@1.4.0": {
+"license": "MIT/Apache-2.0",
+"about": "unix extended filesystem attributes"
+},
+"cargo:xxhash-rust@0.8.18": {
+"license": "BSL-1.0",
+"about": "Implementation of xxhash"
+},
+"cargo:yuv@0.8.23": {
+"license": "BSD-3-Clause OR Apache-2.0",
+"about": "High performance utilities for YUV format handling and conversion."
+},
+"cargo:zbus@3.15.2": {
+"license": "MIT",
+"about": "API for D-Bus communication"
+},
+"cargo:zstd@0.13.1": {
+"license": "MIT",
+"about": "Binding for the zstd compression library."
+},
+"cargo:zstd@0.9.2+zstd.1.5.1": {
+"license": "MIT",
+"about": "Binding for the zstd compression library."
+},
+"gem:active_model_serializers@0.10.16": {
+"license": "MIT",
+"about": "Conventions-based JSON generation for Rails."
+},
+"gem:addressable@2.10.0": {
+"license": "Apache-2.0",
+"about": "URI Implementation"
+},
+"gem:aws-sdk-core@3.274.0": {
+"license": "Apache-2.0",
+"about": "AWS SDK for Ruby - Core"
+},
+"gem:aws-sdk-s3@1.245.2": {
+"license": "Apache-2.0",
+"about": "AWS SDK for Ruby - Amazon S3"
+},
+"gem:base58@0.2.3": {
+"license": "MIT",
+"about": "Base58 is a Ruby library for converting ints or binaries to and from base58."
+},
+"gem:blurhash@0.1.8": {
+"license": "MIT",
+"about": "Encode an image as a small string that can saved in the database and used to show a blurred preview before the real image loads"
+},
+"gem:bootsnap@1.27.0": {
+"license": "MIT",
+"about": "Boot large ruby/rails apps faster"
+},
+"gem:browser@6.2.0": {
+"license": "MIT",
+"about": "Do some browser detection with Ruby."
+},
+"gem:charlock_holmes@0.7.9": {
+"license": "MIT",
+"about": "Character encoding detection, brought to you by ICU"
+},
+"gem:chewy@8.4.1": {
+"license": "MIT",
+"about": "Elasticsearch ODM client wrapper"
+},
+"gem:cocoon@1.2.15": {
+"license": "MIT",
+"about": "gem that enables easier nested forms with standard forms, formtastic and simple-form"
+},
+"gem:color_diff@0.2": {
+"license": "MIT",
+"about": "Calculate rgb color distances using CIEDE2000 formula"
+},
+"gem:concurrent-ruby@1.3.8": {
+"license": "MIT",
+"about": "Modern concurrency tools for Ruby. Inspired by Erlang, Clojure, Scala, Haskell, F#, C#, Java, and classic concurrency patterns."
+},
+"gem:connection_pool@3.0.3": {
+"license": "MIT",
+"about": "Generic connection pool for Ruby"
+},
+"gem:csv@3.3.7": {
+"license": "Ruby OR BSD-2-Clause",
+"about": "CSV Reading and Writing"
+},
+"gem:devise-two-factor@6.4.1": {
+"license": "MIT",
+"about": "Barebones two-factor authentication with Devise"
+},
+"gem:devise@5.0.4": {
+"license": "MIT",
+"about": "Flexible authentication solution for Rails with Warden"
+},
+"gem:devise_pam_authenticatable2@9.2.0": {
+"license": "MIT",
+"about": "Devise PAM authentication module using rpam2"
+},
+"gem:discard@2.0.0": {
+"license": "MIT",
+"about": "ActiveRecord soft-deletes done right"
+},
+"gem:doorkeeper@5.9.10": {
+"license": "MIT",
+"about": "OAuth 2 provider for Rails and Grape"
+},
+"gem:dotenv@3.2.0": {
+"license": "MIT",
+"about": "Loads environment variables from `.env`."
+},
+"gem:faraday-httpclient@2.0.2": {
+"license": "MIT",
+"about": "Faraday adapter for HTTPClient"
+},
+"gem:fast_blank@1.0.1": {
+"license": "MIT",
+"about": "Fast String blank? implementation"
+},
+"gem:fastimage@2.4.3": {
+"license": "MIT",
+"about": "FastImage - Image info fast"
+},
+"gem:fastlane@2.241.2": {
+"license": "MIT",
+"about": "The easiest way to build and release mobile apps."
+},
+"gem:fog-core@2.7.0": {
+"license": "MIT",
+"about": "Shared classes and tests for fog providers and services."
+},
+"gem:fog-openstack@1.1.5": {
+"license": "MIT",
+"about": "OpenStack fog provider gem"
+},
+"gem:haml-rails@3.1.0": {
+"license": "MIT",
+"about": "let your Gemfile do the configuring"
+},
+"gem:hcaptcha@7.1.0": {
+"license": "MIT",
+"about": "Ruby helpers for hCaptcha"
+},
+"gem:hiredis-client@0.31.0": {
+"license": "MIT",
+"about": "Hiredis binding for redis-client"
+},
+"gem:htmlentities@4.4.2": {
+"license": "MIT",
+"about": "Encode/decode HTML entities"
+},
+"gem:http@5.3.1": {
+"license": "MIT",
+"about": "HTTP should be easy"
+},
+"gem:http_accept_language@2.1.1": {
+"license": "MIT",
+"about": "Find out which locale the user preferes by reading the languages they specified in their browser"
+},
+"gem:httplog@1.8.0": {
+"license": "MIT",
+"about": "Log outgoing HTTP requests."
+},
+"gem:i18n@1.15.2": {
+"license": "MIT",
+"about": "New wave Internationalization support for Ruby"
+},
+"gem:inline_svg@1.10.0": {
+"license": "MIT",
+"about": "Embeds an SVG document, inline."
+},
+"gem:ipaddr@1.3.2": {
+"license": "Ruby OR BSD-2-Clause",
+"about": "A class to manipulate an IP address in ruby"
+},
+"gem:irb@1.19.0": {
+"license": "Ruby OR BSD-2-Clause",
+"about": "Interactive Ruby command-line tool for REPL (Read Eval Print Loop)."
+},
+"gem:jd-paperclip-azure@3.0.0": {
+"license": "MIT",
+"about": "Paperclip-Azure is a Paperclip storage driver for storing files in a Microsoft Azure Blob"
+},
+"gem:json-canonicalization@1.0.0": {
+"license": "Unlicense",
+"about": "JSON Canonicalization for Ruby."
+},
+"gem:json-ld-preloaded@3.3.2": {
+"license": "Unlicense",
+"about": "JSON-LD with preloaded contexts for RDF.rb."
+},
+"gem:json-ld@3.3.2": {
+"license": "Unlicense",
+"about": "JSON-LD reader/writer for Ruby."
+},
+"gem:json@2.21.2": {
+"license": "Ruby",
+"about": "JSON Implementation for Ruby"
+},
+"gem:kaminari@1.3.3": {
+"license": "MIT",
+"about": "A pagination engine plugin for Rails 4+ and other modern frameworks"
+},
+"gem:kt-paperclip@8.0.1": {
+"license": "MIT",
+"about": "File attachments as attributes for ActiveRecord"
+},
+"gem:link_header@0.0.8": {
+"license": "MIT",
+"about": "Converts conforming link headers to and from text, LinkHeader objects and corresponding (JSON-friendly) Array representations, also HTML link elements."
+},
+"gem:linzer@0.8.2": {
+"license": "MIT",
+"about": "An implementation of HTTP Messages Signatures (RFC9421)"
+},
+"gem:lograge@0.16.0": {
+"license": "MIT",
+"about": "Tame Rails' multi-line logging into a single line per request"
+},
+"gem:mail@2.9.1": {
+"license": "MIT",
+"about": "Mail provides a nice Ruby DSL for making, sending and reading emails."
+},
+"gem:mario-redis-lock@1.2.1": {
+"license": "MIT",
+"about": "Yet another Ruby distributed lock using Redis, with emphasis in transparency."
+},
+"gem:mime-types@3.7.1": {
+"license": "MIT",
+"about": "The mime-types library provides a library and registry for information about MIME content type definitions"
+},
+"gem:mutex_m@0.3.0": {
+"license": "Ruby OR BSD-2-Clause",
+"about": "Mixin to extend objects to be handled like a Mutex."
+},
+"gem:net-http@0.10.0": {
+"license": "Ruby OR BSD-2-Clause",
+"about": "HTTP client api for Ruby."
+},
+"gem:net-ldap@0.22.0": {
+"license": "MIT",
+"about": "Net::LDAP for Ruby (also called net-ldap) implements client access for the Lightweight Directory Access Protocol (LDAP), an IETF standard protocol for accessing distributed directory services"
+},
+"gem:nokogiri@1.19.7": {
+"license": "MIT",
+"about": "Nokogiri (鋸) makes it easy and painless to work with XML and HTML from Ruby."
+},
+"gem:omniauth-rails_csrf_protection@2.0.1": {
+"license": "MIT",
+"about": "Provides CSRF protection on OmniAuth request endpoint on Rails application."
+},
+"gem:omniauth-saml@2.2.5": {
+"license": "MIT",
+"about": "A generic SAML strategy for OmniAuth."
+},
+"gem:omniauth@2.4.3": {
+"license": "MIT",
+"about": "A generalized Rack framework for multiple-provider authentication."
+},
+"gem:omniauth_openid_connect@0.8.2": {
+"license": "MIT",
+"about": "OpenID Connect Strategy for OmniAuth"
+},
+"gem:opentelemetry-api@1.12.0": {
+"license": "Apache-2.0",
+"about": "A stats collection and distributed tracing framework"
+},
+"gem:opentelemetry-exporter-otlp@0.37.1": {
+"license": "Apache-2.0",
+"about": "OTLP exporter for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-active_job@0.13.0": {
+"license": "Apache-2.0",
+"about": "ActiveJob instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-active_model_serializers@0.25.0": {
+"license": "Apache-2.0",
+"about": "Active Model Serializers instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-concurrent_ruby@0.25.0": {
+"license": "Apache-2.0",
+"about": "ConcurrentRuby instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-excon@0.29.2": {
+"license": "Apache-2.0",
+"about": "Excon instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-faraday@0.33.0": {
+"license": "Apache-2.0",
+"about": "Faraday instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-http@0.31.0": {
+"license": "Apache-2.0",
+"about": "HTTP instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-http_client@0.29.1": {
+"license": "Apache-2.0",
+"about": "HttpClient instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-net_http@0.30.0": {
+"license": "Apache-2.0",
+"about": "Net::HTTP instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-pg@0.37.2": {
+"license": "Apache-2.0",
+"about": "PG (PostgreSQL) instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-rack@0.32.0": {
+"license": "Apache-2.0",
+"about": "Rack instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-rails@0.42.0": {
+"license": "Apache-2.0",
+"about": "Rails instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-redis@0.29.1": {
+"license": "Apache-2.0",
+"about": "Redis instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-instrumentation-sidekiq@0.29.1": {
+"license": "Apache-2.0",
+"about": "Sidekiq instrumentation for the OpenTelemetry framework"
+},
+"gem:opentelemetry-sdk@1.14.0": {
+"license": "Apache-2.0",
+"about": "A stats collection and distributed tracing framework"
+},
+"gem:ox@2.14.30": {
+"license": "MIT",
+"about": "A fast XML parser and object serializer."
+},
+"gem:parslet@2.0.0": {
+"license": "MIT",
+"about": "Parser construction library with great error reporting in Ruby."
+},
+"gem:pg@1.7.1": {
+"license": "BSD-2-Clause",
+"about": "Pg is the Ruby interface to the PostgreSQL RDBMS"
+},
+"gem:pghero@4.1.0": {
+"license": "MIT",
+"about": "A performance dashboard for Postgres"
+},
+"gem:premailer-rails@1.12.0": {
+"license": "MIT",
+"about": "Easily create styled HTML emails in Rails."
+},
+"gem:prometheus_exporter@2.3.1": {
+"license": "MIT",
+"about": "Prometheus Exporter"
+},
+"gem:propshaft@1.3.2": {
+"license": "MIT",
+"about": "Deliver assets for Rails."
+},
+"gem:public_suffix@7.1.0": {
+"license": "MIT",
+"about": "Domain name parser based on the Public Suffix List."
+},
+"gem:puma@8.2.0": {
+"license": "BSD-3-Clause",
+"about": "A Ruby/Rack web server built for parallelism."
+},
+"gem:pundit@2.5.2": {
+"license": "MIT",
+"about": "OO authorization for Rails"
+},
+"gem:rack-attack@6.8.0": {
+"license": "MIT",
+"about": "Block & throttle abusive requests"
+},
+"gem:rack-cors@3.0.0": {
+"license": "MIT",
+"about": "Middleware for enabling Cross-Origin Resource Sharing in Rack apps"
+},
+"gem:rack-proxy@2.0.2": {
+"license": "MIT",
+"about": "A request/response rewriting HTTP proxy. A Rack app."
+},
+"gem:rails-i18n@8.1.2": {
+"license": "MIT",
+"about": "Common locale data and translations for Rails i18n."
+},
+"gem:rails@8.1.4.1": {
+"license": "MIT",
+"about": "Full-stack web application framework."
+},
+"gem:rdf-normalize@0.7.0": {
+"license": "Unlicense",
+"about": "RDF Graph normalizer for Ruby."
+},
+"gem:redcarpet@3.6.1": {
+"license": "MIT",
+"about": "Markdown that smells nice"
+},
+"gem:redis@6.1.1": {
+"license": "MIT",
+"about": "A Ruby client library for Redis"
+},
+"gem:rqrcode@3.2.0": {
+"license": "MIT",
+"about": "A library to encode QR Codes"
+},
+"gem:ruby-progressbar@1.13.0": {
+"license": "MIT",
+"about": "Ruby/ProgressBar is a flexible text progress bar library for Ruby."
+},
+"gem:ruby-vips@2.3.0": {
+"license": "MIT",
+"about": "A fast image processing library with low memory needs"
+},
+"gem:rubyzip@3.9.0": {
+"license": "BSD-2-Clause",
+"about": "rubyzip is a ruby module for reading and writing zip files"
+},
+"gem:sanitize@7.0.4": {
+"license": "MIT",
+"about": "Allowlist-based HTML and CSS sanitizer."
+},
+"gem:scenic@1.9.0": {
+"license": "MIT",
+"about": "Support for database views in Rails migrations"
+},
+"gem:sidekiq-bulk@0.2.0": {
+"license": "MIT",
+"about": "Give your workers more to do!"
+},
+"gem:sidekiq-scheduler@6.0.2": {
+"license": "MIT",
+"about": "Light weight job scheduling extension for Sidekiq"
+},
+"gem:sidekiq-unique-jobs@8.1.0": {
+"license": "MIT",
+"about": "Sidekiq middleware that prevents duplicates jobs"
+},
+"gem:sidekiq@8.1.8": {
+"license": "LGPL-3.0",
+"about": "Simple, efficient background processing for Ruby"
+},
+"gem:simple-navigation@4.5.0": {
+"license": "MIT",
+"about": "simple-navigation is a ruby library for creating navigations (with multiple levels) for your Rails, Sinatra or Padrino application."
+},
+"gem:simple_form@5.4.1": {
+"license": "MIT",
+"about": "Forms made easy!"
+},
+"gem:stoplight@6.0.1": {
+"license": "MIT",
+"about": "Traffic control for code."
+},
+"gem:strong_migrations@2.8.0": {
+"license": "MIT",
+"about": "Catch unsafe migrations in development"
+},
+"gem:thor@1.5.0": {
+"license": "MIT",
+"about": "Thor is a toolkit for building powerful command-line interfaces."
+},
+"gem:tty-prompt@0.23.1": {
+"license": "MIT",
+"about": "A beautiful and powerful interactive command line prompt."
+},
+"gem:tzinfo-data@1.2026.6": {
+"license": "MIT",
+"about": "Timezone Data for TZInfo"
+},
+"gem:uts58@0.2.6": {
+"license": "BSD-2-Clause",
+"about": "Ruby implementation of Unicode UTS58"
+},
+"gem:webauthn@3.5.2": {
+"license": "MIT",
+"about": "WebAuthn ruby server library"
+},
+"gem:xorcist@1.1.3": {
+"license": "MIT",
+"about": "Blazing-fast-cross-platform-monkey-patch-free string XOR"
+},
+"go:connectrpc.com/connect/v2@2.2.0": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:gitea.com/gitea/go-org/v2@2.0.0": {
+"license": "MIT",
+"about": ""
+},
+"go:gitea.com/lunny/dingtalk_webhook@0.0.0-20171025031554-e3534c89ef96": {
+"license": "MIT",
+"about": ""
+},
+"go:gitea.com/lunny/levelqueue@0.5.1": {
+"license": "MIT",
+"about": ""
+},
+"go:gitea.dev/actionslib@1.8.0": {
+"license": "MIT",
+"about": ""
+},
+"go:gitea.dev/sdk@1.6.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/42wim/httpsig@1.3.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/42wim/sshsig@0.0.0-20260317195500-b9f38cf0d432": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:github.com/Azure/go-ntlmssp@0.1.1": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/Necoro/html2text@0.0.0-20250804200300-7bf1ce1c7347": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/ProtonMail/go-crypto@1.5.2": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/PuerkitoBio/goquery@1.14.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/SaveTheRbtz/zstd-seekable-format-go/pkg@0.10.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/alecthomas/chroma/v3@3.1.1": {
+"license": "MIT AND OFL-1.1",
+"about": ""
+},
+"go:github.com/blevesearch/bleve/v2@2.6.4": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:github.com/bohde/codel@0.2.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/bradfitz/gomemcache@0.0.0-20260422231931-4d751bb6e37c": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:github.com/buildkite/terminal-to-html/v3@3.18.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/caddyserver/certmagic@0.25.6": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:github.com/charmbracelet/git-lfs-transfer@0.1.1-0.20260812203852-971c0284dc33": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/coder/websocket@1.8.17": {
+"license": "ISC",
+"about": ""
+},
+"go:github.com/dlclark/regexp2/v2@2.16.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/dsnet/compress@0.0.2-0.20230904184137-39efe44ab707": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/dustin/go-humanize@1.1.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/editorconfig/editorconfig-core-go/v2@2.7.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/emersion/go-imap@1.2.1": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/felixge/fgprof@0.9.5": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/fsnotify/fsnotify@1.10.1": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/getkin/kin-openapi@0.154.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/github/smimesign@0.2.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/go-chi/chi/v5@5.5.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/go-chi/cors@1.2.2": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/go-co-op/gocron/v2@2.23.2": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/go-enry/go-enry/v2@2.9.6": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:github.com/go-ldap/ldap/v3@3.4.15": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/go-redsync/redsync/v4@4.18.2": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/go-sql-driver/mysql@1.11.0": {
+"license": "MPL-2.0",
+"about": ""
+},
+"go:github.com/go-webauthn/webauthn@0.18.2": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/gogs/chardet@0.0.0-20211120154057-b7413eaefb8f": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/gogs/go-gogs-client@0.0.0-20210131175652-1d7215cd8d85": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/golang-jwt/jwt/v5@5.4.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/google/go-github/v93@93.0.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/google/pprof@0.0.0-20261213200306-ca7c90aa472b": {
+"license": "Apache-2.0 AND BSD-3-Clause",
+"about": ""
+},
+"go:github.com/gorilla/feeds@1.2.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/gorilla/sessions@1.4.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/hashicorp/go-version@1.9.0": {
+"license": "MPL-2.0",
+"about": ""
+},
+"go:github.com/hashicorp/golang-lru/v2@2.0.7": {
+"license": "MPL-2.0",
+"about": ""
+},
+"go:github.com/huandu/xstrings@1.6.12": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/jhillyerd/enmime/v2@2.5.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/kballard/go-shellquote@0.0.0-20180428030007-95032a82bc51": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/klauspost/compress@1.21.0": {
+"license": "BSD-3-Clause AND Apache-2.0 AND MIT",
+"about": ""
+},
+"go:github.com/letsencrypt/pebble/v2@2.10.3": {
+"license": "MPL-2.0",
+"about": ""
+},
+"go:github.com/lib/pq@1.12.3": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/markbates/goth@1.82.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/mattn/go-isatty@0.0.24": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/mattn/go-sqlite3@1.14.55": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/meilisearch/meilisearch-go@0.38.1": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/mholt/acmez/v3@3.2.0": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:github.com/mholt/archives@0.1.5": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/microcosm-cc/bluemonday@1.0.27": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/microsoft/go-mssqldb@1.12.0": {
+"license": "BSD-3-Clause AND MIT",
+"about": ""
+},
+"go:github.com/minio/minio-go/v7@7.4.1": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:github.com/msteinert/pam/v2@2.1.0": {
+"license": "BSD-2-Clause",
+"about": ""
+},
+"go:github.com/opencontainers/go-digest@1.0.0": {
+"license": "Apache-2.0 AND CC-BY-SA-4.0",
+"about": ""
+},
+"go:github.com/opencontainers/image-spec@1.1.1": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:github.com/pquerna/otp@1.5.0": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:github.com/prometheus/client_golang@1.25.0": {
+"license": "Apache-2.0 AND BSD-3-Clause",
+"about": ""
+},
+"go:github.com/quasoft/websspi@1.1.2": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/redis/go-redis/v9@9.24.1": {
+"license": "BSD-2-Clause",
+"about": ""
+},
+"go:github.com/robfig/cron/v3@3.0.1": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/santhosh-tekuri/jsonschema/v6@6.0.3": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:github.com/sergi/go-diff@1.4.5": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/stretchr/testify@1.12.1": {
+"license": "MIT AND BSD-3-Clause AND ISC",
+"about": ""
+},
+"go:github.com/syndtr/goleveldb@1.0.0": {
+"license": "BSD-2-Clause",
+"about": ""
+},
+"go:github.com/ulikunitz/xz@0.5.18": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:github.com/urfave/cli-docs/v3@3.2.0": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/urfave/cli/v3@3.16.2": {
+"license": "MIT",
+"about": ""
+},
+"go:github.com/wneessen/go-mail@0.8.2": {
+"license": "MIT AND BSD-3-Clause",
+"about": ""
+},
+"go:github.com/yuin/goldmark@1.8.8": {
+"license": "MIT",
+"about": ""
+},
+"go:gitlab.com/gitlab-org/api/client-go/v3@3.71.0": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:go.yaml.in/yaml/v4@4.0.0": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:golang.org/x/crypto@0.52.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:golang.org/x/crypto@0.62.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:golang.org/x/image@0.49.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:golang.org/x/mod@0.44.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:golang.org/x/net@0.65.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:golang.org/x/oauth2@0.38.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:golang.org/x/sync@0.25.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:golang.org/x/sys@0.51.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:golang.org/x/text@0.45.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:google.golang.org/grpc@1.86.0": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:google.golang.org/protobuf@1.36.12": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:gopkg.in/ini.v1@1.68.0": {
+"license": "Apache-2.0",
+"about": ""
+},
+"go:modernc.org/sqlite@1.64.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:mvdan.cc/xurls/v2@2.7.0": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:xorm.io/builder@0.3.13": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"go:xorm.io/xorm@1.7.1": {
+"license": "BSD-3-Clause",
+"about": ""
+},
+"gradle:androidx.activity:activity-compose@1.13.0": {
+"license": "Apache-2.0",
+"about": "Compose integration with Activity"
+},
+"gradle:androidx.activity:activity-compose@1.8.2": {
+"license": "Apache-2.0",
+"about": "Compose integration with Activity"
+},
+"gradle:androidx.appcompat:appcompat@1.8.0": {
+"license": "Apache-2.0",
+"about": "Provides backwards-compatible implementations of UI-related Android SDK functionality, including dark mode and Material theming."
+},
+"gradle:androidx.browser:browser@1.10.0": {
+"license": "Apache-2.0",
+"about": "Provides support for embedding Custom Tabs in an app."
+},
+"gradle:androidx.cardview:cardview@1.0.0": {
+"license": "Apache-2.0",
+"about": "Android Support CardView v7"
+},
+"gradle:androidx.compose.material3:material3@1.2.1": {
+"license": "Apache-2.0",
+"about": "Compose Material You Design Components library"
+},
+"gradle:androidx.compose.ui:ui-tooling@1.1.1": {
+"license": "Apache-2.0",
+"about": "Compose tooling library. This library exposes information to our tools for better IDE support."
+},
+"gradle:androidx.compose.ui:ui@1.1.1": {
+"license": "Apache-2.0",
+"about": "Compose UI primitives. This library contains the primitives that form the Compose UI Toolkit, such as drawing, measurement and layout."
+},
+"gradle:androidx.concurrent:concurrent-futures@1.2.0": {
+"license": "Apache-2.0",
+"about": "Androidx implementation of Guava's ListenableFuture"
+},
+"gradle:androidx.constraintlayout:constraintlayout@2.2.2": {
+"license": "Apache-2.0",
+"about": "This library offers a flexible and adaptable way to position and animate widgets"
+},
+"gradle:androidx.core:core-ktx@1.19.1": {
+"license": "Apache-2.0",
+"about": "Kotlin extensions for 'core' artifact"
+},
+"gradle:androidx.documentfile:documentfile@1.1.0": {
+"license": "Apache-2.0",
+"about": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part o"
+},
+"gradle:androidx.fragment:fragment-ktx@1.9.1": {
+"license": "Apache-2.0",
+"about": "Kotlin extensions for 'fragment' artifact"
+},
+"gradle:androidx.glance:glance-appwidget@1.1.1": {
+"license": "Apache-2.0",
+"about": "Glance-appwidgets allows developers to build layouts for Android AppWidgets using a Jetpack Compose-style API."
+},
+"gradle:androidx.lifecycle:lifecycle-livedata-ktx@2.11.0": {
+"license": "Apache-2.0",
+"about": "Kotlin extensions for 'livedata' artifact"
+},
+"gradle:androidx.lifecycle:lifecycle-runtime-ktx@2.6.2": {
+"license": "Apache-2.0",
+"about": "Kotlin extensions for 'lifecycle' artifact"
+},
+"gradle:androidx.lifecycle:lifecycle-viewmodel-ktx@2.11.0": {
+"license": "Apache-2.0",
+"about": "Kotlin extensions for 'viewmodel' artifact"
+},
+"gradle:androidx.localbroadcastmanager:localbroadcastmanager@1.1.0": {
+"license": "Apache-2.0",
+"about": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part o"
+},
+"gradle:androidx.media3:media3-datasource-cronet@1.10.0": {
+"license": "Apache-2.0",
+"about": "Media3 Cronet DataSource module"
+},
+"gradle:androidx.media3:media3-datasource-okhttp@1.10.0": {
+"license": "Apache-2.0",
+"about": "Media3 OkHttp DataSource module"
+},
+"gradle:androidx.media:media@1.6.0": {
+"license": "Apache-2.0",
+"about": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part o"
+},
+"gradle:androidx.media:media@1.7.1": {
+"license": "Apache-2.0",
+"about": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part o"
+},
+"gradle:androidx.preference:preference@1.2.1": {
+"license": "Apache-2.0",
+"about": "AndroidX Preference"
+},
+"gradle:androidx.recyclerview:recyclerview@1.4.0": {
+"license": "Apache-2.0",
+"about": "Android Support RecyclerView"
+},
+"gradle:androidx.room3:room3-runtime@3.0.3": {
+"license": "Apache-2.0",
+"about": "Android Room-Runtime"
+},
+"gradle:androidx.room3:room3-rxjava3@3.0.3": {
+"license": "Apache-2.0",
+"about": "Android Room RXJava3"
+},
+"gradle:androidx.sqlite:sqlite-bundled@2.7.1": {
+"license": "Apache-2.0",
+"about": "The implementation of SQLite library using the bundled SQLite."
+},
+"gradle:androidx.swiperefreshlayout:swiperefreshlayout@1.2.0": {
+"license": "Apache-2.0",
+"about": "The Support Library is a static library that you can add to your Android application in order to use APIs that are either not available for older platform versions or utility APIs that aren't a part o"
+},
+"gradle:androidx.viewpager2:viewpager2@1.1.0": {
+"license": "Apache-2.0",
+"about": "AndroidX Widget ViewPager2"
+},
+"gradle:androidx.webkit:webkit@1.15.0": {
+"license": "Apache-2.0",
+"about": "The Jetpack Webkit Library is a static library you can add to your Android application in order to use android.webkit APIs that are not available for older platform versions."
+},
+"gradle:androidx.work:work-runtime-ktx@2.9.1": {
+"license": "Apache-2.0",
+"about": "Android WorkManager Kotlin Extensions"
+},
+"gradle:androidx.work:work-runtime@2.11.2": {
+"license": "Apache-2.0",
+"about": "Android WorkManager runtime library"
+},
+"gradle:androidx.work:work-rxjava3@2.11.2": {
+"license": "Apache-2.0",
+"about": "Android WorkManager RxJava3 interoperatibility library"
+},
+"gradle:ch.acra:acra-core@5.14.2": {
+"license": "Apache-2.0",
+"about": "Publishes reports of Android application crashes to an end point."
+},
+"gradle:co.touchlab:kermit@2.2.0": {
+"license": "Apache-2.0",
+"about": "Kermit The Log"
+},
+"gradle:com.android.tools:desugar_jdk_libs@2.1.4": {
+"license": "GPL-2.0 WITH Classpath-exception-2.0",
+"about": "This project contains a small subset of OpenJDK libraries simplified for use on older runtimes. This is not an official Google product."
+},
+"gradle:com.android.tools:desugar_jdk_libs_nio@2.1.5": {
+"license": "GPL-2.0 WITH Classpath-exception-2.0",
+"about": "This project contains a small subset of OpenJDK libraries simplified for use on older runtimes. This is not an official Google product."
+},
+"gradle:com.caverock:androidsvg-aar@1.4": {
+"license": "Apache-2.0",
+"about": "SVG rendering library for Android."
+},
+"gradle:com.evernote:android-state@1.4.1": {
+"license": "EPL-1.0",
+"about": "Android library to save object states into a bundle."
+},
+"gradle:com.github.bumptech.glide:glide@4.16.0": {
+"license": "Simplified BSD License OR Apache-2.0",
+"about": "A fast and efficient image loading library for Android focused on smooth scrolling."
+},
+"gradle:com.google.android.exoplayer:exoplayer-core@2.19.1": {
+"license": "Apache-2.0",
+"about": "The ExoPlayer library core module."
+},
+"gradle:com.google.android.exoplayer:exoplayer-dash@2.19.1": {
+"license": "Apache-2.0",
+"about": "The ExoPlayer library DASH module."
+},
+"gradle:com.google.android.exoplayer:exoplayer-database@2.19.1": {
+"license": "Apache-2.0",
+"about": "The ExoPlayer database module."
+},
+"gradle:com.google.android.exoplayer:exoplayer-datasource@2.19.1": {
+"license": "Apache-2.0",
+"about": "The ExoPlayer library DataSource module."
+},
+"gradle:com.google.android.exoplayer:exoplayer-hls@2.19.1": {
+"license": "Apache-2.0",
+"about": "The ExoPlayer library HLS module."
+},
+"gradle:com.google.android.exoplayer:exoplayer-smoothstreaming@2.19.1": {
+"license": "Apache-2.0",
+"about": "The ExoPlayer library SmoothStreaming module."
+},
+"gradle:com.google.android.exoplayer:exoplayer-ui@2.19.1": {
+"license": "Apache-2.0",
+"about": "The ExoPlayer library UI module."
+},
+"gradle:com.google.android.exoplayer:extension-mediasession@2.19.1": {
+"license": "Apache-2.0",
+"about": "Media session extension for ExoPlayer."
+},
+"gradle:com.google.android.material:material@1.11.0": {
+"license": "Apache-2.0",
+"about": "Material Components for Android is a static library that you can add to your Android application in order to use APIs that provide implementations of the Material Design specification. Compatible on d"
+},
+"gradle:com.google.android.material:material@1.12.0": {
+"license": "Apache-2.0",
+"about": "Material Components for Android is a static library that you can add to your Android application in order to use APIs that provide implementations of the Material Design specification. Compatible on d"
+},
+"gradle:com.google.code.gson:gson@2.10.1": {
+"license": "Apache-2.0",
+"about": ""
+},
+"gradle:com.google.guava:guava@33.3.1-android": {
+"license": "Apache-2.0",
+"about": "Guava is a suite of core and expanded libraries that include utility classes, Google's collections, I/O classes, and much more."
+},
+"gradle:com.google.protobuf:protobuf-javalite@3.20.1": {
+"license": "BSD-3-Clause",
+"about": "Lite version of Protocol Buffers library. This version is optimized for code size, but does not guarantee API/ABI stability."
+},
+"gradle:com.jakewharton.rxbinding4:rxbinding@4.0.0": {
+"license": "Apache-2.0",
+"about": "RxJava binding APIs for Android's UI widgets."
+},
+"gradle:com.jakewharton:process-phoenix@3.0.0": {
+"license": "Apache-2.0",
+"about": "A special activity which facilitates restarting your application process."
+},
+"gradle:com.russhwolf:multiplatform-settings@1.3.0": {
+"license": "Apache-2.0",
+"about": "A Kotlin Multiplatform library for saving simple key-value data"
+},
+"gradle:com.squareup.okhttp3:okhttp-brotli@5.5.1": {
+"license": "Apache-2.0",
+"about": "Square’s meticulous HTTP client for Java and Kotlin."
+},
+"gradle:com.squareup.okhttp3:okhttp@4.12.0": {
+"license": "Apache-2.0",
+"about": "Square’s meticulous HTTP client for Java and Kotlin."
+},
+"gradle:com.squareup.okhttp3:okhttp@5.5.1": {
+"license": "Apache-2.0",
+"about": "Square’s meticulous HTTP client for Java and Kotlin."
+},
+"gradle:io.coil-kt.coil3:coil-compose@3.6.3": {
+"license": "Apache-2.0",
+"about": "An image loading library for Android and Compose Multiplatform."
+},
+"gradle:io.coil-kt.coil3:coil-network-okhttp@3.6.3": {
+"license": "Apache-2.0",
+"about": "An image loading library for Android and Compose Multiplatform."
+},
+"gradle:io.insert-koin:koin-annotations@4.2.2": {
+"license": "Apache-2.0",
+"about": "KOIN - Kotlin simple Dependency Injection Framework"
+},
+"gradle:io.insert-koin:koin-compose-navigation3@4.2.2": {
+"license": "Apache-2.0",
+"about": "KOIN - Kotlin simple Dependency Injection Framework"
+},
+"gradle:io.insert-koin:koin-compose-viewmodel@4.2.2": {
+"license": "Apache-2.0",
+"about": "KOIN - Kotlin simple Dependency Injection Framework"
+},
+"gradle:io.noties.markwon:core@4.6.2": {
+"license": "Apache-2.0",
+"about": "Core Markwon artifact that includes basic markdown parsing and rendering"
+},
+"gradle:io.noties.markwon:linkify@4.6.2": {
+"license": "Apache-2.0",
+"about": "Markwon plugin to linkify text (based on Android Linkify)"
+},
+"gradle:io.reactivex.rxjava3:rxandroid@3.0.2": {
+"license": "Apache-2.0",
+"about": "RxAndroid"
+},
+"gradle:io.reactivex.rxjava3:rxjava@3.1.12": {
+"license": "Apache-2.0",
+"about": "Reactive Extensions for Java"
+},
+"gradle:org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose@2.11.0": {
+"license": "Apache-2.0",
+"about": "Compose integration with Lifecycle ViewModel"
+},
+"gradle:org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-navigation3@2.11.0": {
+"license": "Apache-2.0",
+"about": "Provides the ViewModel wrapper for nav3."
+},
+"gradle:org.jetbrains.androidx.navigation3:navigation3-ui@1.1.2": {
+"license": "Apache-2.0",
+"about": "Provides a Navigation3 display that uses the building blocks from runtime to create a higher level solution."
+},
+"gradle:org.jetbrains.compose.components:components-resources@1.12.2": {
+"license": "Apache-2.0",
+"about": "Resources for Compose JB"
+},
+"gradle:org.jetbrains.compose.foundation:foundation@1.12.2": {
+"license": "Apache-2.0",
+"about": "Higher level abstractions of the Compose UI primitives. This library is design system agnostic, providing the high-level building blocks for both application and design-system developers"
+},
+"gradle:org.jetbrains.compose.material3:material3@1.11.0-alpha07": {
+"license": "Apache-2.0",
+"about": "Compose Material You Design Components library"
+},
+"gradle:org.jetbrains.compose.runtime:runtime@1.12.2": {
+"license": "Apache-2.0",
+"about": "Tree composition support for code generated by the Compose compiler plugin and corresponding public API"
+},
+"gradle:org.jetbrains.compose.ui:ui-tooling-preview@1.12.2": {
+"license": "Apache-2.0",
+"about": "Compose tooling library API. This library provides the API required to declare @Preview composables in user apps."
+},
+"gradle:org.jetbrains.compose.ui:ui@1.12.2": {
+"license": "Apache-2.0",
+"about": "Compose UI primitives. This library contains the primitives that form the Compose UI Toolkit, such as drawing, measurement and layout."
+},
+"gradle:org.jetbrains.kotlinx:kotlinx-coroutines-android@1.9.0": {
+"license": "Apache-2.0",
+"about": "Coroutines support libraries for Kotlin"
+},
+"gradle:org.jetbrains.kotlinx:kotlinx-coroutines-rx3@1.11.0": {
+"license": "Apache-2.0",
+"about": "Coroutines support libraries for Kotlin"
+},
+"gradle:org.jetbrains.kotlinx:kotlinx-coroutines-swing@1.11.0": {
+"license": "Apache-2.0",
+"about": "Coroutines support libraries for Kotlin"
+},
+"gradle:org.jetbrains.kotlinx:kotlinx-serialization-json@1.13.0": {
+"license": "Apache-2.0",
+"about": "Kotlin multiplatform serialization runtime library"
+},
+"gradle:org.jetbrains.kotlinx:kotlinx-serialization-json@1.8.1": {
+"license": "Apache-2.0",
+"about": "Kotlin multiplatform serialization runtime library"
+},
+"gradle:org.jsoup:jsoup@1.24.1": {
+"license": "MIT",
+"about": "jsoup is a Java library that simplifies working with real-world HTML and XML. It offers an easy-to-use API for URL fetching, data parsing, extraction, and manipulation using DOM API methods, CSS, and "
+},
+"gradle:org.ocpsoft.prettytime:prettytime@5.0.8.Final": {
+"license": "Apache-2.0",
+"about": ""
+},
+"maven:com.apicatalog:titanium-json-ld@1.3.3": {
+"license": "Apache-2.0",
+"about": "A JSON-LD 1.1 Processor & API"
+},
+"maven:com.github.hypfvieh:dbus-java-transport-native-unixsocket@5.2.0": {
+"license": "MIT",
+"about": "dbus-java transport providing unixsocket support when using Java 16+."
+},
+"maven:com.github.ua-parser:uap-java@1.6.1": {
+"license": "Apache-2.0",
+"about": "Java implementation of the UA Parser library. Derives operating system, browser and device metadata from a user-agent string. This library consumes the regular expression rules defined in https://gith"
+},
+"maven:com.google.zxing:core@3.4.0": {
+"license": "Apache-2.0",
+"about": "Core barcode encoding/decoding library"
+},
+"maven:com.google.zxing:javase@3.4.0": {
+"license": "Apache-2.0",
+"about": "Java SE-specific extensions to core ZXing library"
+},
+"maven:com.googlecode.owasp-java-html-sanitizer:java10-shim@20260101.1": {
+"license": "Apache-2.0",
+"about": "Provides an implementation of java8-shim that interoperates with Java >= 10 idioms for immutable collections."
+},
+"maven:com.googlecode.owasp-java-html-sanitizer:java8-shim@20260101.1": {
+"license": "Apache-2.0",
+"about": "Backports @since Java 9 collection factories like List.of onto Java8 in a way that uses the real ones where available, falls back to a conforming implementation on Java8 and JIT compiles well."
+},
+"maven:com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer@20260101.1": {
+"license": "Apache-2.0",
+"about": "Takes third-party HTML and produces HTML that is safe to embed in your web application. Fast and easy to configure."
+},
+"maven:com.sun.xml.messaging.saaj:saaj-impl@2.0.1": {
+"license": "EPL-1.0",
+"about": "Implementation of Jakarta SOAP with Attachments Specification"
+},
+"maven:com.sun.xml.ws:rt@4.0.0": {
+"license": "EPL-1.0",
+"about": "JAX-WS Reference Implementation Runtime"
+},
+"maven:com.webauthn4j:webauthn4j-core@0.32.0.RELEASE": {
+"license": "Apache-2.0",
+"about": "WebAuthn4J Core library"
+},
+"maven:com.webauthn4j:webauthn4j-util@0.32.0.RELEASE": {
+"license": "Apache-2.0",
+"about": "Deprecated package. All classes are moved to webauthn4j-core"
+},
+"maven:commons-io:commons-io@2.18.0": {
+"license": "Apache-2.0",
+"about": "The Apache Commons IO library contains utility classes, stream implementations, file filters, file comparators, endian transformation classes, and much more."
+},
+"maven:dev.resteasy.providers:resteasy-jackson-provider@1.0.0.Final": {
+"license": "Apache-2.0",
+"about": "A Jakarta REST provider for Jackson with RESTEasy"
+},
+"maven:io.setl:rdf-urdna@1.1": {
+"license": "Apache-2.0",
+"about": "An implementation of the URDNA-2015 algorithm which transforms any RDF dataset into a canonical form."
+},
+"maven:jakarta.mail:jakarta.mail-api@2.1.1": {
+"license": "EPL-2.0 OR GPL2 w/ CPE OR BSD-3-Clause",
+"about": "${project.name} ${spec.version} Specification API"
+},
+"maven:jakarta.xml.soap:jakarta.xml.soap-api@3.0.0": {
+"license": "EPL-1.0",
+"about": "Provides the API for creating and building SOAP messages."
+},
+"maven:jakarta.xml.ws:jakarta.xml.ws-api@4.0.0": {
+"license": "EPL-1.0",
+"about": "Jakarta XML Web Services API"
+},
+"maven:org.antlr:antlr4-runtime@4.13.2": {
+"license": "BSD-3-Clause",
+"about": "The ANTLR 4 Runtime"
+},
+"maven:org.apache.commons:commons-text@1.13.0": {
+"license": "Apache-2.0",
+"about": "Apache Commons Text is a set of utility functions and reusable components for the purpose of processing and manipulating text that should be of use in a Java environment."
+},
+"maven:org.apache.directory.server:apacheds-core-annotations@2.0.0.AM27": {
+"license": "Apache-2.0",
+"about": "Annotations used to define a DirectoryService"
+},
+"maven:org.apache.directory.server:apacheds-core-api@2.0.0.AM27": {
+"license": "Apache-2.0",
+"about": "Contains interfaces and helper classes that are part of the ApacheDS Core API."
+},
+"maven:org.apache.directory.server:apacheds-core@2.0.0.AM27": {
+"license": "Apache-2.0",
+"about": "Server's core contains the JNDI provider, interceptors, schema, and database subsystems. The core is the heart of the server without protocols enabled."
+},
+"maven:org.apache.directory.server:apacheds-interceptor-kerberos@2.0.0.AM27": {
+"license": "Apache-2.0",
+"about": "Interceptors used by the ApacheDS kerberos service."
+},
+"maven:org.apache.directory.server:apacheds-server-annotations@2.0.0.AM27": {
+"license": "Apache-2.0",
+"about": "Annotations used to define a LdapServer"
+},
+"maven:org.apache.kerby:kerb-simplekdc@2.1.2": {
+"license": "Apache-2.0",
+"about": "Kerb Simple Kdc"
+},
+"maven:org.apache.kerby:ldap-backend@2.1.2": {
+"license": "Apache-2.0",
+"about": "Ldap identity backend"
+},
+"maven:org.apache.maven:maven-core@3.9.8": {
+"license": "Apache-2.0",
+"about": "Maven Core classes."
+},
+"maven:org.apache.mina:mina-core@2.2.9": {
+"license": "Apache-2.0",
+"about": ""
+},
+"maven:org.apache.santuario:xmlsec@3.0.6": {
+"license": "Apache-2.0",
+"about": "Apache XML Security for Java supports XML-Signature Syntax and Processing, W3C Recommendation 12 February 2002, and XML Encryption Syntax and Processing, W3C Recommendation 10 December 2002. As of ver"
+},
+"maven:org.bouncycastle:bc-fips@2.1.3": {
+"license": "MIT",
+"about": "The BC-FJA 2.1.* series is a FIPS 140-3 certified Java implementation with additional Intel native hardware support for AES-NI and SHA-256 where supported. The package has been certified to FIPS 140-3"
+},
+"maven:org.bouncycastle:bcpkix-fips@2.1.13": {
+"license": "MIT",
+"about": "The Bouncy Castle Java APIs for CMS, PKCS, EAC, TSP, CMP, CRMF, OCSP, S/MIME and certificate generation. The APIs are designed primarily to be used in conjunction with the BC FIPS provider. The APIs m"
+},
+"maven:org.bouncycastle:bctls-fips@2.1.25": {
+"license": "MIT",
+"about": "The Bouncy Castle Java APIs for the TLS, including a JSSE provider. The APIs are designed primarily to be used in conjunction with the BC FIPS provider. The APIs may also be used with other providers "
+},
+"maven:org.checkerframework:checker-qual@4.4.0": {
+"license": "MIT",
+"about": "checker-qual contains annotations (type qualifiers) that a programmerwrites to specify Java code for type-checking by the Checker Framework."
+},
+"maven:org.eclipse.angus:angus-mail@2.0.5": {
+"license": "EPL-2.0 OR GPL2 w/ CPE OR BSD-3-Clause",
+"about": ""
+},
+"maven:org.freemarker:freemarker@2.3.35": {
+"license": "Apache-2.0",
+"about": "FreeMarker is a \"template engine\"; a generic tool to generate text output based on templates."
+},
+"maven:org.infinispan:infinispan-core@16.0.15": {
+"license": "Apache-2.0",
+"about": "Infinispan core module"
+},
+"maven:org.jboss.resteasy:resteasy-client@6.2.19.Final": {
+"license": "Apache-2.0",
+"about": ""
+},
+"maven:org.jboss.resteasy:resteasy-jackson2-provider@6.2.19.Final": {
+"license": "Apache-2.0",
+"about": ""
+},
+"maven:org.jboss.resteasy:resteasy-jaxb-provider@6.2.19.Final": {
+"license": "Apache-2.0",
+"about": ""
+},
+"maven:org.jboss.resteasy:resteasy-multipart-provider@6.2.19.Final": {
+"license": "Apache-2.0",
+"about": ""
+},
+"maven:org.jboss.slf4j:slf4j-jboss-logmanager@2.0.1.Final": {
+"license": "Apache-2.0",
+"about": ""
+},
+"maven:org.openjdk.nashorn:nashorn-core@15.4": {
+"license": "GPL-2.0 WITH Classpath-exception-2.0",
+"about": "Nashorn is an Open Source JavaScript (ECMAScript 5.1 and some 6 features) engine for the JVM."
+},
+"maven:org.snakeyaml:snakeyaml-engine@2.6": {
+"license": "Apache-2.0",
+"about": "Core YAML 1.2 parser and emitter for Java"
+},
+"maven:org.wildfly.common:wildfly-common@1.6.0.Final": {
+"license": "Apache-2.0",
+"about": ""
+},
+"maven:org.yaml:snakeyaml@2.0": {
+"license": "Apache-2.0",
+"about": "YAML 1.1 parser and emitter for Java"
+},
+"npm:@adobe/css-tools@4.5.0": {
+"license": "MIT",
+"about": "A modern CSS parser and stringifier with TypeScript support"
+},
+"npm:@agulbra/uts58@0.2.6": {
+"license": "BSD-2-Clause",
+"about": "UTS #58 web-link extraction for JavaScript."
+},
+"npm:@alpinejs/csp@3.17.6": {
+"license": "MIT",
+"about": "A CSP-friendly build of AlpineJS"
+},
+"npm:@angular/cdk@22.3.0": {
+"license": "MIT",
+"about": "Angular Material Component Development Kit"
+},
+"npm:@angular/common@22.3.0": {
+"license": "MIT",
+"about": "Angular - commonly needed directives and services"
+},
+"npm:@angular/compiler@22.3.0": {
+"license": "MIT",
+"about": "Angular - the compiler library"
+},
+"npm:@angular/core@22.3.0": {
+"license": "MIT",
+"about": "Angular - the core framework"
+},
+"npm:@angular/forms@22.3.0": {
+"license": "MIT",
+"about": "Angular - directives and services for creating forms"
+},
+"npm:@angular/localize@22.3.0": {
+"license": "MIT",
+"about": "Angular - library for localizing messages"
+},
+"npm:@angular/platform-browser@22.3.0": {
+"license": "MIT",
+"about": "Angular - library for using Angular in a web browser"
+},
+"npm:@angular/router@22.3.0": {
+"license": "MIT",
+"about": "Angular - the routing library"
+},
+"npm:@authenio/samlify-xmllint-wasm@1.0.1": {
+"license": "MIT",
+"about": "Validator module powered by xmllint-wasm"
+},
+"npm:@aws-sdk/client-s3@3.296.0": {
+"license": "Apache-2.0",
+"about": "AWS SDK for JavaScript S3 Client for Node.js, Browser and React Native"
+},
+"npm:@aws-sdk/client-s3@3.928.0": {
+"license": "Apache-2.0",
+"about": "AWS SDK for JavaScript S3 Client for Node.js, Browser and React Native"
+},
+"npm:@aws-sdk/s3-request-presigner@3.296.0": {
+"license": "Apache-2.0",
+"about": "[![NPM version](https://img.shields.io/npm/v/@aws-sdk/s3-request-presigner/latest.svg)](https://www.npmjs.com/package/@aws-sdk/s3-request-presigner) [![NPM downloads](https://img.shields.io/npm/dm/@aw"
+},
+"npm:@codemirror/autocomplete@6.20.1": {
+"license": "MIT",
+"about": "Autocompletion for the CodeMirror code editor"
+},
+"npm:@codemirror/autocomplete@6.20.4": {
+"license": "MIT",
+"about": "Autocompletion for the CodeMirror code editor"
+},
+"npm:@codemirror/commands@6.10.3": {
+"license": "MIT",
+"about": "Collection of editing commands for the CodeMirror code editor"
+},
+"npm:@codemirror/commands@6.11.2": {
+"license": "MIT",
+"about": "Collection of editing commands for the CodeMirror code editor"
+},
+"npm:@codemirror/lang-html@6.4.11": {
+"license": "MIT",
+"about": "HTML language support for the CodeMirror code editor"
+},
+"npm:@codemirror/lang-json@6.0.2": {
+"license": "MIT",
+"about": "JSON language support for the CodeMirror code editor"
+},
+"npm:@codemirror/lang-markdown@6.5.0": {
+"license": "MIT",
+"about": "Markdown language support for the CodeMirror code editor"
+},
+"npm:@codemirror/lang-markdown@6.5.3": {
+"license": "MIT",
+"about": "Markdown language support for the CodeMirror code editor"
+},
+"npm:@codemirror/language-data@6.3.1": {
+"license": "MIT",
+"about": "Language metadata and dynamic loading for the CodeMirror code editor"
+},
+"npm:@codemirror/language-data@6.5.2": {
+"license": "MIT",
+"about": "Language metadata and dynamic loading for the CodeMirror code editor"
+},
+"npm:@codemirror/language@6.12.3": {
+"license": "MIT",
+"about": "Language support infrastructure for the CodeMirror code editor"
+},
+"npm:@codemirror/language@6.13.1": {
+"license": "MIT",
+"about": "Language support infrastructure for the CodeMirror code editor"
+},
+"npm:@codemirror/legacy-modes@6.5.2": {
+"license": "MIT",
+"about": "Collection of ported legacy language modes for the CodeMirror code editor"
+},
+"npm:@codemirror/legacy-modes@6.5.5": {
+"license": "MIT",
+"about": "Collection of ported legacy language modes for the CodeMirror code editor"
+},
+"npm:@codemirror/lint@6.9.5": {
+"license": "MIT",
+"about": "Linting support for the CodeMirror code editor"
+},
+"npm:@codemirror/lint@6.9.8": {
+"license": "MIT",
+"about": "Linting support for the CodeMirror code editor"
+},
+"npm:@codemirror/search@6.6.0": {
+"license": "MIT",
+"about": "Search functionality for the CodeMirror code editor"
+},
+"npm:@codemirror/search@6.7.3": {
+"license": "MIT",
+"about": "Search functionality for the CodeMirror code editor"
+},
+"npm:@codemirror/state@6.7.1": {
+"license": "MIT",
+"about": "Editor state data structures for the CodeMirror code editor"
+},
+"npm:@codemirror/state@6.7.6": {
+"license": "MIT",
+"about": "Editor state data structures for the CodeMirror code editor"
+},
+"npm:@codemirror/view@6.43.14": {
+"license": "MIT",
+"about": "DOM view component for the CodeMirror code editor"
+},
+"npm:@codemirror/view@6.44.4": {
+"license": "MIT",
+"about": "DOM view component for the CodeMirror code editor"
+},
+"npm:@csstools/stylelint-formatter-github@3.0.0": {
+"license": "MIT-0",
+"about": "Format Stylelint errors as GitHub annotations"
+},
+"npm:@dagrejs/dagre@1.1.8": {
+"license": "MIT",
+"about": "Graph layout for JavaScript"
+},
+"npm:@deltablot/dropzone@7.4.4": {
+"license": "MIT",
+"about": "Handles drag and drop of files for you."
+},
+"npm:@dnd-kit/core@6.3.1": {
+"license": "MIT",
+"about": "dnd kit – a lightweight React library for building performant and accessible drag and drop experiences"
+},
+"npm:@dnd-kit/modifiers@9.0.0": {
+"license": "MIT",
+"about": "Translate modifier presets for use with `@dnd-kit` packages."
+},
+"npm:@dnd-kit/sortable@10.0.0": {
+"license": "MIT",
+"about": "Official sortable preset and sensors for dnd kit"
+},
+"npm:@dnd-kit/utilities@3.2.2": {
+"license": "MIT",
+"about": "Internal utilities to bee shared between `@dnd-kit` packages"
+},
+"npm:@docusaurus/core@2.4.3": {
+"license": "MIT",
+"about": "Easy to Maintain Open Source Documentation Websites"
+},
+"npm:@docusaurus/plugin-client-redirects@2.4.3": {
+"license": "MIT",
+"about": "Client redirects plugin for Docusaurus."
+},
+"npm:@docusaurus/preset-classic@2.4.3": {
+"license": "MIT",
+"about": "Classic preset for Docusaurus."
+},
+"npm:@docusaurus/theme-mermaid@2.4.3": {
+"license": "MIT",
+"about": "Mermaid components for Docusaurus."
+},
+"npm:@dr.pogodin/react-native-fs@2.39.2": {
+"license": "MIT",
+"about": "Native filesystem access for React Native"
+},
+"npm:@electron/remote@2.1.3": {
+"license": "MIT",
+"about": "[![Test](https://github.com/electron/remote/actions/workflows/test.yml/badge.svg)](https://github.com/electron/remote/actions/workflows/test.yml) [![npm version](http://img.shields.io/npm/v/@electron/"
+},
+"npm:@extism/extism@2.0.0-rc13": {
+"license": "BSD-3-Clause",
+"about": "Extism runtime for JavaScript"
+},
+"npm:@floating-ui/react-dom@2.1.10": {
+"license": "MIT",
+"about": "Floating UI for React DOM"
+},
+"npm:@fontsource/roboto@5.3.1": {
+"license": "OFL-1.1",
+"about": "Self-host the Roboto font in a neatly bundled NPM package."
+},
+"npm:@formatjs/icu-messageformat-parser@3.5.23": {
+"license": "MIT",
+"about": ""
+},
+"npm:@formatjs/intl-durationformat@0.13.3": {
+"license": "MIT",
+"about": "Intl.DurationFormat polyfill"
+},
+"npm:@formatjs/intl-pluralrules@7.2.2": {
+"license": "MIT",
+"about": "Polyfill for Intl.PluralRules"
+},
+"npm:@formatjs/unplugin@1.2.14": {
+"license": "MIT",
+"about": "Universal build plugin for FormatJS — supports Vite, Webpack, Rollup, esbuild, Rspack, and Rsbuild"
+},
+"npm:@fortawesome/fontawesome-free@5.15.4": {
+"license": "(CC-BY-4.0 AND OFL-1.1 AND MIT)",
+"about": "The iconic font, CSS, and SVG framework"
+},
+"npm:@fortawesome/fontawesome-svg-core@6.1.2": {
+"license": "MIT",
+"about": "The iconic font, CSS, and SVG framework"
+},
+"npm:@fortawesome/free-solid-svg-icons@6.1.2": {
+"license": "(CC-BY-4.0 AND MIT)",
+"about": "The iconic font, CSS, and SVG framework"
+},
+"npm:@fortawesome/react-fontawesome@3.5.0": {
+"license": "MIT",
+"about": "Official React component for Font Awesome"
+},
+"npm:@futo-org/backups-orchestrator-api@1.47.0": {
+"license": "Source First License 1.1",
+"about": "Backups orchestrator (API)"
+},
+"npm:@futo-org/backups-orchestrator-ui@1.47.0": {
+"license": "Source First License 1.1",
+"about": "Backups orchestrator (UI library)"
+},
+"npm:@github/image-crop-element@5.0.0": {
+"license": "MIT",
+"about": "Select area for cropping an image. This does not actually crop."
+},
+"npm:@github/markdown-toolbar-element@2.2.3": {
+"license": "MIT",
+"about": "Markdown formatting buttons for text inputs."
+},
+"npm:@github/paste-markdown@1.5.4": {
+"license": "MIT",
+"about": "Paste spreadsheet cells as a Markdown table."
+},
+"npm:@github/text-expander-element@2.9.4": {
+"license": "MIT",
+"about": "Activates a suggestion menu to expand text snippets as you type."
+},
+"npm:@github/webauthn-json@2.1.1": {
+"license": "MIT",
+"about": "A wrapper for the webauthn API that adapts input/output values to plain JSON with base64url."
+},
+"npm:@huggingface/transformers@4.2.0": {
+"license": "Apache-2.0",
+"about": "State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!"
+},
+"npm:@immich/justified-layout-wasm@0.4.6": {
+"license": "MIT",
+"about": "A blazingly fast implementation of the justified layout gallery view popularized by Flickr, written in Rust and exported to WebAssembly. Capable of processing hundreds of thousands of boxes in under a"
+},
+"npm:@immich/nestjs-standard-schema@0.1.0": {
+"license": "MIT",
+"about": "NestJS DTOs from Standard Schema validators, documented in OpenAPI"
+},
+"npm:@immich/sql-tools@0.8.1": {
+"license": "MIT",
+"about": "Kysely-based tools and utilities for managing postgres schema"
+},
+"npm:@immich/ui@0.96.2": {
+"license": "MIT",
+"about": ""
+},
+"npm:@immich/walkrs@0.0.18": {
+"license": "AGPL-3.0",
+"about": "Fast file tree walker for Node.js, built with ripgrep's ignore crate"
+},
+"npm:@js-draw/material-icons@1.33.0": {
+"license": "(MIT AND Apache-2.0)",
+"about": "Material icon pack for js-draw."
+},
+"npm:@koa/cors@5.0.0": {
+"license": "MIT",
+"about": "Cross-Origin Resource Sharing(CORS) for koa"
+},
+"npm:@lezer/common@1.5.0": {
+"license": "MIT",
+"about": "Syntax tree data structure and parser interfaces for the lezer parser"
+},
+"npm:@lezer/highlight@1.2.3": {
+"license": "MIT",
+"about": "Highlighting system for Lezer parse trees"
+},
+"npm:@lezer/highlight@1.2.5": {
+"license": "MIT",
+"about": "Highlighting system for Lezer parse trees"
+},
+"npm:@lezer/markdown@1.6.3": {
+"license": "MIT",
+"about": "Incremental Markdown parser that consumes and emits Lezer trees"
+},
+"npm:@mcaptcha/vanilla-glue@0.1.0-rc2": {
+"license": "(MIT OR Apache-2.0)",
+"about": "glue code to setup mCaptcha on your website"
+},
+"npm:@mdi/js@7.4.47": {
+"license": "Apache-2.0",
+"about": "Dist for Material Design Icons for JS/TypeScript"
+},
+"npm:@mdx-js/react@1.6.22": {
+"license": "MIT",
+"about": "React implementation for MDX"
+},
+"npm:@mermaid-js/layout-elk@13.0.0": {
+"license": "MIT",
+"about": "ELK layouts for Mermaid v13: elk, elk.layered, elk.stress, elk.force, elk.mrtree, elk.sporeOverlap, elk.box, elk.rectpacking and elk.radial (D171)."
+},
+"npm:@mermaid-js/layout-grid@13.0.0": {
+"license": "MIT",
+"about": "Grid layout for Mermaid v13 (`layout: grid`): deterministic row and column placement with orthogonal edge routing, as a layout plugin."
+},
+"npm:@mermaid-js/plugin-hand-drawn@13.0.0": {
+"license": "MIT",
+"about": "The hand-drawn look for Mermaid v13: node, group and edge outlines sketched by roughjs's DOM-free generator, with a fixed seed (D300, D304)."
+},
+"npm:@mermaid-js/plugin-html-labels@13.0.0": {
+"license": "MIT",
+"about": "HTML labels in Mermaid v13: labels drawn as sanitized HTML in the mounted diagram, as v12's htmlLabels did (D694)."
+},
+"npm:@microsoft/kiota-abstractions@1.0.0-preview.103": {
+"license": "MIT",
+"about": "Core abstractions for kiota generated libraries in TypeScript and JavaScript"
+},
+"npm:@microsoft/kiota-http-fetchlibrary@1.0.0-preview.103": {
+"license": "MIT",
+"about": "Kiota request adapter implementation with fetch"
+},
+"npm:@microsoft/kiota-serialization-form@1.0.0-preview.103": {
+"license": "MIT",
+"about": "Implementation of Kiota Serialization interfaces for URI from encoded"
+},
+"npm:@microsoft/kiota-serialization-json@1.0.0-preview.103": {
+"license": "MIT",
+"about": "Implementation of Kiota Serialization interfaces for JSON"
+},
+"npm:@microsoft/kiota-serialization-multipart@1.0.0-preview.103": {
+"license": "MIT",
+"about": "Implementation of Kiota Serialization interfaces for multipart form data"
+},
+"npm:@microsoft/kiota-serialization-text@1.0.0-preview.103": {
+"license": "MIT",
+"about": "Implementation of Kiota Serialization interfaces for text"
+},
+"npm:@mixmark-io/domino@2.2.0": {
+"license": "BSD-2-Clause",
+"about": "Server-side DOM implementation based on Mozilla's dom.js"
+},
+"npm:@nestjs/bullmq@12.0.2": {
+"license": "MIT",
+"about": "Queues for NestJS with BullMQ: background jobs in Redis, with processors as providers, flows, retries, delays and repeatable jobs."
+},
+"npm:@nestjs/common@12.7.3": {
+"license": "MIT",
+"about": "Decorators, pipes, exceptions and utilities for NestJS applications: @Controller(), @Injectable(), @Body(), ValidationPipe, HttpException and more."
+},
+"npm:@nestjs/core@12.7.3": {
+"license": "MIT",
+"about": "The core of NestJS, a TypeScript framework for Node.js backends: modules, dependency injection and the request pipeline, on Express, Fastify or node:http."
+},
+"npm:@nestjs/platform-express@12.7.3": {
+"license": "MIT",
+"about": "Run NestJS on Express: the HTTP adapter with Express middleware, file uploads through Multer, static assets and view engines."
+},
+"npm:@nestjs/platform-socket.io@12.7.3": {
+"license": "MIT",
+"about": "Socket.IO adapter for NestJS gateways: realtime WebSocket apps with rooms, namespaces and reconnection."
+},
+"npm:@nestjs/schedule@12.0.4": {
+"license": "MIT",
+"about": "Scheduled jobs for NestJS: cron jobs, intervals and timeouts as decorators on provider methods, which can also be created and stopped at runtime."
+},
+"npm:@nestjs/swagger@12.1.3": {
+"license": "MIT",
+"about": "OpenAPI for NestJS: generate the API document from controllers and decorators, serve Swagger UI, and derive request types with mapped types."
+},
+"npm:@nestjs/websockets@12.7.3": {
+"license": "MIT",
+"about": "WebSockets for NestJS: gateways with message handlers, guards, pipes and interceptors, on Socket.IO or ws."
+},
+"npm:@ng-bootstrap/ng-bootstrap@21.0.0": {
+"license": "MIT",
+"about": "Angular powered Bootstrap"
+},
+"npm:@ng-select/ng-select@24.2.1": {
+"license": "MIT",
+"about": "Angular select, multiselect and autocomplete with Signal Forms, Reactive Forms and Template-driven Forms support"
+},
+"npm:@ngneat/dirty-check-forms@3.0.3": {
+"license": "MIT",
+"about": "Detect Unsaved Changes in Angular Forms"
+},
+"npm:@noble/hashes@2.0.1": {
+"license": "MIT",
+"about": "Audited & minimal 0-dependency JS implementation of SHA, RIPEMD, BLAKE, HMAC, HKDF, PBKDF & Scrypt"
+},
+"npm:@noble/hashes@2.5.1": {
+"license": "MIT",
+"about": "Audited & minimal 0-dependency JS implementation of SHA, RIPEMD, BLAKE, HMAC, HKDF, PBKDF & Scrypt"
+},
+"npm:@oazapfts/runtime@1.2.0": {
+"license": "MIT",
+"about": "Runtime for OpenApi TypeScript client generator"
+},
+"npm:@octokit/rest@22.0.1": {
+"license": "MIT",
+"about": "GitHub REST API client for Node.js"
+},
+"npm:@opentelemetry/api@1.10.0": {
+"license": "Apache-2.0",
+"about": "Public API for OpenTelemetry"
+},
+"npm:@opentelemetry/context-async-hooks@3.2.0": {
+"license": "Apache-2.0",
+"about": "OpenTelemetry AsyncLocalStorage-based Context Manager"
+},
+"npm:@opentelemetry/exporter-prometheus@0.303.0": {
+"license": "Apache-2.0",
+"about": "OpenTelemetry Exporter Prometheus provides a metrics endpoint for Prometheus"
+},
+"npm:@opentelemetry/instrumentation-http@0.303.0": {
+"license": "Apache-2.0",
+"about": "OpenTelemetry instrumentation for `node:http` and `node:https` http client and server modules"
+},
+"npm:@opentelemetry/instrumentation-ioredis@0.75.0": {
+"license": "Apache-2.0",
+"about": "OpenTelemetry instrumentation for `ioredis` database redis client for Redis"
+},
+"npm:@opentelemetry/instrumentation-nestjs-core@0.74.0": {
+"license": "Apache-2.0",
+"about": "OpenTelemetry instrumentation for NestJS server side applications framework"
+},
+"npm:@opentelemetry/instrumentation-pg@0.80.0": {
+"license": "Apache-2.0",
+"about": "OpenTelemetry instrumentation for `pg` and `pg-pool` database client for PostgreSQL"
+},
+"npm:@opentelemetry/resources@3.2.0": {
+"license": "Apache-2.0",
+"about": "OpenTelemetry SDK resources"
+},
+"npm:@opentelemetry/sdk-metrics@3.2.0": {
+"license": "Apache-2.0",
+"about": "OpenTelemetry metrics SDK"
+},
+"npm:@opentelemetry/sdk-node@0.303.0": {
+"license": "Apache-2.0",
+"about": "OpenTelemetry SDK for Node.js"
+},
+"npm:@opentelemetry/semantic-conventions@1.45.0": {
+"license": "Apache-2.0",
+"about": "OpenTelemetry semantic conventions"
+},
+"npm:@optimize-lodash/rollup-plugin@6.0.0": {
+"license": "MIT",
+"about": "Rewrite lodash imports with Rollup for improved tree-shaking."
+},
+"npm:@patternfly/patternfly@5.4.2": {
+"license": "MIT",
+"about": "Assets, source, tooling, and content for PatternFly 4"
+},
+"npm:@patternfly/patternfly@6.7.0": {
+"license": "MIT",
+"about": "Assets, source, tooling, and content for PatternFly"
+},
+"npm:@patternfly/react-core@6.7.0": {
+"license": "MIT",
+"about": "This library provides a set of common React components for use with the PatternFly reference implementation."
+},
+"npm:@patternfly/react-icons@6.7.0": {
+"license": "MIT",
+"about": "PatternFly 4 Icons as React Components"
+},
+"npm:@patternfly/react-styles@6.7.0": {
+"license": "MIT",
+"about": "CSS-in-JS class maps and utilities for PatternFly."
+},
+"npm:@patternfly/react-table@6.7.0": {
+"license": "MIT",
+"about": "This library provides a set of React table components for use with the PatternFly 4"
+},
+"npm:@phosphor-icons/react@2.1.10": {
+"license": "MIT",
+"about": "A clean and friendly icon family for React"
+},
+"npm:@photo-sphere-viewer/core@5.15.1": {
+"license": "MIT",
+"about": "A JavaScript library to display 360° panoramas"
+},
+"npm:@photo-sphere-viewer/equirectangular-video-adapter@5.15.1": {
+"license": "MIT",
+"about": "Photo Sphere Viewer adapter to display equirectangular videos."
+},
+"npm:@photo-sphere-viewer/markers-plugin@5.15.1": {
+"license": "MIT",
+"about": "Photo Sphere Viewer plugin to display various markers/hotspots on the viewer."
+},
+"npm:@photo-sphere-viewer/resolution-plugin@5.15.1": {
+"license": "MIT",
+"about": "Photo Sphere Viewer plugin that adds a setting to choose between multiple resolutions of the panorama."
+},
+"npm:@photo-sphere-viewer/settings-plugin@5.15.1": {
+"license": "MIT",
+"about": "Photo Sphere Viewer configurable plugin that adds a button to access various settings."
+},
+"npm:@photo-sphere-viewer/video-plugin@5.15.1": {
+"license": "MIT",
+"about": "Photo Sphere Viewer plugin to add video controls."
+},
+"npm:@popperjs/core@2.11.8": {
+"license": "MIT",
+"about": "Tooltip and Popover Positioning Engine"
+},
+"npm:@primer/octicons@19.44.0": {
+"license": "MIT",
+"about": "A scalable set of icons handcrafted with <3 by GitHub."
+},
+"npm:@prometheus-io/client@0.16.1": {
+"license": "Apache-2.0",
+"about": "Client for prometheus"
+},
+"npm:@react-aria/utils@3.34.1": {
+"license": "Apache-2.0",
+"about": "Spectrum UI components in React"
+},
+"npm:@react-native-clipboard/clipboard@1.16.3": {
+"license": "MIT",
+"about": "React Native Clipboard API for macOS, iOS, Android, and Windows"
+},
+"npm:@react-native-community/datetimepicker@9.1.0": {
+"license": "MIT",
+"about": "DateTimePicker component for React Native"
+},
+"npm:@react-native-community/geolocation@3.4.0": {
+"license": "MIT",
+"about": "React Native Geolocation Module for iOS and Android"
+},
+"npm:@react-native-community/netinfo@12.0.1": {
+"license": "MIT",
+"about": "React Native Network Info API for iOS & Android"
+},
+"npm:@react-native-community/push-notification-ios@1.12.0": {
+"license": "MIT",
+"about": "React Native Push Notification API for iOS"
+},
+"npm:@react-native-documents/picker@12.0.2": {
+"license": "MIT",
+"about": "A react native interface to access documents from dropbox, google drive, iCloud..."
+},
+"npm:@react-native-vector-icons/fontawesome5@13.1.4": {
+"license": "MIT",
+"about": "Fontawesome5 font for react native vector icons"
+},
+"npm:@react-native-vector-icons/get-image@13.0.1": {
+"license": "MIT",
+"about": "Glyph to png conversion for react native vector icons"
+},
+"npm:@react-native-vector-icons/ionicons@13.1.4": {
+"license": "MIT",
+"about": "Ionicons font for react native vector icons"
+},
+"npm:@react-native-vector-icons/material-design-icons@13.1.4": {
+"license": "MIT",
+"about": "Material Design Icons font for react native vector icons"
+},
+"npm:@react-native-vector-icons/material-icons@12.5.0": {
+"license": "MIT",
+"about": "Material Icons font for react native vector icons"
+},
+"npm:@react-spring/web@10.1.2": {
+"license": "MIT",
+"about": "`react-dom` support"
+},
+"npm:@reduxjs/toolkit@2.16.0": {
+"license": "MIT",
+"about": "The official, opinionated, batteries-included toolset for efficient Redux development"
+},
+"npm:@replit/codemirror-indentation-markers@6.5.3": {
+"license": "MIT",
+"about": "Render indentation markers in CodeMirror"
+},
+"npm:@replit/codemirror-lang-nix@6.0.1": {
+"license": "MIT",
+"about": "A Nix mode for CodeMirror 6"
+},
+"npm:@replit/codemirror-lang-svelte@6.0.0": {
+"license": "MIT",
+"about": "Svelte language support for CodeMirror 6"
+},
+"npm:@replit/codemirror-vim@6.2.1": {
+"license": "MIT",
+"about": "Vim keybindings for CodeMirror 6"
+},
+"npm:@replit/codemirror-vscode-keymap@6.0.2": {
+"license": "MIT",
+"about": "VSCode keyboard shortcuts for Codemirror 6"
+},
+"npm:@resvg/resvg-wasm@2.6.2": {
+"license": "MPL-2.0",
+"about": "A high-performance SVG renderer and toolkit, powered by Rust based resvg and napi-rs"
+},
+"npm:@rolldown/plugin-babel@0.3.2": {
+"license": "MIT",
+"about": "Rolldown plugin for Babel"
+},
+"npm:@simplewebauthn/browser@14.2.0": {
+"license": "MIT",
+"about": "SimpleWebAuthn for Browsers"
+},
+"npm:@simplewebauthn/server@14.2.1": {
+"license": "MIT",
+"about": "SimpleWebAuthn for Servers"
+},
+"npm:@socket.io/redis-adapter@8.3.0": {
+"license": "MIT",
+"about": "The Socket.IO Redis adapter, allowing to broadcast events between several Socket.IO servers"
+},
+"npm:@tanstack/svelte-query@6.4.11": {
+"license": "MIT",
+"about": "Primitives for managing, caching and syncing asynchronous and remote data in Svelte"
+},
+"npm:@uiw/react-textarea-code-editor@3.1.1": {
+"license": "MIT",
+"about": "A simple code editor with syntax highlighting."
+},
+"npm:@unhead/react@3.5.5": {
+"license": "MIT",
+"about": "Full-stack   manager built for React."
+},
+"npm:@use-gesture/react@10.3.1": {
+"license": "MIT",
+"about": "React target for @use-gesture"
+},
+"npm:@vitejs/plugin-legacy@8.2.5": {
+"license": "MIT",
+"about": ""
+},
+"npm:@vitejs/plugin-react@6.3.1": {
+"license": "MIT",
+"about": "The default Vite plugin for React projects"
+},
+"npm:@vitejs/plugin-vue@6.1.2": {
+"license": "MIT",
+"about": "The official plugin for Vue SFC support in Vite."
+},
+"npm:@xyflow/react@12.10.2": {
+"license": "MIT",
+"about": "React Flow - A highly customizable React library for building node-based editors and interactive flow charts."
+},
+"npm:@zoom-image/core@0.43.1": {
+"license": "MIT",
+"about": "A core implementation of zoom image"
+},
+"npm:@zoom-image/svelte@0.3.11": {
+"license": "MIT",
+"about": "Adapter of zoom image core for Svelte"
+},
+"npm:aaguids@0.0.76": {
+"license": "MIT",
+"about": "Maps AAGUIDs to display names."
+},
+"npm:abcjs@6.7.1": {
+"license": "MIT",
+"about": "Renderer for abc music notation"
+},
+"npm:adm-zip@0.6.1": {
+"license": "MIT",
+"about": "Javascript implementation of zip for nodejs with support for electron original-fs. Allows user to create or extract zip files both in memory or to/from disk"
+},
+"npm:admin-lte@4.10.5": {
+"license": "MIT",
+"about": "Responsive open source admin dashboard and control panel."
+},
+"npm:archiver@8.0.0": {
+"license": "MIT",
+"about": "a streaming interface for archive generation"
+},
+"npm:arrow-key-navigation@1.2.0": {
+"license": "Apache-2.0",
+"about": "Add left/right key navigation to a KaiOS app or web app"
+},
+"npm:asciinema-player@3.19.0": {
+"license": "Apache-2.0",
+"about": "Web player for terminal session recordings."
+},
+"npm:assert-browserify@2.0.0": {
+"license": "MIT",
+"about": "The assert module from Node.js, for the browser."
+},
+"npm:async-lock@1.5.0": {
+"license": "MIT",
+"about": "Lock on asynchronous code"
+},
+"npm:async-mutex@0.5.0": {
+"license": "MIT",
+"about": "A mutex for guarding async workflows"
+},
+"npm:aws-sdk@2.1340.0": {
+"license": "Apache-2.0",
+"about": "AWS SDK for JavaScript"
+},
+"npm:axios@1.22.0": {
+"license": "MIT",
+"about": "Promise based HTTP client for the browser and node.js"
+},
+"npm:axios@1.23.0": {
+"license": "MIT",
+"about": "Promise based HTTP client for the browser and node.js"
+},
+"npm:babel-plugin-transform-react-remove-prop-types@0.4.24": {
+"license": "MIT",
+"about": "Remove unnecessary React propTypes from the production build"
+},
+"npm:base-64@1.0.0": {
+"license": "MIT",
+"about": "A robust base64 encoder/decoder that is fully compatible with `atob()` and `btoa()`, written in JavaScript."
+},
+"npm:base64-stream@1.0.0": {
+"license": "MIT",
+"about": "Contains new Node.js v0.10 style stream classes for encoding / decoding Base64 data"
+},
+"npm:bcrypt@6.0.0": {
+"license": "MIT",
+"about": "A bcrypt library for NodeJS."
+},
+"npm:bcryptjs@2.4.3": {
+"license": "MIT",
+"about": "Optimized bcrypt in plain JavaScript with zero dependencies. Compatible to 'bcrypt'."
+},
+"npm:blurhash@2.0.5": {
+"license": "MIT",
+"about": "Encoder and decoder for the Wolt BlurHash algorithm."
+},
+"npm:body-parser@2.4.0": {
+"license": "MIT",
+"about": "Node.js body parsing middleware"
+},
+"npm:bootstrap-icons@1.13.2": {
+"license": "MIT",
+"about": "Official open source SVG icon library for Bootstrap"
+},
+"npm:bootstrap5-autocomplete@1.1.43": {
+"license": "MIT",
+"about": "Autocomplete for Bootstrap 5 (and 4!)"
+},
+"npm:bootstrap5-tags@1.7.17": {
+"license": "MIT",
+"about": "Replace select[multiple] with nices badges for Bootstrap 5"
+},
+"npm:bootstrap@5.3.9": {
+"license": "MIT",
+"about": "The most popular front-end framework for developing responsive, mobile first projects on the web."
+},
+"npm:buffer@6.0.3": {
+"license": "MIT",
+"about": "Node.js Buffer API, for the browser"
+},
+"npm:builtin-modules@3.3.0": {
+"license": "MIT",
+"about": "List of the Node.js builtin modules"
+},
+"npm:bullmq@6.7.16": {
+"license": "MIT",
+"about": "Queue for messages and jobs based on Redis"
+},
+"npm:bulma@1.0.4": {
+"license": "MIT",
+"about": "Modern CSS framework based on Flexbox"
+},
+"npm:cally@0.10.1": {
+"license": "MIT",
+"about": "small, feature-rich calendar components"
+},
+"npm:camelize-ts@3.0.0": {
+"license": "MIT",
+"about": "Recursive camel casing of object property names with proper typing"
+},
+"npm:chalk@2.4.2": {
+"license": "MIT",
+"about": "Terminal string styling done right"
+},
+"npm:chalk@4.1.2": {
+"license": "MIT",
+"about": "Terminal string styling done right"
+},
+"npm:chalk@5.6.2": {
+"license": "MIT",
+"about": "Terminal string styling done right"
+},
+"npm:chart.js@4.6.3": {
+"license": "MIT",
+"about": "Simple HTML5 charts using the canvas element."
+},
+"npm:chart.js@4.6.4": {
+"license": "MIT",
+"about": "Simple HTML5 charts using the canvas element."
+},
+"npm:chartjs-chart-sankey@0.25.2": {
+"license": "MIT",
+"about": "Chart.js module for creating sankey diagrams"
+},
+"npm:chartjs-plugin-annotation@3.1.0": {
+"license": "MIT",
+"about": "Annotations for Chart.js"
+},
+"npm:chartjs-plugin-zoom@3.0.2": {
+"license": "MIT",
+"about": "Plugin that enables zoom and pan functionality in Chart.js charts."
+},
+"npm:chokidar@3.6.0": {
+"license": "MIT",
+"about": "Minimal and efficient cross-platform file watching library"
+},
+"npm:chokidar@6.0.1": {
+"license": "MIT",
+"about": "Minimal and efficient cross-platform file watching library"
+},
+"npm:classnames@2.5.1": {
+"license": "MIT",
+"about": "A simple utility for conditionally joining classNames together"
+},
+"npm:clippie@4.3.1": {
+"license": "BSD-2-Clause",
+"about": "Teeny-tiny browser clipboard copy"
+},
+"npm:clsx@1.2.1": {
+"license": "MIT",
+"about": "A tiny (228B) utility for constructing className strings conditionally."
+},
+"npm:cocoon-js-vanilla@1.5.1": {
+"license": "MIT",
+"about": "Webpacker compatible cocoon rubygem code (without jQuery dependency) from https://github.com/nathanvda/cocoon"
+},
+"npm:codemirror-lang-elixir@4.0.1": {
+"license": "Apache-2.0",
+"about": "Elixir language support for the CodeMirror code editor"
+},
+"npm:color-blend@4.0.0": {
+"license": "MIT",
+"about": "Blends RGBA colors with different blend modes"
+},
+"npm:color@3.2.1": {
+"license": "MIT",
+"about": "Color conversion and manipulation with CSS string support"
+},
+"npm:colord@2.14.1": {
+"license": "MIT",
+"about": "👑 A tiny yet powerful JavaScript library for high-performance color manipulations and conversions"
+},
+"npm:commander@14.0.2": {
+"license": "MIT",
+"about": "the complete solution for node.js command-line programs"
+},
+"npm:commander@15.1.0": {
+"license": "MIT",
+"about": "the complete solution for node.js command-line programs"
+},
+"npm:compare-version@0.1.2": {
+"license": "MIT",
+"about": "Compare semver version numbers"
+},
+"npm:compare-versions@6.1.1": {
+"license": "MIT",
+"about": "Compare semver version strings to find greater, equal or lesser."
+},
+"npm:compression@1.8.2": {
+"license": "MIT",
+"about": "Node.js compression middleware"
+},
+"npm:constants-browserify@1.0.0": {
+"license": "MIT",
+"about": "node's constants module for the browser"
+},
+"npm:cookie-parser@1.4.7": {
+"license": "MIT",
+"about": "Parse HTTP request cookies"
+},
+"npm:cookie@2.0.2": {
+"license": "MIT",
+"about": "HTTP server cookie parsing and serialization"
+},
+"npm:core-js@3.52.0": {
+"license": "MIT",
+"about": "Standard library"
+},
+"npm:cors@2.8.6": {
+"license": "MIT",
+"about": "Node.js CORS middleware"
+},
+"npm:cron@4.4.0": {
+"license": "MIT",
+"about": "Cron jobs for your node"
+},
+"npm:crypto-browserify@3.12.1": {
+"license": "MIT",
+"about": "implementation of crypto for the browser"
+},
+"npm:datauri@4.1.0": {
+"license": "MIT",
+"about": "Create DataURI scheme easily"
+},
+"npm:date-fns@4.4.0": {
+"license": "MIT",
+"about": "Modern JavaScript date utility library"
+},
+"npm:dayjs@1.11.23": {
+"license": "MIT",
+"about": "2KB immutable date time library alternative to Moment.js with the same modern API"
+},
+"npm:debug@4.4.3": {
+"license": "MIT",
+"about": "Lightweight debugging utility for Node.js and the browser"
+},
+"npm:delegated-events@1.1.2": {
+"license": "MIT",
+"about": "A small, fast delegated event library."
+},
+"npm:deprecated-react-native-prop-types@5.0.0": {
+"license": "MIT",
+"about": "Deprecated prop-types from React Native."
+},
+"npm:detect-passive-events@2.0.3": {
+"license": "MIT",
+"about": "Detect if the browser supports passive events"
+},
+"npm:diff-match-patch@1.0.5": {
+"license": "Apache-2.0",
+"about": "npm package for https://github.com/google/diff-match-patch"
+},
+"npm:diff@9.0.0": {
+"license": "BSD-3-Clause",
+"about": "A JavaScript text diff implementation."
+},
+"npm:dom-to-image@2.6.0": {
+"license": "MIT",
+"about": "Generates an image from a DOM node using HTML5 canvas and SVG"
+},
+"npm:domelementtype@2.3.0": {
+"license": "BSD-2-Clause",
+"about": "all the types of nodes in htmlparser2's dom"
+},
+"npm:domhandler@5.0.3": {
+"license": "BSD-2-Clause",
+"about": "Handler for htmlparser2 that turns pages into a dom"
+},
+"npm:dompurify@3.4.16": {
+"license": "(MPL-2.0 OR Apache-2.0)",
+"about": "DOMPurify is a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. It runs as JavaScript and works in all modern browsers, as well as in Node.js (via jsdom). DOMPurify is writt"
+},
+"npm:domutils@3.2.2": {
+"license": "BSD-2-Clause",
+"about": "Utilities for working with htmlparser2's dom"
+},
+"npm:dotenv@17.4.2": {
+"license": "BSD-2-Clause",
+"about": "Loads environment variables from .env file"
+},
+"npm:dotenv@18.0.10": {
+"license": "BSD-2-Clause",
+"about": "Loads environment variables from .env file"
+},
+"npm:easymde@2.21.0": {
+"license": "MIT",
+"about": "A simple, beautiful, and embeddable JavaScript Markdown editor that easy to use. Features include autosaving and spell checking."
+},
+"npm:eld@2.1.1": {
+"license": "Apache-2.0",
+"about": "Fast and accurate natural language detection. Detector written in Javascript. Efficient language detector, Nito-ELD, ELD."
+},
+"npm:emoji-mart-lazyload@3.0.1-j": {
+"license": "BSD-3-Clause",
+"about": "Customizable Slack-like emoji picker for React"
+},
+"npm:emoji-regex@10.6.0": {
+"license": "MIT",
+"about": "A regular expression to match all Emoji-only symbols as per the Unicode Standard."
+},
+"npm:emojibase-data@16.0.3": {
+"license": "MIT",
+"about": "Evergreen emoji datasets."
+},
+"npm:emojibase-regex@16.0.0": {
+"license": "MIT",
+"about": "Evergreen emoji regex patterns."
+},
+"npm:emojibase@16.0.0": {
+"license": "MIT",
+"about": "Emojibase utility functions for working with emoji characters."
+},
+"npm:entities@2.2.0": {
+"license": "BSD-2-Clause",
+"about": "Encode & decode XML and HTML entities with ease"
+},
+"npm:esbuild@0.28.2": {
+"license": "MIT",
+"about": "An extremely fast JavaScript and CSS bundler and minifier."
+},
+"npm:escape-html@1.0.3": {
+"license": "MIT",
+"about": "Escape string for use in HTML"
+},
+"npm:events@3.3.0": {
+"license": "MIT",
+"about": "Node's event emitter for all engines."
+},
+"npm:execa@5.1.1": {
+"license": "MIT",
+"about": "Process execution for humans"
+},
+"npm:exiftool-vendored@39.6.0": {
+"license": "MIT",
+"about": "Efficient, cross-platform access to ExifTool"
+},
+"npm:expo-audio@57.0.5": {
+"license": "MIT",
+"about": "A cross-platform audio library for React Native and Expo apps."
+},
+"npm:expo-camera@57.0.5": {
+"license": "MIT",
+"about": "A React component that renders a preview for the device's either front or back camera. Camera's parameters like zoom, auto focus, white balance and flash mode are adjustable. With expo-camera, one can"
+},
+"npm:expo-image-manipulator@57.0.17": {
+"license": "MIT",
+"about": "Provides functions that let you manipulation images on the local file system, eg: resize, crop."
+},
+"npm:expo-local-authentication@57.0.3": {
+"license": "MIT",
+"about": "Provides an API for FaceID and TouchID (iOS) or the Fingerprint API (Android) to authenticate the user with a face or fingerprint scan."
+},
+"npm:expo-print@57.0.2": {
+"license": "MIT",
+"about": "Provides an API for Android and iOS (AirPrint) printing functionality."
+},
+"npm:expo-sqlite@57.0.3": {
+"license": "MIT",
+"about": "Provides access to a database using SQLite (https://www.sqlite.org/). The database is persisted across restarts of your app."
+},
+"npm:expo@57.0.23": {
+"license": "MIT",
+"about": "The Expo SDK"
+},
+"npm:express@5.3.0": {
+"license": "MIT",
+"about": "Fast, unopinionated, minimalist web framework"
+},
+"npm:fabric@7.4.0": {
+"license": "MIT",
+"about": "Object model for HTML5 canvas, and SVG-to-canvas parser. Backed by jsdom and node-canvas."
+},
+"npm:fast-deep-equal@3.1.3": {
+"license": "MIT",
+"about": "Fast deep equal"
+},
+"npm:fast-glob@3.3.3": {
+"license": "MIT",
+"about": "It's a very fast and efficient glob library for Node.js"
+},
+"npm:fast-xml-parser@3.21.1": {
+"license": "MIT",
+"about": "Validate XML or Parse XML to JS/JSON very fast without C/C++ based libraries"
+},
+"npm:fastq@1.20.5": {
+"license": "ISC",
+"about": "Fast, in memory work queue"
+},
+"npm:file-saver@2.0.5": {
+"license": "MIT",
+"about": "An HTML5 saveAs() FileSaver implementation"
+},
+"npm:file-type@16.5.4": {
+"license": "MIT",
+"about": "Detect the file type of a Buffer/Uint8Array/ArrayBuffer"
+},
+"npm:flat@6.0.1": {
+"license": "BSD-3-Clause",
+"about": "Take a nested Javascript object and flatten it, or unflatten an object with delimited keys"
+},
+"npm:fluent-ffmpeg@2.1.3": {
+"license": "MIT",
+"about": "A fluent API to FFMPEG (http://www.ffmpeg.org)"
+},
+"npm:follow-redirects@1.16.0": {
+"license": "MIT",
+"about": "HTTP and HTTPS modules that follow redirects."
+},
+"npm:font-awesome-filetypes@2.1.0": {
+"license": "MIT",
+"about": "Helper to retrieve the Font Awesome icon for a specific file extension"
+},
+"npm:formidable@2.1.2": {
+"license": "MIT",
+"about": "A node.js module for parsing form data, especially file uploads."
+},
+"npm:fs-extra@11.3.3": {
+"license": "MIT",
+"about": "fs-extra contains methods that aren't included in the vanilla Node.js fs package. Such as recursive mkdir, copy, and remove."
+},
+"npm:fs-extra@11.4.1": {
+"license": "MIT",
+"about": "fs-extra contains methods that aren't included in the vanilla Node.js fs package. Such as recursive mkdir, copy, and remove."
+},
+"npm:fullcalendar@7.2.0": {
+"license": "MIT",
+"about": "FullCalendar Vanilla JS package for rendering a calendar"
+},
+"npm:fuzzysort@4.0.2": {
+"license": "MIT",
+"about": "Fast SublimeText-like fuzzy search for JavaScript"
+},
+"npm:generic-pool@3.9.0": {
+"license": "MIT",
+"about": "Generic resource pooling for Node.JS"
+},
+"npm:geo-coordinates-parser@1.7.4": {
+"license": "MIT",
+"about": "A Javascript function for reading a variety of coordinate formats and converting to decimal numbers. Builds on other efforts by returning the verbatim coordinates and the decimal coordinates all in on"
+},
+"npm:geo-tz@8.1.11": {
+"license": "MIT",
+"about": "A node.js module to find the timezone at specific gps coordinates"
+},
+"npm:geojson@0.5.0": {
+"license": "MIT",
+"about": "Turn your geo data into GeoJSON"
+},
+"npm:gh-release-assets@2.0.1": {
+"license": "ISC",
+"about": "Upload assets to a GitHub release"
+},
+"npm:glob@11.1.0": {
+"license": "BlueOak-1.0.0",
+"about": "the most correct and second fastest glob implementation in JavaScript"
+},
+"npm:gunzip-maybe@1.4.2": {
+"license": "MIT",
+"about": "Transform stream that gunzips its input if it is gzipped and just echoes it if not"
+},
+"npm:handlebars@4.7.10": {
+"license": "MIT",
+"about": "Handlebars provides the power necessary to let you build semantic templates effectively with no frustration"
+},
+"npm:hash-wasm@4.13.0": {
+"license": "MIT",
+"about": "Lightning fast hash functions for browsers and Node.js using hand-tuned WebAssembly binaries (MD4, MD5, SHA-1, SHA-2, SHA-3, Keccak, BLAKE2, BLAKE3, PBKDF2, Argon2, bcrypt, scrypt, Adler-32, CRC32, CR"
+},
+"npm:helmet@9.0.0": {
+"license": "MIT",
+"about": "help secure Express/Connect apps with various HTTP headers"
+},
+"npm:highlight.js@11.12.0": {
+"license": "BSD-3-Clause",
+"about": "Syntax highlighting with language autodetection."
+},
+"npm:history@4.10.1": {
+"license": "MIT",
+"about": "Manage session history with JavaScript"
+},
+"npm:hls-video-element@1.5.12": {
+"license": "MIT",
+"about": "Custom element (web component) for playing video using the HTTP Live Streaming (HLS) format. Uses HLS.js."
+},
+"npm:hls.js@1.7.5": {
+"license": "Apache-2.0",
+"about": "JavaScript HLS client using MediaSourceExtension"
+},
+"npm:hoist-non-react-statics@3.3.2": {
+"license": "BSD-3-Clause",
+"about": "Copies non-react specific statics from a child component to a parent component"
+},
+"npm:html-entities@1.4.0": {
+"license": "MIT",
+"about": "Faster HTML entities encode/decode library."
+},
+"npm:html-minifier@4.0.0": {
+"license": "MIT",
+"about": "Highly configurable, well-tested, JavaScript-based HTML minifier."
+},
+"npm:http-link-header@2.0.0": {
+"license": "MIT",
+"about": "Parse & format HTTP link headers according to RFC 8288"
+},
+"npm:http-server@14.1.1": {
+"license": "MIT",
+"about": "A simple zero-configuration command-line http server"
+},
+"npm:i18next-chained-backend@5.1.1": {
+"license": "MIT",
+"about": "backend layer for i18next to chain backends"
+},
+"npm:i18next-fetch-backend@7.0.0": {
+"license": "MIT",
+"about": "backend layer for i18next using browsers fetch"
+},
+"npm:i18next-http-backend@4.1.3": {
+"license": "MIT",
+"about": "i18next-http-backend is a backend layer for i18next using in Node.js, in the browser and for Deno."
+},
+"npm:i18next-localstorage-backend@4.3.3": {
+"license": "MIT",
+"about": "caching layer backend for i18next using browsers localStorage"
+},
+"npm:i18next@25.7.3": {
+"license": "MIT",
+"about": "i18next internationalization framework"
+},
+"npm:i18next@27.2.17": {
+"license": "MIT",
+"about": "Your site or app in more languages. Every text in a plain file in your repo."
+},
+"npm:idb@8.0.4": {
+"license": "ISC",
+"about": "A small wrapper that makes IndexedDB usable"
+},
+"npm:idiomorph@0.8.0": {
+"license": "0BSD",
+"about": "an id-based DOM morphing library"
+},
+"npm:image-data-uri@2.0.1": {
+"license": "MIT",
+"about": "Library to easily decode/encode Data URI images"
+},
+"npm:immer@9.0.21": {
+"license": "MIT",
+"about": "Create your next immutable state by mutating the current one"
+},
+"npm:immutable@4.3.9": {
+"license": "MIT",
+"about": "Immutable Data Collections"
+},
+"npm:intl-messageformat@11.2.15": {
+"license": "BSD-3-Clause",
+"about": "Formats ICU Message strings with number, date, plural, and select placeholders to create localized messages."
+},
+"npm:intl-messageformat@12.2.1": {
+"license": "BSD-3-Clause",
+"about": "Formats ICU Message strings with number, date, plural, and select placeholders to create localized messages."
+},
+"npm:ioredis@6.2.0": {
+"license": "MIT",
+"about": "A robust, performance-focused and full-featured Redis client for Node.js."
+},
+"npm:is-network-error@1.3.2": {
+"license": "MIT",
+"about": "Check if a value is a Fetch network error"
+},
+"npm:jose@6.3.1": {
+"license": "MIT",
+"about": "JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bun, and other Web-interoperable runtimes"
+},
+"npm:jquery@3.7.1": {
+"license": "MIT",
+"about": "JavaScript library for DOM operations"
+},
+"npm:js-draw@1.33.0": {
+"license": "MIT",
+"about": "Draw pictures using a pen, touchscreen, or mouse! JS-draw is a drawing library for JavaScript and TypeScript."
+},
+"npm:js-yaml@4.3.2": {
+"license": "MIT",
+"about": "YAML 1.2 parser and serializer"
+},
+"npm:js-yaml@5.6.0": {
+"license": "MIT",
+"about": "YAML 1.2 parser and serializer"
+},
+"npm:js-yaml@5.6.1": {
+"license": "MIT",
+"about": "YAML 1.2 parser and serializer"
+},
+"npm:jsdom@31.2.0": {
+"license": "MIT",
+"about": "A JavaScript implementation of many web standards"
+},
+"npm:json-stringify-safe@5.0.1": {
+"license": "ISC",
+"about": "Like JSON.stringify, but doesn't blow up on circular refs."
+},
+"npm:json5@2.2.3": {
+"license": "MIT",
+"about": "JSON for Humans"
+},
+"npm:jsonwebtoken@9.0.3": {
+"license": "MIT",
+"about": "JSON Web Token implementation (symmetric and asymmetric)"
+},
+"npm:jszip@3.10.1": {
+"license": "(MIT OR GPL-3.0-or-later)",
+"about": "Create, read and edit .zip files with JavaScript http://stuartk.com/jszip"
+},
+"npm:justified-layout@4.1.0": {
+"license": "ISC",
+"about": "Pass in box sizes and get back sizes and coordinates for a justified layout"
+},
+"npm:katex@0.18.9": {
+"license": "MIT",
+"about": "Fast math typesetting for the web."
+},
+"npm:katex@0.19.1": {
+"license": "MIT",
+"about": "Fast math typesetting for the web."
+},
+"npm:keycloak-js@26.2.5": {
+"license": "Apache-2.0",
+"about": "A client-side JavaScript OpenID Connect library that can be used to secure web applications."
+},
+"npm:keytar@7.9.0": {
+"license": "MIT",
+"about": "Bindings to native Mac/Linux/Windows password APIs"
+},
+"npm:knex@3.3.0": {
+"license": "MIT",
+"about": "A batteries-included SQL query & schema builder for PostgresSQL, MySQL, CockroachDB, MSSQL and SQLite3"
+},
+"npm:koa-body@6.0.1": {
+"license": "MIT",
+"about": "A Koa body parser middleware. Supports multipart, urlencoded and JSON request bodies."
+},
+"npm:koa@2.16.4": {
+"license": "MIT",
+"about": "Koa web app framework"
+},
+"npm:kysely-postgres-js@5.1.0": {
+"license": "MIT",
+"about": "Kysely dialect for PostgreSQL using the Postgres.js client"
+},
+"npm:kysely@0.29.10": {
+"license": "MIT",
+"about": "Type safe SQL query builder"
+},
+"npm:ldapts@8.2.0": {
+"license": "MIT",
+"about": "LDAP client"
+},
+"npm:leaflet@1.9.4": {
+"license": "BSD-2-Clause",
+"about": "JavaScript library for mobile-friendly interactive maps"
+},
+"npm:lodash-es@4.18.1": {
+"license": "MIT",
+"about": "Lodash exported as ES modules."
+},
+"npm:lodash@4.18.1": {
+"license": "MIT",
+"about": "Lodash modular utilities."
+},
+"npm:luxon@3.7.2": {
+"license": "MIT",
+"about": "Immutable date wrapper"
+},
+"npm:maplibre-gl@6.22.0": {
+"license": "BSD-3-Clause",
+"about": "BSD licensed community fork of mapbox-gl, a WebGL interactive maps library"
+},
+"npm:markdown-it-abbr@1.0.4": {
+"license": "MIT",
+"about": "tag for markdown-it markdown parser."
+},
+"npm:markdown-it-anchor@5.3.0": {
+"license": "Unlicense",
+"about": "Header anchors for markdown-it."
+},
+"npm:markdown-it-deflist@2.1.0": {
+"license": "MIT",
+"about": "tag for markdown-it markdown parser."
+},
+"npm:markdown-it-emoji@2.0.2": {
+"license": "MIT",
+"about": "Emoji plugin for markdown-it markdown parser."
+},
+"npm:markdown-it-expand-tabs@1.0.13": {
+"license": "ISC",
+"about": "A markdown-it plugin to replace leading tabs with spaces in code blocks"
+},
+"npm:markdown-it-footnote@3.0.3": {
+"license": "MIT",
+"about": "Footnotes for markdown-it markdown parser."
+},
+"npm:markdown-it-ins@4.0.0": {
+"license": "MIT",
+"about": "tag for markdown-it markdown parser."
+},
+"npm:markdown-it-mark@3.0.1": {
+"license": "MIT",
+"about": "tag for markdown-it markdown parser."
+},
+"npm:markdown-it-multimd-table@4.2.3": {
+"license": "MIT",
+"about": "Multimarkdown table syntax plugin for markdown-it markdown parser"
+},
+"npm:markdown-it-sub@1.0.0": {
+"license": "MIT",
+"about": "tag for markdown-it markdown parser."
+},
+"npm:markdown-it-sup@2.0.0": {
+"license": "MIT",
+"about": "tag for markdown-it markdown parser."
+},
+"npm:markdown-it-toc-done-right@4.2.0": {
+"license": "MIT",
+"about": "Table of contents (TOC) for markdown-it markdown parser with focus on semantic and security."
+},
+"npm:markdown-it@13.0.2": {
+"license": "MIT",
+"about": "Markdown-it - modern pluggable markdown parser."
+},
+"npm:marked@18.3.0": {
+"license": "MIT",
+"about": "A markdown parser built for speed"
+},
+"npm:md5-file@5.0.0": {
+"license": "MIT",
+"about": "Get the MD5-sum of a given file, with low memory usage, even on huge files."
+},
+"npm:md5@2.3.0": {
+"license": "BSD-3-Clause",
+"about": "js function for hashing messages with MD5"
+},
+"npm:media-chrome@4.19.5": {
+"license": "MIT",
+"about": "Custom elements (web components) for making audio and video player controls that look great in your website or app."
+},
+"npm:mermaid@13.0.0": {
+"license": "MIT",
+"about": "Markdown-ish syntax for generating flowcharts and other diagrams."
+},
+"npm:micromatch@4.0.8": {
+"license": "MIT",
+"about": "Glob matching for javascript/node.js. A replacement and faster alternative to minimatch and multimatch."
+},
+"npm:mime-names@1.0.0": {
+"license": "MIT",
+"about": "Media Type Names Database"
+},
+"npm:mnemonist@0.40.8": {
+"license": "MIT",
+"about": "Curated collection of data structures for the JavaScript/TypeScript."
+},
+"npm:moment@2.30.1": {
+"license": "MIT",
+"about": "Parse, validate, manipulate, and display dates"
+},
+"npm:multer@2.5.0": {
+"license": "MIT",
+"about": "Middleware for handling `multipart/form-data`."
+},
+"npm:multiparty@4.3.1": {
+"license": "MIT",
+"about": "multipart/form-data parser which supports streaming"
+},
+"npm:mustache@4.2.0": {
+"license": "MIT",
+"about": "Logic-less {{mustache}} templates with JavaScript"
+},
+"npm:nanoid@3.3.7": {
+"license": "MIT",
+"about": "A tiny (116 bytes), secure URL-friendly unique string ID generator"
+},
+"npm:nest-commander@3.21.0": {
+"license": "MIT",
+"about": "A module for making CLI applications with NestJS. Decorators for running commands and separating out config parsers included. This package works on top of commander."
+},
+"npm:nestjs-cls@7.1.0": {
+"license": "MIT",
+"about": "A continuation-local storage module compatible with NestJS's dependency injection."
+},
+"npm:nestjs-kysely@4.0.0": {
+"license": "MIT",
+"about": "Kysely module for NestJS"
+},
+"npm:nestjs-otel@8.1.2": {
+"license": "Apache-2.0",
+"about": "NestJS OpenTelemetry Library"
+},
+"npm:ngx-color@10.1.0": {
+"license": "MIT",
+"about": "A Collection of Color Pickers from Sketch, Photoshop, Chrome & more"
+},
+"npm:ngx-cookie-service@22.2.0": {
+"license": "MIT",
+"about": "Angular cookie service"
+},
+"npm:ngx-device-detector@12.0.0": {
+"license": "MIT",
+"about": ""
+},
+"npm:ngx-ui-tour-ng-bootstrap@19.0.0": {
+"license": "MIT",
+"about": "UI tour library for Angular 12+"
+},
+"npm:node-cron@4.5.0": {
+"license": "ISC",
+"about": "Job scheduling for Node.js with overlap prevention, distributed coordination, and background tasks. Zero dependencies, written in TypeScript."
+},
+"npm:node-diff3@3.2.1": {
+"license": "MIT",
+"about": "A JavaScript module for text diffing and three-way-merge."
+},
+"npm:node-emoji@1.11.0": {
+"license": "MIT",
+"about": "simple emoji support for node.js projects"
+},
+"npm:node-fetch@2.6.7": {
+"license": "MIT",
+"about": "A light-weight module that brings window.fetch to node.js"
+},
+"npm:node-gyp@12.4.0": {
+"license": "MIT",
+"about": "Node.js native addon build tool"
+},
+"npm:node-notifier@10.0.1": {
+"license": "MIT",
+"about": "A Node.js module for sending notifications on native Mac, Windows (post and pre 8) and Linux (or Growl as fallback)"
+},
+"npm:node-persist@3.1.3": {
+"license": "MIT",
+"about": "Super-easy (and fast) persistent data structures in Node.js, modeled after HTML5 localStorage"
+},
+"npm:node-rsa@2.0.0": {
+"license": "MIT",
+"about": "RSA library for Node.js and browsers"
+},
+"npm:nodemailer@10.6.7": {
+"license": "MIT-0",
+"about": "Easy as cake e-mail sending from your Node.js applications"
+},
+"npm:nodemailer@6.10.1": {
+"license": "MIT-0",
+"about": "Easy as cake e-mail sending from your Node.js applications"
+},
+"npm:nodemon@3.1.14": {
+"license": "MIT",
+"about": "Simple monitor script for use during development of a Node.js app."
+},
+"npm:normalize-diacritics@5.0.0": {
+"license": "MIT",
+"about": "Remove accents/ diacritics in string"
+},
+"npm:online-3d-viewer@0.18.0": {
+"license": "MIT",
+"about": "Online 3D Viewer"
+},
+"npm:onnxruntime-node@1.29.0": {
+"license": "MIT",
+"about": "ONNXRuntime Node.js binding"
+},
+"npm:open@8.4.2": {
+"license": "MIT",
+"about": "Open stuff like URLs, files, executables. Cross-platform."
+},
+"npm:openid-client@6.9.1": {
+"license": "MIT",
+"about": "OAuth 2 / OpenID Connect Client API for JavaScript Runtimes"
+},
+"npm:orderedmap@2.1.1": {
+"license": "MIT",
+"about": "Persistent ordered mapping from strings"
+},
+"npm:otplib@12.0.1": {
+"license": "MIT",
+"about": "HMAC-based (HOTP) and Time-based (TOTP) One-Time Password library"
+},
+"npm:p-debounce@5.1.0": {
+"license": "MIT",
+"about": "Debounce promise-returning & async functions"
+},
+"npm:path-browserify@1.0.1": {
+"license": "MIT",
+"about": "the path module from node core for browsers"
+},
+"npm:path-complete-extname@1.0.0": {
+"license": "MIT",
+"about": "path.extname implementation adapted to also include multiple dots extensions."
+},
+"npm:pdf-lib@1.17.1": {
+"license": "MIT",
+"about": "Create and modify PDF files with JavaScript"
+},
+"npm:pdfjs-dist@3.11.174": {
+"license": "Apache-2.0",
+"about": "Generic build of Mozilla's PDF.js library."
+},
+"npm:pdfjs-dist@6.5.438": {
+"license": "Apache-2.0",
+"about": "Generic build of Mozilla's PDF.js library."
+},
+"npm:pdfobject@2.3.1": {
+"license": "MIT",
+"about": "A lightweight JavaScript utility for dynamically embedding PDFs in HTML documents"
+},
+"npm:pg-boss@10.4.2": {
+"license": "MIT",
+"about": "Queueing jobs in Postgres from Node.js like a boss"
+},
+"npm:pg-connection-string@2.14.1": {
+"license": "MIT",
+"about": "Functions for dealing with a PostgreSQL connection string"
+},
+"npm:pg@8.23.0": {
+"license": "MIT",
+"about": "PostgreSQL client - pure javascript & libpq with the same API"
+},
+"npm:pg@8.23.1": {
+"license": "MIT",
+"about": "PostgreSQL client - pure javascript & libpq with the same API"
+},
+"npm:pino-http@11.0.0": {
+"license": "MIT",
+"about": "High-speed HTTP logger for Node.js"
+},
+"npm:pino@10.4.0": {
+"license": "MIT",
+"about": "super fast, all natural json logger"
+},
+"npm:pmtiles@4.5.0": {
+"license": "BSD-3-Clause",
+"about": "PMTiles archive decoder for browsers"
+},
+"npm:postcss-preset-env@11.6.3": {
+"license": "MIT-0",
+"about": "Convert modern CSS into something browsers understand"
+},
+"npm:postcss@8.5.35": {
+"license": "MIT",
+"about": "Tool for transforming styles with JS plugins"
+},
+"npm:postgres@4.3.0": {
+"license": "Unlicense",
+"about": "Fastest full featured PostgreSQL client for Node.js, Bun and Cloudflare Workers"
+},
+"npm:pretty-bytes@5.6.0": {
+"license": "MIT",
+"about": "Convert bytes to a human readable string: 1337 → 1.34 kB"
+},
+"npm:prettycron@0.10.0": {
+"license": "LGPL",
+"about": "Display cron runspecs in human-readable format"
+},
+"npm:prism-react-renderer@1.3.5": {
+"license": "MIT",
+"about": "Renders highlighted Prism output using React"
+},
+"npm:prop-types@15.8.1": {
+"license": "MIT",
+"about": "Runtime type checking for React props and similar objects."
+},
+"npm:proper-lockfile@4.1.2": {
+"license": "MIT",
+"about": "A inter-process and inter-machine lockfile utility that works on a local or network file system"
+},
+"npm:prosemirror-commands@1.7.2": {
+"license": "MIT",
+"about": "Editing commands for ProseMirror"
+},
+"npm:prosemirror-dropcursor@1.8.3": {
+"license": "MIT",
+"about": "Drop cursor plugin for ProseMirror"
+},
+"npm:prosemirror-example-setup@1.2.3": {
+"license": "MIT",
+"about": "An example for how to set up a ProseMirror editor"
+},
+"npm:prosemirror-gapcursor@1.4.0": {
+"license": "MIT",
+"about": "ProseMirror plugin for cursors at normally impossible-to-reach positions"
+},
+"npm:prosemirror-history@1.5.0": {
+"license": "MIT",
+"about": "Undo history for ProseMirror"
+},
+"npm:prosemirror-inputrules@1.5.1": {
+"license": "MIT",
+"about": "Automatic transforms on text input for ProseMirror"
+},
+"npm:prosemirror-keymap@1.2.3": {
+"license": "MIT",
+"about": "Keymap plugin for ProseMirror"
+},
+"npm:prosemirror-model@1.25.3": {
+"license": "MIT",
+"about": "ProseMirror's document model"
+},
+"npm:prosemirror-schema-list@1.5.1": {
+"license": "MIT",
+"about": "List-related schema elements and commands for ProseMirror"
+},
+"npm:prosemirror-search@1.1.1": {
+"license": "MIT",
+"about": "Search API for ProseMirror"
+},
+"npm:prosemirror-state@1.4.3": {
+"license": "MIT",
+"about": "ProseMirror editor state"
+},
+"npm:prosemirror-tables@1.7.1": {
+"license": "MIT",
+"about": "ProseMirror's rowspan/colspan tables component"
+},
+"npm:prosemirror-transform@1.11.0": {
+"license": "MIT",
+"about": "ProseMirror document transformations"
+},
+"npm:prosemirror-view@1.40.0": {
+"license": "MIT",
+"about": "ProseMirror's view component"
+},
+"npm:punycode@2.3.1": {
+"license": "MIT",
+"about": "A robust Punycode converter that fully complies to RFC 3492 and RFC 5891, and works on nearly all JavaScript platforms."
+},
+"npm:qrcode@1.5.4": {
+"license": "MIT",
+"about": "QRCode / 2d Barcode api with both server side and client side support using canvas"
+},
+"npm:query-string@7.1.3": {
+"license": "MIT",
+"about": "Parse and stringify URL query strings"
+},
+"npm:rate-limiter-flexible@9.1.1": {
+"license": "ISC",
+"about": "Node.js atomic and non-atomic counters, rate limiting tools, protection from DoS and brute-force attacks at scale"
+},
+"npm:raw-body@3.0.2": {
+"license": "MIT",
+"about": "Get and validate the raw body of a readable stream."
+},
+"npm:re-reselect@4.0.1": {
+"license": "MIT",
+"about": "Enhance Reselect selectors with deeper memoization and cache management"
+},
+"npm:react-dom@17.0.2": {
+"license": "MIT",
+"about": "React package for working with the DOM."
+},
+"npm:react-dom@18.2.0": {
+"license": "MIT",
+"about": "React package for working with the DOM."
+},
+"npm:react-dom@19.1.5": {
+"license": "MIT",
+"about": "React package for working with the DOM."
+},
+"npm:react-dom@19.3.1": {
+"license": "MIT",
+"about": "React package for working with the DOM."
+},
+"npm:react-easy-crop@6.2.5": {
+"license": "MIT",
+"about": "A React component to crop images/videos with easy interactions"
+},
+"npm:react-email@6.11.21": {
+"license": "MIT",
+"about": "A live preview of your emails right in your browser."
+},
+"npm:react-hook-form@7.70.0": {
+"license": "MIT",
+"about": "Performant, flexible and extensible forms library for React Hooks"
+},
+"npm:react-i18next@16.5.1": {
+"license": "MIT",
+"about": "Internationalization for react done right. Using the i18next i18n ecosystem."
+},
+"npm:react-immutable-proptypes@2.2.0": {
+"license": "MIT",
+"about": "PropType validators that work with Immutable.js."
+},
+"npm:react-immutable-pure-component@2.2.2": {
+"license": "MIT",
+"about": "React PureComponent implementation embracing Immutable.js"
+},
+"npm:react-intl@10.2.2": {
+"license": "BSD-3-Clause",
+"about": "Internationalize React apps. This library provides React components and an API to format dates, numbers, and strings, including pluralization and handling translations."
+},
+"npm:react-native-device-info@15.0.2": {
+"license": "MIT",
+"about": "Get device information using react-native"
+},
+"npm:react-native-dropdownalert@5.2.0": {
+"license": "MIT",
+"about": "An alert to notify users about an error or something else."
+},
+"npm:react-native-file-viewer@2.1.5": {
+"license": "MIT",
+"about": "Native file viewer for react-native"
+},
+"npm:react-native-get-random-values@2.0.0": {
+"license": "MIT",
+"about": "A small implementation of `crypto.getRandomValues` for React Native. This is useful to polyfill for libraries like [uuid](https://www.npmjs.com/package/uuid) that depend on it."
+},
+"npm:react-native-image-picker@8.2.1": {
+"license": "MIT",
+"about": "A React Native module that allows you to use native UI to select media from the device library or directly from the camera"
+},
+"npm:react-native-localize@3.7.2": {
+"license": "MIT",
+"about": "A toolbox for your React Native app localization."
+},
+"npm:react-native-modal-datetime-picker@18.0.0": {
+"license": "MIT",
+"about": "A react-native datetime-picker for Android and iOS"
+},
+"npm:react-native-nitro-modules@0.37.1": {
+"license": "MIT",
+"about": "Fast, type-safe native modules for React Native with statically compiled JSI bindings."
+},
+"npm:react-native-paper@5.15.3": {
+"license": "MIT",
+"about": "Material design for React Native"
+},
+"npm:react-native-popup-menu@0.17.0": {
+"license": "ISC",
+"about": "extensible popup/context menu for react native"
+},
+"npm:react-native-quick-actions@0.3.13": {
+"license": "MIT",
+"about": "A react-native interface for Touch 3D home screen quick actions"
+},
+"npm:react-native-quick-base64@3.0.1": {
+"license": "MIT",
+"about": "A native implementation of base64 in C++ for React Native"
+},
+"npm:react-native-quick-crypto@1.1.4": {
+"license": "MIT",
+"about": "A fast implementation of Node's `crypto` module written in C/C++ JSI"
+},
+"npm:react-native-rsa-native@2.0.5": {
+"license": "MIT",
+"about": "A native implementation of RSA key generation and encryption/decryption."
+},
+"npm:react-native-safe-area-context@5.9.1": {
+"license": "MIT",
+"about": "A flexible way to handle safe area, also works on Android and web."
+},
+"npm:react-native-share@12.3.1": {
+"license": "MIT",
+"about": "Social share, sending simple data to other apps."
+},
+"npm:react-native-svg@15.15.5": {
+"license": "MIT",
+"about": "SVG library for react-native"
+},
+"npm:react-native-url-polyfill@2.0.0": {
+"license": "MIT",
+"about": "A lightweight and trustworthy URL polyfill for React Native"
+},
+"npm:react-native-version-info@1.1.1": {
+"license": "MIT",
+"about": "Access native app version in React Native"
+},
+"npm:react-native-webview@13.17.0": {
+"license": "MIT",
+"about": "React Native WebView component for iOS, Android, macOS, and Windows"
+},
+"npm:react-native-zip-archive@8.0.1": {
+"license": "MIT",
+"about": "A TurboModule wrapper on ZipArchive for React Native's New Architecture"
+},
+"npm:react-native@0.86.3": {
+"license": "MIT",
+"about": "A framework for building native apps using React"
+},
+"npm:react-redux-loading-bar@5.0.8": {
+"license": "MIT",
+"about": "Simple Loading Bar for Redux and React"
+},
+"npm:react-redux@8.1.3": {
+"license": "MIT",
+"about": "Official React bindings for Redux"
+},
+"npm:react-redux@9.3.1": {
+"license": "MIT",
+"about": "Official React bindings for Redux"
+},
+"npm:react-router-dom@5.3.4": {
+"license": "MIT",
+"about": "DOM bindings for React Router"
+},
+"npm:react-router-dom@7.18.2": {
+"license": "MIT",
+"about": "Declarative routing for React web applications"
+},
+"npm:react-router@5.3.4": {
+"license": "MIT",
+"about": "Declarative routing for React"
+},
+"npm:react-select@5.10.2": {
+"license": "MIT",
+"about": "A Select control built with and for ReactJS"
+},
+"npm:react-sparklines@1.7.0": {
+"license": "MIT",
+"about": "Beautiful and expressive Sparklines component for React"
+},
+"npm:react-textarea-autosize@8.5.9": {
+"license": "MIT",
+"about": "textarea component for React which grows with content"
+},
+"npm:react@17.0.2": {
+"license": "MIT",
+"about": "React is a JavaScript library for building user interfaces."
+},
+"npm:react@18.2.0": {
+"license": "MIT",
+"about": "React is a JavaScript library for building user interfaces."
+},
+"npm:react@19.1.5": {
+"license": "MIT",
+"about": "React is a JavaScript library for building user interfaces."
+},
+"npm:react@19.2.3": {
+"license": "MIT",
+"about": "React is a JavaScript library for building user interfaces."
+},
+"npm:react@19.3.1": {
+"license": "MIT",
+"about": "React is a JavaScript library for building user interfaces."
+},
+"npm:reactflow@11.11.4": {
+"license": "MIT",
+"about": "A highly customizable React library for building node-based editors and interactive flow charts"
+},
+"npm:redux-immutable@4.0.0": {
+"license": "BSD-3-Clause",
+"about": "redux-immutable is used to create an equivalent function of Redux combineReducers that works with Immutable.js state."
+},
+"npm:redux@4.2.1": {
+"license": "MIT",
+"about": "Predictable state container for JavaScript apps"
+},
+"npm:relative@3.0.2": {
+"license": "MIT",
+"about": "Get the relative filepath from path A to path B. Calculates from file-to-directory, file-to-file, directory-to-file, and directory-to-directory."
+},
+"npm:requestidlecallback@0.3.0": {
+"license": "MIT",
+"about": "A polyfill for the requestIdleCallback."
+},
+"npm:reselect@4.1.8": {
+"license": "MIT",
+"about": "Selectors for Redux."
+},
+"npm:rfc4648@1.5.4": {
+"license": "MIT",
+"about": "Encoding and decoding for base64, base32, base16, and friends"
+},
+"npm:rn-fetch-blob@0.12.0": {
+"license": "MIT",
+"about": "A module provides upload, download, and files access API. Supports file stream read/write for process large files."
+},
+"npm:rolldown-license-plugin@3.0.15": {
+"license": "BSD-2-Clause",
+"about": "Rolldown/Vite plugin to extract dependency licenses and optionally validate them. Zero dependencies, optimized for performance."
+},
+"npm:rollup-plugin-gzip@4.2.3": {
+"license": "MIT",
+"about": "Compress your Rollup / Vite bundle with Gzip or Brotli"
+},
+"npm:rollup-plugin-visualizer@7.3.0": {
+"license": "MIT",
+"about": "Visualize and analyze bundle sizes and module dependencies in Rollup, Rolldown, and Vite."
+},
+"npm:rxjs@7.8.2": {
+"license": "Apache-2.0",
+"about": "Reactive Extensions for modern JavaScript"
+},
+"npm:samlify@2.13.1": {
+"license": "MIT",
+"about": "Node.js library for SAML SSO"
+},
+"npm:sanitize-filename@1.6.5": {
+"license": "WTFPL OR ISC",
+"about": "Sanitize a string for use as a filename"
+},
+"npm:sass@1.109.0": {
+"license": "MIT",
+"about": "A pure JavaScript implementation of Sass."
+},
+"npm:scroll-behavior@0.11.0": {
+"license": "MIT",
+"about": "Pluggable browser scroll management"
+},
+"npm:semver@7.8.6": {
+"license": "ISC",
+"about": "The semantic version parser used by npm."
+},
+"npm:server-destroy@1.0.1": {
+"license": "ISC",
+"about": "Enable destroying a server, and all currently open connections."
+},
+"npm:sharp@0.35.5": {
+"license": "Apache-2.0",
+"about": "High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, GIF, AVIF and TIFF images"
+},
+"npm:shepherd.js@16.0.0": {
+"license": "AGPL-3.0",
+"about": "Guide your users through a tour of your app."
+},
+"npm:simple-git@4.0.2": {
+"license": "MIT",
+"about": "Simple GIT interface for node.js"
+},
+"npm:simple-icons@16.41.0": {
+"license": "CC0-1.0",
+"about": "SVG icons for popular brands https://simpleicons.org"
+},
+"npm:sirv@3.0.2": {
+"license": "MIT",
+"about": "The optimized & lightweight middleware for serving requests to static assets"
+},
+"npm:slugify@1.6.9": {
+"license": "MIT",
+"about": "Slugifies a String"
+},
+"npm:socket.io-client@4.8.4": {
+"license": "MIT",
+"about": "Realtime application framework client"
+},
+"npm:socket.io@4.8.4": {
+"license": "MIT",
+"about": "node.js realtime framework server"
+},
+"npm:sortablejs@1.15.7": {
+"license": "MIT",
+"about": "JavaScript library for reorderable drag-and-drop lists on modern browsers and touch devices. No jQuery required. Supports Meteor, AngularJS, React, Polymer, Vue, Knockout and any CSS library, e.g. Boo"
+},
+"npm:source-map-support@0.5.21": {
+"license": "MIT",
+"about": "Fixes stack traces for files with source maps"
+},
+"npm:sprintf-js@1.1.3": {
+"license": "BSD-3-Clause",
+"about": "JavaScript sprintf implementation"
+},
+"npm:sqlite-vec@0.1.9": {
+"license": "MIT OR Apache",
+"about": "A vector search SQLite extension."
+},
+"npm:sqlite3@5.1.6": {
+"license": "BSD-3-Clause",
+"about": "Asynchronous, non-blocking SQLite3 bindings"
+},
+"npm:stacktrace-js@2.0.2": {
+"license": "MIT",
+"about": "Framework-agnostic, micro-library for getting stack traces in all environments"
+},
+"npm:store@2.0.12": {
+"license": "MIT",
+"about": "A localStorage wrapper for all browsers without using cookies or flash. Uses localStorage, globalStorage, and userData behavior under the hood"
+},
+"npm:stream-browserify@3.0.0": {
+"license": "MIT",
+"about": "the stream module from node core for browsers"
+},
+"npm:stream@0.0.3": {
+"license": "MIT",
+"about": "Node.js streams in the browser"
+},
+"npm:string-natural-compare@3.0.1": {
+"license": "MIT",
+"about": "Compare alphanumeric strings the same way a human would, using a natural order algorithm"
+},
+"npm:string-padding@1.0.2": {
+"license": "MIT",
+"about": "Pad strings/text"
+},
+"npm:string-to-stream@3.0.1": {
+"license": "MIT",
+"about": "Convert a string into a stream (streams2)"
+},
+"npm:stringz@2.1.0": {
+"license": "MIT",
+"about": "Zero-dependency unicode-aware string tools"
+},
+"npm:strip-ansi@6.0.1": {
+"license": "MIT",
+"about": "Strip ANSI escape codes from a string"
+},
+"npm:stripe@13.9.0": {
+"license": "MIT",
+"about": "Stripe API wrapper"
+},
+"npm:structured-headers@2.1.1": {
+"license": "MIT",
+"about": "Implementation of Structured Field Values for HTTP (RFC9651, RFC8941)"
+},
+"npm:styled-components@5.3.11": {
+"license": "MIT",
+"about": "Visual primitives for the component age. Use the best bits of ES6 and CSS to style your apps without stress"
+},
+"npm:substring-trie@1.0.2": {
+"license": "Apache-2.0",
+"about": "Minimalistic trie implementation for prefix searches"
+},
+"npm:svelte-confetti@2.3.2": {
+"license": "MIT",
+"about": "Confetti in Svelte! Celebrate things with some extra flair. Animates using just HTML and CSS meaning it can work with SSR in SvelteKit!"
+},
+"npm:svelte-gestures@5.2.2": {
+"license": "MIT",
+"about": "Svelte gestures library with plugin system. Based on svelte attachments."
+},
+"npm:svelte-i18n@4.0.1": {
+"license": "MIT",
+"about": "Internationalization library for Svelte"
+},
+"npm:svelte-jsoneditor@3.13.1": {
+"license": "ISC",
+"about": "A web-based tool to view, edit, format, transform, and validate JSON"
+},
+"npm:svelte-maplibre@2.1.0": {
+"license": "MIT",
+"about": "Svelte bindings for MapLibre"
+},
+"npm:svelte-persisted-store@0.12.0": {
+"license": "MIT",
+"about": "[![npm version](https://img.shields.io/npm/v/svelte-persisted-store.svg)](https://www.npmjs.com/package/svelte-persisted-store) [![license](https://img.shields.io/npm/l/svelte-persisted-store.svg)](LI"
+},
+"npm:swagger-ui-dist@5.36.0": {
+"license": "Apache-2.0",
+"about": "[![NPM version](https://badge.fury.io/js/swagger-ui-dist.svg)](http://badge.fury.io/js/swagger-ui-dist)"
+},
+"npm:tabbable@6.5.3": {
+"license": "MIT",
+"about": "Returns an array of all tabbable DOM nodes within a containing node."
+},
+"npm:tailwind-merge@3.7.3": {
+"license": "MIT",
+"about": "Merge Tailwind CSS classes without style conflicts"
+},
+"npm:tailwind-variants@3.3.1": {
+"license": "MIT",
+"about": "🦄 Tailwindcss first-class variant API"
+},
+"npm:tailwindcss-preset-email@1.4.2": {
+"license": "MIT",
+"about": "Tailwind CSS config preset for HTML emails"
+},
+"npm:tailwindcss@3.4.19": {
+"license": "MIT",
+"about": "A utility-first CSS framework for rapidly building custom user interfaces."
+},
+"npm:tar-fs@3.1.1": {
+"license": "MIT",
+"about": "filesystem bindings for tar-stream"
+},
+"npm:tar-stream@3.2.0": {
+"license": "MIT",
+"about": "tar-stream is a streaming tar parser and generator and nothing else. It operates purely using streams which means you can easily extract/parse tarballs without ever hitting the file system."
+},
+"npm:tar@7.5.22": {
+"license": "BlueOak-1.0.0",
+"about": "tar for node"
+},
+"npm:tcp-port-used@1.0.3": {
+"license": "MIT",
+"about": "A simple Node.js module to check if a TCP port is already bound."
+},
+"npm:terminal-kit@3.1.4": {
+"license": "MIT",
+"about": "256 colors, keys and mouse, input field, progress bars, screen buffer (including 32-bit composition and image loading), text buffer, and many more... Whether you just need colors and styles, build a s"
+},
+"npm:terser@5.51.4": {
+"license": "BSD-2-Clause",
+"about": "JavaScript parser, mangler/compressor and beautifier toolkit for ES6+"
+},
+"npm:tesseract.js@7.0.0": {
+"license": "Apache-2.0",
+"about": "Pure Javascript Multilingual OCR"
+},
+"npm:thumbhash@0.1.1": {
+"license": "MIT",
+"about": "A very compact representation of an image placeholder"
+},
+"npm:timers@0.1.1": {
+"license": "MIT",
+"about": "A tiny cron-like tools for humman."
+},
+"npm:tiny-queue@0.2.1": {
+"license": "Apache-2.0",
+"about": "Simple FIFO queue implementation to avoid having to do shift() on an array, which is slow."
+},
+"npm:tippy.js@6.3.7": {
+"license": "MIT",
+"about": "The complete tooltip, popover, dropdown, and menu solution for the web"
+},
+"npm:toastify-js@1.12.0": {
+"license": "MIT",
+"about": "Toastify is a lightweight, vanilla JS toast notification library."
+},
+"npm:transformation-matrix@3.1.0": {
+"license": "MIT",
+"about": "2d transformation matrix functions written in ES6 syntax. Tree shaking ready!"
+},
+"npm:tributejs@5.1.3": {
+"license": "MIT",
+"about": "Native ES6 @mentions"
+},
+"npm:tslib@2.9.1": {
+"license": "0BSD",
+"about": "Runtime library for TypeScript helper functions"
+},
+"npm:typedoc@0.17.8": {
+"license": "Apache-2.0",
+"about": "Create api documentation for TypeScript projects."
+},
+"npm:ua-parser-js@2.0.11": {
+"license": "AGPL-3.0-or-later",
+"about": "Detect Browser, Engine, OS, CPU, and Device type/model from User-Agent & Client Hints data. Supports browser & node.js environment"
+},
+"npm:undici@8.10.2": {
+"license": "MIT",
+"about": "An HTTP/1.1 client, written from scratch for Node.js"
+},
+"npm:uplot@1.6.32": {
+"license": "MIT",
+"about": "A small, fast chart for time series, lines, areas, ohlc & bars"
+},
+"npm:url-parse@1.5.10": {
+"license": "MIT",
+"about": "Small footprint URL parser that works seamlessly across Node.js and browser environments"
+},
+"npm:url-template@3.1.1": {
+"license": "BSD-3-Clause",
+"about": "A URI template implementation (RFC 6570 compliant)"
+},
+"npm:url@0.11.4": {
+"license": "MIT",
+"about": "The core `url` packaged standalone for use with Browserify."
+},
+"npm:use-debounce@10.1.1": {
+"license": "MIT",
+"about": "Debounce hook for react"
+},
+"npm:utif@3.1.0": {
+"license": "MIT",
+"about": "Fast and advanced TIFF decoder"
+},
+"npm:uuid@11.1.1": {
+"license": "MIT",
+"about": "RFC9562 UUIDs"
+},
+"npm:uuid@14.0.3": {
+"license": "MIT",
+"about": "RFC9562 UUIDs"
+},
+"npm:validator@13.15.35": {
+"license": "MIT",
+"about": "String validation and sanitization"
+},
+"npm:vanilla-colorful@0.7.2": {
+"license": "MIT",
+"about": "A tiny framework agnostic color picker element for modern web apps"
+},
+"npm:vite-plugin-manifest-sri@0.2.0": {
+"license": "MIT",
+"about": "Subresource Integrity hashes for the Vite.js manifest."
+},
+"npm:vite-plugin-svgr@5.2.0": {
+"license": "MIT",
+"about": "Vite plugin to transform SVGs into React components"
+},
+"npm:vite-string-plugin@2.0.7": {
+"license": "BSD-2-Clause",
+"about": "Vite plugin to import files as string"
+},
+"npm:vite@8.4.1": {
+"license": "MIT",
+"about": "Native-ESM powered web dev build tool"
+},
+"npm:vite@8.4.5": {
+"license": "MIT",
+"about": "Native-ESM powered web dev build tool"
+},
+"npm:vue@3.5.48": {
+"license": "MIT",
+"about": "The progressive JavaScript framework for building modern web UI."
+},
+"npm:web-streams-polyfill@3.3.3": {
+"license": "MIT",
+"about": "Web Streams, based on the WHATWG spec reference implementation"
+},
+"npm:wicg-inert@3.1.3": {
+"license": "W3C-20150513",
+"about": "A polyfill for the proposed inert API"
+},
+"npm:word-wrap@1.2.5": {
+"license": "MIT",
+"about": "Wrap words to a specified length."
+},
+"npm:ws@8.23.4": {
+"license": "MIT",
+"about": "Simple to use, blazing fast and thoroughly tested websocket client and server for Node.js"
+},
+"npm:wunderbaum@0.14.1": {
+"license": "MIT",
+"about": "JavaScript tree/grid/treegrid control."
+},
+"npm:xml2js@0.4.23": {
+"license": "MIT",
+"about": "Simple XML to JavaScript object converter."
+},
+"npm:yaml@2.8.3": {
+"license": "ISC",
+"about": "JavaScript parser and stringifier for YAML"
+},
+"npm:yargs-parser@21.1.1": {
+"license": "ISC",
+"about": "the mighty option parser used by yargs"
+},
+"npm:yargs@17.7.2": {
+"license": "MIT",
+"about": "yargs the modern, pirate-themed, successor to optimist."
+},
+"npm:yeoman-generator@5.10.0": {
+"license": "BSD-2-Clause",
+"about": "Rails-inspired generator system that provides scaffolding for your apps"
+},
+"npm:yosay@2.0.2": {
+"license": "BSD-2-Clause",
+"about": "Tell Yeoman what to say"
+},
+"npm:zod@4.6.7": {
+"license": "MIT",
+"about": "TypeScript-first schema declaration and validation library with static type inference"
+},
+"npm:zxcvbn@4.4.2": {
+"license": "MIT",
+"about": "realistic password strength estimation"
+},
+"nuget:AsyncKeyedLock@8.1.3": {
+"license": "MIT",
+"about": "An asynchronous .NET library that allows you to lock based on a key (keyed semaphores), limiting concurrent threads sharing the same key to a specified number, with optional pooling for reducing memor"
+},
+"nuget:AutoFixture.AutoMoq@4.18.1": {
+"license": "MIT",
+"about": "This extension turns AutoFixture into an Auto-Mocking Container. The mock instances are created by Moq. To use it, add the AutoMoqCustomization to your Fixture instance. Read more at http://blog.ploeh"
+},
+"nuget:AutoFixture@4.18.1": {
+"license": "MIT",
+"about": "AutoFixture makes it easier for developers to do Test-Driven Development by automating non-relevant Test Fixture Setup, allowing the Test Developer to focus on the essentials of each test case."
+},
+"nuget:BDInfo@0.8.0": {
+"license": "LGPL-2.1-only",
+"about": "Library for analysis of the Bluray disc and folder stuctures."
+},
+"nuget:BlurHashSharp.SkiaSharp@1.4.0-pre.1": {
+"license": "MIT",
+"about": "BlurHash encoder for use with the SkiaSharp image library."
+},
+"nuget:BlurHashSharp@1.4.0-pre.1": {
+"license": "MIT",
+"about": "BlurHash encoder for working with raw bitmaps in memory."
+},
+"nuget:DiscUtils.Udf@0.16.13": {
+"license": "MIT",
+"about": "DiscUtils UDF filesystem parser."
+},
+"nuget:HarfBuzzSharp.NativeAssets.Linux@8.3.1.5": {
+"license": "MIT",
+"about": "HarfBuzzSharp is a cross-platform OpenType text shaping engine for .NET platforms."
+},
+"nuget:Jellyfin.XmlTv@10.12.0-pre1": {
+"license": "MIT",
+"about": "Package Description"
+},
+"nuget:MetaBrainz.MusicBrainz@8.0.1": {
+"license": "MIT",
+"about": "This package provides classes for accessing the MusicBrainz web services (lookup, search and OAuth2)."
+},
+"nuget:Microsoft.AspNetCore.Authorization@11.0.1": {
+"license": "MIT",
+"about": "ASP.NET Core authorization classes. Commonly used types: Microsoft.AspNetCore.Authorization.AllowAnonymousAttribute Microsoft.AspNetCore.Authorization.AuthorizeAttribute This package was built from th"
+},
+"nuget:Microsoft.Data.Sqlite@11.0.1": {
+"license": "MIT",
+"about": "Microsoft.Data.Sqlite is a lightweight ADO.NET provider for SQLite. Commonly Used Types: Microsoft.Data.Sqlite.SqliteCommand Microsoft.Data.Sqlite.SqliteConnection Microsoft.Data.Sqlite.SqliteConnecti"
+},
+"nuget:Microsoft.EntityFrameworkCore.Relational@11.0.1": {
+"license": "MIT",
+"about": "Shared Entity Framework Core components for relational database providers."
+},
+"nuget:Microsoft.EntityFrameworkCore.Sqlite@11.0.1": {
+"license": "MIT",
+"about": "SQLite database provider for Entity Framework Core."
+},
+"nuget:Microsoft.Extensions.Caching.Memory@11.0.1": {
+"license": "MIT",
+"about": "In-memory cache implementation of Microsoft.Extensions.Caching.Memory.IMemoryCache."
+},
+"nuget:Microsoft.Extensions.Configuration.Binder@11.0.1": {
+"license": "MIT",
+"about": "Provides the functionality to bind an object to data in configuration providers for Microsoft.Extensions.Configuration. This package enables you to represent the configuration data as strongly-typed c"
+},
+"nuget:Microsoft.Extensions.DependencyInjection@11.0.1": {
+"license": "MIT",
+"about": "Default implementation of dependency injection for Microsoft.Extensions.DependencyInjection."
+},
+"nuget:Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore@11.0.1": {
+"license": "MIT",
+"about": "Components for performing health checks using EntityFrameworkCore. This package was built from the source code at https://github.com/dotnet/dotnet/tree/d203efbcc95e6e682202de9bfe890a1bfd20a3f9"
+},
+"nuget:Microsoft.Extensions.Http@11.0.1": {
+"license": "MIT",
+"about": "The HttpClient factory is a pattern for configuring and retrieving named HttpClients in a composable way. The HttpClient factory provides extensibility to plug in DelegatingHandlers that address cross"
+},
+"nuget:Microsoft.Extensions.Logging@11.0.1": {
+"license": "MIT",
+"about": "Logging infrastructure default implementation for Microsoft.Extensions.Logging."
+},
+"nuget:NEbml@1.1.0.5": {
+"license": "MIT",
+"about": "Lightweight EBML binary format reader/writer"
+},
+"nuget:Newtonsoft.Json@13.0.4": {
+"license": "MIT",
+"about": "Json.NET is a popular high-performance JSON framework for .NET"
+},
+"nuget:PDFtoImage@5.2.1": {
+"license": "MIT",
+"about": "A .NET library to render PDF files into images."
+},
+"nuget:PlaylistsNET@1.4.1": {
+"license": "MIT",
+"about": "Simple library for reading and writing playlist's files. Supported formats: m3u, pls, wpl, zpl."
+},
+"nuget:Polly@8.7.0": {
+"license": "BSD-3-Clause",
+"about": "Polly is a .NET resilience and transient-fault-handling library that allows developers to express resilience and transient fault handling policies such as Retry, Circuit Breaker, Timeout, Bulkhead Iso"
+},
+"nuget:Serilog.AspNetCore@10.0.0": {
+"license": "Apache-2.0",
+"about": "Serilog support for ASP.NET Core logging"
+},
+"nuget:Serilog.Enrichers.Thread@4.0.0": {
+"license": "Apache-2.0",
+"about": "Enrich Serilog events with properties from the current thread."
+},
+"nuget:Serilog.Expressions@5.0.0": {
+"license": "Apache-2.0",
+"about": "An embeddable mini-language for filtering, enriching, and formatting Serilog events, ideal for use with JSON or XML configuration."
+},
+"nuget:Serilog.Settings.Configuration@10.0.1": {
+"license": "Apache-2.0",
+"about": "Microsoft.Extensions.Configuration (appsettings.json) support for Serilog."
+},
+"nuget:Serilog.Sinks.Async@2.1.0": {
+"license": "Apache-2.0",
+"about": "Asynchronous sink wrapper for Serilog."
+},
+"nuget:Serilog.Sinks.Console@6.1.1": {
+"license": "Apache-2.0",
+"about": "A Serilog sink that writes log events to the console/terminal."
+},
+"nuget:Serilog.Sinks.File@7.0.0": {
+"license": "Apache-2.0",
+"about": "Write Serilog events to text files in plain or JSON format."
+},
+"nuget:Serilog.Sinks.Graylog@3.1.1": {
+"license": "MIT",
+"about": "The Serilog Graylog Sink project is a sink (basically a writer) for the Serilog logging framework. Structured log events are written to sinks and each sink is responsible for writing it to its own bac"
+},
+"nuget:SharpCompress@0.50.4": {
+"license": "MIT",
+"about": "SharpCompress is a compression library for NET 4.8/NET Standard 2.0/NET Standard 2.1/NET 5.0/NET 6.0/NET 7.0/NET 8.0/NET 9.0/NET 10.0 that can unrar, decompress 7zip, decompress xz, zip/unzip, tar/unt"
+},
+"nuget:SharpFuzz@2.3.0": {
+"license": "MIT",
+"about": "AFL-based fuzz testing for .NET"
+},
+"nuget:SkiaSharp.HarfBuzz@3.119.4": {
+"license": "MIT",
+"about": "This package adds text shaping support to SkiaSharp via HarfBuzz."
+},
+"nuget:SkiaSharp.NativeAssets.Linux@3.119.4": {
+"license": "MIT",
+"about": "SkiaSharp is a cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics Library. It provides a comprehensive 2D API that can be used across mobile, server and desktop models t"
+},
+"nuget:SkiaSharp@3.119.4": {
+"license": "MIT",
+"about": "SkiaSharp is a cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics Library. It provides a comprehensive 2D API that can be used across mobile, server and desktop models t"
+},
+"nuget:Svg.Skia@3.7.0": {
+"license": "MIT",
+"about": "An SVG rendering library."
+},
+"nuget:Swashbuckle.AspNetCore.ReDoc@10.3.1": {
+"license": "MIT",
+"about": "Middleware to expose an embedded version of Redoc from an ASP.NET Core application"
+},
+"nuget:Swashbuckle.AspNetCore@10.3.1": {
+"license": "MIT",
+"about": "Swagger tools for documenting APIs built on ASP.NET Core"
+},
+"nuget:TMDbLib@4.0.0": {
+"license": "MIT",
+"about": "Package Description"
+},
+"nuget:TagLibSharp@2.3.0": {
+"license": "LGPL-2.1-only",
+"about": "A library for for reading and writing metadata in media files, including video, audio, and photo formats."
+},
+"nuget:UTF.Unknown@2.7.0": {
+"license": "MPL-1.1",
+"about": "Detect character set for files, streams and other bytes. This package is based on Ude and since version 2 also on uchardet, which are ports of the Mozilla Universal Charset Detector. Features: - Easy "
+},
+"nuget:prometheus-net.AspNetCore@8.2.1": {
+"license": "MIT",
+"about": "ASP.NET Core middleware and stand-alone Kestrel server for exporting metrics to Prometheus"
+},
+"nuget:prometheus-net@8.2.1": {
+"license": "MIT",
+"about": ".NET client library for the Prometheus monitoring and alerting system"
+},
+"nuget:z440.atl.core@7.18.0": {
+"license": "MIT",
+"about": "Fully managed, portable and easy-to-use C# library to read and edit audio data and metadata (tags) from various audio formats, playlists and CUE sheets"
+},
+"pod:DKImagePickerController@4.3.4": {
+"license": "MIT",
+"about": "DKImagePickerController is a highly customizable, pure-Swift library."
+},
+"pod:FMDB@2.7.12": {
+"license": "MIT",
+"about": "A Cocoa / Objective-C wrapper around SQLite."
+},
+"pod:MTBBarcodeScanner@5.0.11": {
+"license": "MIT",
+"about": "A lightweight, easy-to-use barcode scanning library for iOS 8+."
+},
+"pod:OpenSSL-Universal@3.6.0000": {
+"license": "Apache-2.0",
+"about": "OpenSSL for iOS, macOS, tvOS, visionOS, watchOS"
+},
+"pub:async@2.13.1": {
+"license": "BSD-3-Clause",
+"about": "Utility functions and classes related to the 'dart:async' library."
+},
+"pub:auto_route@11.1.0": {
+"license": "MIT",
+"about": "AutoRoute is a declarative routing solution, where everything needed for navigation is automatically generated for you."
+},
+"pub:auto_size_text@3.0.0": {
+"license": "MIT",
+"about": "Flutter widget that automatically resizes text to fit perfectly within its bounds."
+},
+"pub:auto_size_text_field@2.2.4": {
+"license": "MIT",
+"about": "Flutter TextField widget that automatically resizes text field to fit perfectly within its bounds."
+},
+"pub:back_button_interceptor@6.0.2": {
+"license": "BSD-2-Clause",
+"about": "Back Button Interceptor. May be used to do stuff when the Android back-button is tapped, as an alternative to `WillPopScope`."
+},
+"pub:background_downloader@9.5.6": {
+"license": "BSD-3-Clause AND MIT",
+"about": "A multi-platform background file downloader and uploader. Define the task, enqueue and monitor progress"
+},
+"pub:bonsoir@5.1.11": {
+"license": "MIT",
+"about": "A Zeroconf library that allows you to discover network services and to broadcast your own. Based on Apple Bonjour and Android NSD."
+},
+"pub:bot_toast@4.1.3": {
+"license": "Apache-2.0",
+"about": "A really easy to use flutter toast library.Easy to use and feature rich."
+},
+"pub:cast@2.1.0": {
+"license": "MIT",
+"about": "Dart package to discover and connect with Chromecast devices"
+},
+"pub:collection@1.19.1": {
+"license": "BSD-3-Clause",
+"about": "Collections and utilities functions and classes related to collections."
+},
+"pub:connectivity_plus@7.3.0": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin for discovering the state of the network (WiFi & mobile/cellular) connectivity on Android and iOS."
+},
+"pub:contextmenu@3.0.0": {
+"license": "eupl-1.2",
+"about": "Display a beautifully animated, material context menu using pure Flutter"
+},
+"pub:crop_image@1.0.17": {
+"license": "MIT",
+"about": "An image cropper widget, with 90-degree rotations. Supports mobile, web and desktop."
+},
+"pub:crypto@3.0.7": {
+"license": "BSD-3-Clause",
+"about": "Implementations of SHA, MD5, and HMAC cryptographic functions."
+},
+"pub:cupertino_http@3.0.0-wip": {
+"license": "BSD-3-Clause",
+"about": "A macOS/iOS library that provides access to the Foundation URL Loading System."
+},
+"pub:dash_chat_2@0.0.18": {
+"license": "MIT",
+"about": "The most complete Chat UI for flutter. Easy to use, highly customizable and fully featured"
+},
+"pub:debounce_throttle@2.0.0": {
+"license": "MIT",
+"about": "A debouncer and throttle that works with Futures, Streams, and callbacks."
+},
+"pub:desktop_drop@0.4.4": {
+"license": "Apache-2.0",
+"about": "Receive files, text, and URLs with per-target drag acceptance in Flutter applications."
+},
+"pub:desktop_multi_window@0.1.0": {
+"license": "Apache-2.0",
+"about": "A flutter plugin that create and manager multi window in desktop."
+},
+"pub:device_info_plus@12.4.0": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin providing detailed information about the device (make, model, etc.), and Android or iOS version the app is running on."
+},
+"pub:device_info_plus@9.1.2": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin providing detailed information about the device (make, model, etc.), and Android or iOS version the app is running on."
+},
+"pub:diacritic@0.1.6": {
+"license": "BSD-3-Clause",
+"about": "Removes common accents and diacritical signs from a string by replacing them with an equivalent character."
+},
+"pub:draggable_float_widget@0.1.0": {
+"license": "MIT",
+"about": "This is a draggable and floating Flutter widget, which can control its visibility through the scrolling event of ScrollView."
+},
+"pub:drift@2.34.0": {
+"license": "MIT",
+"about": "Drift is a reactive library to store relational data in Dart and Flutter applications."
+},
+"pub:drift_sqlite_async@0.3.1": {
+"license": "MIT",
+"about": "Use Drift with a sqlite_async database, allowing both to be used in the same application."
+},
+"pub:dropdown_button2@2.3.9": {
+"license": "MIT",
+"about": "Flutter's core Dropdown Button widget with a steady dropdown menu and many other options you can customize to your needs."
+},
+"pub:dynamic_color@1.8.1": {
+"license": "Apache-2.0",
+"about": "A Flutter package to create Material color schemes based on a platform's implementation of dynamic color."
+},
+"pub:dynamic_layouts@0.0.1+1": {
+"license": "MIT",
+"about": "A lightweight, dependency-free Flutter package for adaptive UI rendering across mobile, tablet, and desktop screens."
+},
+"pub:easy_localization@3.0.8": {
+"license": "MIT",
+"about": "Easy and Fast internationalizing and localization your Flutter Apps, this package simplify the internationalizing process ."
+},
+"pub:extended_text@14.0.0": {
+"license": "MIT",
+"about": "Extended official text to build special text like inline image or @somebody quickly,it also support custom background,custom over flow,gradient and custom selection toolbar and handles."
+},
+"pub:ffi@2.1.3": {
+"license": "BSD-3-Clause",
+"about": "Utilities for working with Foreign Function Interface (FFI) code."
+},
+"pub:ffi@2.2.0": {
+"license": "BSD-3-Clause",
+"about": "Utilities for working with Foreign Function Interface (FFI) code."
+},
+"pub:file_picker@5.5.0": {
+"license": "MIT",
+"about": "A package that allows you to use a native file explorer to pick single or multiple absolute file paths, with extension filtering support."
+},
+"pub:flex_color_picker@3.6.0": {
+"license": "BSD-3-Clause",
+"about": "A customizable Flutter primary, accent and custom color picker. Includes an optional HSV wheel color picker."
+},
+"pub:flutter_breadcrumb@1.0.1": {
+"license": "BSD-3-Clause",
+"about": "Flutter Widget that can easily create Breadcrumb in Flutter."
+},
+"pub:flutter_custom_cursor@0.0.3": {
+"license": "Apache-2.0",
+"about": "Create/Set a custom mouse cursor directly from a memory buffer."
+},
+"pub:flutter_displaymode@0.7.0": {
+"license": "MIT",
+"about": "A Flutter plugin to set display mode (resolution, refresh rate) on Android platform. Allows to enable high refresh rate on supported devices."
+},
+"pub:flutter_hooks@0.21.3+1": {
+"license": "MIT",
+"about": "A flutter implementation of React hooks. It adds a new kind of widget with enhanced code reuse."
+},
+"pub:flutter_keyboard_visibility@5.4.1": {
+"license": "MIT",
+"about": "Flutter plugin for discovering the state of the soft-keyboard visibility on Android and iOS."
+},
+"pub:flutter_launcher_icons@0.13.1": {
+"license": "MIT",
+"about": "A package which simplifies the task of updating your Flutter app's launcher icon."
+},
+"pub:flutter_local_notifications@22.3.3": {
+"license": "BSD-3-Clause",
+"about": "A cross platform plugin for displaying and scheduling local notifications for Flutter applications with the ability to customise for each platform."
+},
+"pub:flutter_plugin_android_lifecycle@2.0.17": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin for accessing an Android Lifecycle within other plugins."
+},
+"pub:flutter_rust_bridge@1.80.1": {
+"license": "MIT",
+"about": "Flutter/Dart   Rust binding generator, feature-rich, but seamless and simple"
+},
+"pub:flutter_secure_storage@9.2.4": {
+"license": "BSD-3-Clause",
+"about": "A Flutter plugin for securely storing sensitive data using encrypted storage."
+},
+"pub:flutter_svg@2.1.0": {
+"license": "MIT",
+"about": "An SVG rendering and widget library for Flutter, which allows painting and displaying Scalable Vector Graphics 1.1 files."
+},
+"pub:flutter_svg@2.3.0": {
+"license": "MIT",
+"about": "An SVG rendering and widget library for Flutter, which allows painting and displaying Scalable Vector Graphics 1.1 files."
+},
+"pub:flutter_web_auth_2@5.0.3": {
+"license": "MIT",
+"about": "Flutter plugin for authenticating a user with a web service."
+},
+"pub:fluttertoast@8.2.14": {
+"license": "MIT",
+"about": "Toast Library for Flutter, Easily create toast messages in single line of code"
+},
+"pub:freezed_annotation@2.4.4": {
+"license": "MIT",
+"about": "Annotations for the freezed code-generator. This package does nothing without freezed too."
+},
+"pub:freezed_annotation@3.1.0": {
+"license": "MIT",
+"about": "Annotations for the freezed code-generator. This package does nothing without freezed too."
+},
+"pub:geolocator@14.0.2": {
+"license": "MIT",
+"about": "Geolocation plugin for Flutter. This plugin provides a cross-platform (iOS, Android) API for generic location (GPS etc.) functions."
+},
+"pub:get@4.7.2": {
+"license": "MIT",
+"about": "Open screens/snackbars/dialogs without context, manage states and inject dependencies easily with GetX."
+},
+"pub:google_fonts@6.2.1": {
+"license": "BSD-3-Clause",
+"about": "A Flutter package to use fonts from fonts.google.com. Supports HTTP fetching, caching, and asset bundling."
+},
+"pub:home_widget@0.9.3": {
+"license": "BSD-3-Clause",
+"about": "A plugin to provide a common interface for creating HomeScreen Widgets for Android and iOS."
+},
+"pub:hooks_riverpod@2.6.1": {
+"license": "MIT",
+"about": "A reactive caching and data-binding framework. Riverpod makes working with asynchronous code a breeze."
+},
+"pub:http@1.4.0": {
+"license": "BSD-3-Clause",
+"about": "A composable, multi-platform, Future-based API for HTTP requests."
+},
+"pub:http@1.6.0": {
+"license": "BSD-3-Clause",
+"about": "A composable, multi-platform, Future-based API for HTTP requests."
+},
+"pub:image@4.3.0": {
+"license": "MIT",
+"about": "Dart Image Library provides server and web apps the ability to load, manipulate, and save images with various image file formats."
+},
+"pub:image_picker@1.1.2": {
+"license": "Apache-2.0 AND BSD-3-Clause",
+"about": "Flutter plugin for selecting images from the Android and iOS image library, and taking new pictures with the camera."
+},
+"pub:image_picker@1.2.3": {
+"license": "Apache-2.0 AND BSD-3-Clause",
+"about": "Flutter plugin for selecting images from the Android and iOS image library, and taking new pictures with the camera."
+},
+"pub:intl@0.19.0": {
+"license": "BSD-3-Clause",
+"about": "Contains code to deal with internationalized/localized messages, date and number formatting and parsing, bi-directional text, and other internationalization issues."
+},
+"pub:intl@0.20.3": {
+"license": "BSD-3-Clause",
+"about": "Contains code to deal with internationalized/localized messages, date and number formatting and parsing, bi-directional text, and other internationalization issues."
+},
+"pub:local_auth@2.3.0": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin to allow local authentication via biometrics, passcode, pin, or pattern."
+},
+"pub:logging@1.3.0": {
+"license": "BSD-3-Clause",
+"about": "Provides APIs for debugging and error logging, similar to loggers in other languages, such as the Closure JS Logger and java.util.logging.Logger."
+},
+"pub:maplibre_gl@0.27.0": {
+"license": "BSD-3-Clause",
+"about": "Native MapLibre maps for Flutter: Mapbox Vector Tile (MVT) and PMTiles sources, custom styles, GeoJSON layers and offline regions on Android, iOS and Web."
+},
+"pub:material_color_utilities@0.13.0": {
+"license": "Apache-2.0",
+"about": "Algorithms and utilities that power the Material Design 3 color system, including choosing theme colors from images and creating tones of colors; all in a new color space."
+},
+"pub:native_video_player@1.3.1": {
+"license": "MIT",
+"about": "A Flutter widget to play videos on iOS and Android using a native implementation."
+},
+"pub:network_info_plus@6.1.4": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin for discovering information (e.g. WiFi details) of the network."
+},
+"pub:objective_c@9.4.1": {
+"license": "BSD-3-Clause",
+"about": "A library to access Objective C from Flutter that acts as a support library for package:ffigen."
+},
+"pub:octo_image@2.1.0": {
+"license": "MIT",
+"about": "A multifunctional Flutter image widget. Supports placeholders, error widgets and image transformers with fading."
+},
+"pub:ok_http@0.1.1-wip": {
+"license": "BSD-3-Clause",
+"about": "An Android Flutter plugin that provides access to the OkHttp HTTP client."
+},
+"pub:package_info_plus@4.2.0": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin for querying information about the application package, such as CFBundleVersion on iOS or versionCode on Android."
+},
+"pub:package_info_plus@8.3.1": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin for querying information about the application package, such as CFBundleVersion on iOS or versionCode on Android."
+},
+"pub:password_strength@0.2.0": {
+"license": "MIT",
+"about": "A password strength estimator. Can be used to show the user whether the password they chose is strong against bruteforce or dictionary attacks."
+},
+"pub:path@1.9.0": {
+"license": "BSD-3-Clause",
+"about": "A string-based path manipulation library. All of the path operations you know and love, with solid support for Windows, POSIX (Linux and Mac OS X), and the web."
+},
+"pub:path@1.9.1": {
+"license": "BSD-3-Clause",
+"about": "A string-based path manipulation library. All of the path operations you know and love, with solid support for Windows, POSIX (Linux and Mac OS X), and the web."
+},
+"pub:path_provider@2.1.5": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin for getting commonly used locations on host platform file systems, such as the temp and app data directories."
+},
+"pub:path_provider@2.1.6": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin for getting commonly used locations on host platform file systems, such as the temp and app data directories."
+},
+"pub:path_provider_foundation@2.6.0": {
+"license": "BSD-3-Clause",
+"about": "iOS and macOS implementation of the path_provider plugin"
+},
+"pub:percent_indicator@4.2.5": {
+"license": "BSD-2-Clause",
+"about": "Library that allows you to display progress widgets based on percentage, can be Circular or Linear, you can also customize it to your needs."
+},
+"pub:permission_handler@11.4.0": {
+"license": "MIT",
+"about": "Permission plugin for Flutter. This plugin provides a cross-platform (iOS, Android) API to request and check permissions."
+},
+"pub:photo_manager@3.9.0": {
+"license": "Apache-2.0",
+"about": "A Flutter plugin that provides album assets abstraction management APIs on Android, iOS, macOS, and OpenHarmony."
+},
+"pub:pinput@5.0.2": {
+"license": "MIT",
+"about": "Pin code input (OTP) text field, iOS SMS autofill, Android SMS autofill One Time Code, Password, Passcode, Captcha, Security, Coupon, Wowcher, 2FA, Two step verification"
+},
+"pub:provider@6.1.5": {
+"license": "MIT",
+"about": "A wrapper around InheritedWidget to make them easier to use and more reusable."
+},
+"pub:pull_down_button@0.9.4": {
+"license": "MIT",
+"about": "A package that implements Pull-Down Button from iOS 14 in Flutter. Highly customizable."
+},
+"pub:punycode@1.0.0": {
+"license": "BSD-3-Clause",
+"about": "An implementation of the punycode algorithm."
+},
+"pub:qr_code_scanner@1.0.1": {
+"license": "BSD-2-Clause",
+"about": "QR code scanner that can be embedded inside flutter. It uses zxing in Android and MTBBarcode scanner in iOS."
+},
+"pub:qr_flutter@4.1.0": {
+"license": "BSD-3-Clause",
+"about": "QR.Flutter is a Flutter library for simple and fast QR code rendering via a Widget or custom painter."
+},
+"pub:scroll_date_picker@3.8.0": {
+"license": "BSD-3-Clause",
+"about": "A customizable and easy-to-use date picker library for Flutter. Compatible with Android & iOS & Web."
+},
+"pub:scroll_pos@0.4.0": {
+"license": "MIT",
+"about": "Provides some additional functions to ScrollController to define item position relative to the screen."
+},
+"pub:scrollable_positioned_list@0.3.8": {
+"license": "BSD-3-Clause",
+"about": "A list with helper methods to programmatically scroll to an item."
+},
+"pub:settings_ui@2.0.2": {
+"license": "Apache-2.0",
+"about": "Settings screens that look native on iOS, Android, macOS, Windows, Linux (GNOME) and the web, from one API, with sub-pages and a split view for tablets and desktop."
+},
+"pub:share_handler@0.0.25": {
+"license": "MIT",
+"about": "A Flutter plugin to handle incoming shared text/media, as well as add share to suggestions/shortcuts."
+},
+"pub:share_plus@10.1.4": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin for sharing content via the platform share UI, using the ACTION_SEND intent on Android and UIActivityViewController on iOS."
+},
+"pub:sliver_tools@0.2.12": {
+"license": "MIT",
+"about": "A set of useful sliver tools that are missing from the flutter framework"
+},
+"pub:socket_io_client@3.1.4": {
+"license": "MIT",
+"about": "Dartlang port of socket.io-client for web, flutter, dartvm to use"
+},
+"pub:sqflite@2.2.0": {
+"license": "BSD-2-Clause",
+"about": "Flutter plugin for SQLite, a self-contained, high-reliability, embedded, SQL database engine."
+},
+"pub:sqlite3@3.9.0": {
+"license": "MIT",
+"about": "Provides lightweight yet convenient bindings to SQLite by using dart:ffi"
+},
+"pub:sqlite3_connection_pool@0.2.17": {
+"license": "MIT",
+"about": "High-performance async connection pool for SQLite on native platforms."
+},
+"pub:sqlite_async@0.14.8": {
+"license": "MIT",
+"about": "High-performance asynchronous interface for SQLite on Dart and Flutter."
+},
+"pub:stream_transform@2.1.1": {
+"license": "BSD-3-Clause",
+"about": "A collection of utilities to transform and manipulate streams."
+},
+"pub:texture_rgba_renderer@0.0.16": {
+"license": "Apache-2.0",
+"about": "A texture helper which brings a high level api to handle BGRA data."
+},
+"pub:timezone@0.11.2": {
+"license": "BSD-2-Clause",
+"about": "Time zone databases and time zone aware `DateTime`."
+},
+"pub:toggle_switch@2.3.0": {
+"license": "MIT",
+"about": "Toggle Switch - A simple toggle switch widget. It can be fully customized with desired icons, width, colors, text, corner radius etc. It also maintains selection state."
+},
+"pub:tuple@2.0.2": {
+"license": "BSD-2-Clause",
+"about": "A library providing a tuple data structure."
+},
+"pub:uni_links@0.5.1": {
+"license": "BSD-2-Clause",
+"about": "Flutter plugin for accepting incoming links - App/Deep Links (Android), Universal Links and Custom URL schemes (iOS)."
+},
+"pub:uni_links_desktop@0.1.7": {
+"license": "MIT",
+"about": "A desktop implementation (supports macOS and Windows) of the uni_links plugin."
+},
+"pub:url_launcher@6.3.1": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin for launching a URL. Supports web, phone, SMS, and email schemes."
+},
+"pub:url_launcher@6.3.2": {
+"license": "BSD-3-Clause",
+"about": "Flutter plugin for launching a URL. Supports web, phone, SMS, and email schemes."
+},
+"pub:url_launcher_ios@6.3.3": {
+"license": "BSD-3-Clause",
+"about": "iOS implementation of the url_launcher plugin."
+},
+"pub:uuid@3.0.7": {
+"license": "MIT",
+"about": "RFC4122 (v1, v4, v5, v6, v7, v8) UUID Generator and Parser for Dart"
+},
+"pub:uuid@4.6.0": {
+"license": "MIT",
+"about": "RFC4122 (v1, v4, v5, v6, v7, v8) UUID Generator and Parser for Dart"
+},
+"pub:vector_math@2.1.4": {
+"license": "BSD-3-Clause",
+"about": "A vector math library for 2D and 3D applications, supporting 2D, 3D, and 4D matrices."
+},
+"pub:visibility_detector@0.4.0+2": {
+"license": "BSD-3-Clause",
+"about": "A widget that detects the visibility of its child and notifies a callback."
+},
+"pub:wakelock_plus@1.2.1": {
+"license": "BSD-3-Clause",
+"about": "Plugin that allows you to keep the device screen awake, i.e. prevent the screen from sleeping on Android, iOS, macOS, Windows, Linux, and web."
+},
+"pub:wakelock_plus@1.3.3": {
+"license": "BSD-3-Clause",
+"about": "Plugin that allows you to keep the device screen awake, i.e. prevent the screen from sleeping on Android, iOS, macOS, Windows, Linux, and web."
+},
+"pub:web_socket@1.0.1": {
+"license": "BSD-3-Clause",
+"about": "Any easy-to-use library for communicating with WebSockets that has multiple implementations."
+},
+"pub:win32@5.10.1": {
+"license": "BSD-3-Clause",
+"about": "Call common Windows APIs directly from Dart using FFI."
+},
+"pub:window_manager@0.3.6": {
+"license": "MIT",
+"about": "This plugin allows Flutter desktop apps to resizing and repositioning the window."
+},
+"pub:window_size@0.1.0": {
+"license": "Apache-2.0",
+"about": "Allows resizing and repositioning the window containing Flutter."
+},
+"pub:worker_manager@7.2.9": {
+"license": "MIT",
+"about": "The worker_manager allows you to manage CPU-intensive calculations across isolates"
+},
+"pub:xterm@4.0.0": {
+"license": "MIT",
+"about": "xterm.dart is a fast and fully-featured terminal emulator for Flutter applications, with support for mobile and desktop platforms."
+},
+"pub:zxing2@0.2.4": {
+"license": "BSD-3-Clause",
+"about": "A multi-format 1D/2D barcode image processing library implemented in Dart. This is a port of the Android library."
+},
+"pypi:azure-ai-documentintelligence@1.0.2": {
+"license": "MIT",
+"about": "Microsoft Azure AI Document Intelligence Client Library for Python"
+},
+"pypi:babel@2.18.0": {
+"license": "BSD-3-Clause",
+"about": "Internationalization utilities"
+},
+"pypi:celery@5.7.0": {
+"license": "BSD-3-Clause",
+"about": "Distributed Task Queue."
+},
+"pypi:channels-redis@4.3.0": {
+"license": "BSD",
+"about": "Redis-backed ASGI channel layer implementation"
+},
+"pypi:channels@4.3.2": {
+"license": "BSD",
+"about": "Brings async, event-driven capabilities to Django."
+},
+"pypi:concurrent-log-handler@0.9.29": {
+"license": "Apache-2.0",
+"about": "RotatingFileHandler replacement with concurrency, gzip and Windows support. Size and time based rotation."
+},
+"pypi:cryptography@50.0.2": {
+"license": "Apache-2.0 OR BSD-3-Clause",
+"about": "cryptography is a package which provides cryptographic recipes and primitives to Python developers."
+},
+"pypi:dateparser@1.5.1": {
+"license": "BSD-3-Clause",
+"about": "Date parsing library designed to parse dates from HTML pages"
+},
+"pypi:django-allauth@65.21.1": {
+"license": "MIT",
+"about": "Integrated set of Django applications addressing authentication, registration, account management as well as 3rd party (social) account authentication."
+},
+"pypi:django-auditlog@3.4.1": {
+"license": "MIT",
+"about": "Audit log app for Django"
+},
+"pypi:django-cachalot@2.9.1": {
+"license": "BSD",
+"about": "Caches your Django ORM queries and automatically invalidates them."
+},
+"pypi:django-compression-middleware@0.5.0": {
+"license": "MPL-2.0",
+"about": "Django middleware to compress responses using several algorithms."
+},
+"pypi:django-cors-headers@4.9.0": {
+"license": "MIT",
+"about": "django-cors-headers is a Django application for handling the server headers required for Cross-Origin Resource Sharing (CORS)."
+},
+"pypi:django-extensions@4.1": {
+"license": "MIT",
+"about": "Extensions for Django"
+},
+"pypi:django-filter@26.2": {
+"license": "BSD License",
+"about": "Django-filter is a reusable Django application for allowing users to filter querysets dynamically."
+},
+"pypi:django-guardian@3.5.2": {
+"license": "BSD-2-Clause",
+"about": "Per object permissions for Django"
+},
+"pypi:django-multiselectfield@1.0.1": {
+"license": "LGPL-3.0",
+"about": "Django multiple select field"
+},
+"pypi:django-rich@2.2.0": {
+"license": "MIT",
+"about": "Extensions for using Rich with Django."
+},
+"pypi:django-soft-delete@1.0.23": {
+"license": "MIT",
+"about": "Soft delete models, managers, queryset for Django"
+},
+"pypi:django@5.2.20": {
+"license": "BSD-3-Clause",
+"about": "A high-level Python web framework that encourages rapid development and clean, pragmatic design."
+},
+"pypi:djangorestframework@3.18.3": {
+"license": "BSD-3-Clause",
+"about": "Web APIs for Django, made easy."
+},
+"pypi:drf-spectacular-sidecar@2026.10.1": {
+"license": "BSD",
+"about": "Serve self-contained distribution builds of Swagger UI and Redoc with Django"
+},
+"pypi:drf-spectacular@0.30.0": {
+"license": "BSD-3-Clause",
+"about": "Sane and flexible OpenAPI 3 schema generation for Django REST framework"
+},
+"pypi:drf-writable-nested@0.7.2": {
+"license": "BSD",
+"about": "Writable nested helpers for django-rest-framework's serializers"
+},
+"pypi:fastapi@0.168.1": {
+"license": "MIT",
+"about": "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+},
+"pypi:filelock@4.3.3": {
+"license": "MIT",
+"about": "A platform independent file lock."
+},
+"pypi:flower@2.2.0": {
+"license": "BSD",
+"about": "Celery Flower"
+},
+"pypi:gotenberg-client@2.0.0": {
+"license": "MPL-2.0",
+"about": "A Python client for interfacing with the Gotenberg API"
+},
+"pypi:granian@2.8.9": {
+"license": "BSD-3-Clause",
+"about": "A Rust HTTP server for Python applications"
+},
+"pypi:gunicorn@27.0.1": {
+"license": "MIT",
+"about": "WSGI HTTP Server for UNIX"
+},
+"pypi:httpx-oauth@0.17.0": {
+"license": "MIT",
+"about": "Async OAuth client using HTTPX"
+},
+"pypi:huggingface-hub@1.33.0": {
+"license": "Apache-2.0",
+"about": "Client library to download and publish models, datasets and other repos on the huggingface.co hub"
+},
+"pypi:humanize@4.15.0": {
+"license": "MIT",
+"about": "Python humanize utilities"
+},
+"pypi:ijson@3.5.1": {
+"license": "BSD-3-Clause AND ISC",
+"about": "Iterative JSON parser with standard Python iterator interfaces"
+},
+"pypi:imap-tools@1.16.0": {
+"license": "Apache-2.0",
+"about": "Work with email by IMAP"
+},
+"pypi:jinja2@3.1.6": {
+"license": "BSD License",
+"about": "A very fast and expressive template engine."
+},
+"pypi:langdetect@1.0.9": {
+"license": "MIT",
+"about": "Language detection library ported from Google's language-detection."
+},
+"pypi:llama-index-core@0.14.25": {
+"license": "MIT",
+"about": "Interface between LLMs and your data"
+},
+"pypi:llama-index-embeddings-huggingface@0.8.0": {
+"license": "MIT",
+"about": "llama-index embeddings huggingface integration"
+},
+"pypi:llama-index-embeddings-ollama@0.10.0": {
+"license": "MIT",
+"about": "llama-index embeddings ollama integration"
+},
+"pypi:llama-index-embeddings-openai-like@0.4.0": {
+"license": "MIT",
+"about": "llama-index embeddings openai integration"
+},
+"pypi:llama-index-llms-ollama@0.11.0": {
+"license": "MIT",
+"about": "llama-index llms ollama integration"
+},
+"pypi:llama-index-llms-openai-like@0.8.0": {
+"license": "MIT",
+"about": "llama-index llms openai like integration"
+},
+"pypi:lxml@6.1.0": {
+"license": "BSD-3-Clause",
+"about": "Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API."
+},
+"pypi:mysqlclient@2.3.2": {
+"license": "GPL-2.0-or-later",
+"about": "Python interface to MySQL"
+},
+"pypi:numpy@2.5.5": {
+"license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+"about": "Fundamental package for array computing in Python"
+},
+"pypi:nvidia-cublas-cu12@12.2.5.6": {
+"license": "NVIDIA Proprietary Software",
+"about": "CUBLAS native runtime libraries"
+},
+"pypi:nvidia-cuda-nvrtc-cu12@12.2.140": {
+"license": "NVIDIA Proprietary Software",
+"about": "NVRTC native runtime libraries"
+},
+"pypi:nvidia-cuda-runtime-cu12@12.2.140": {
+"license": "NVIDIA Proprietary Software",
+"about": "CUDA Runtime native Libraries"
+},
+"pypi:nvidia-cudnn-cu12@9.10.2.21": {
+"license": "LicenseRef-NVIDIA-Proprietary",
+"about": "cuDNN runtime libraries"
+},
+"pypi:nvidia-cufft-cu12@11.0.8.103": {
+"license": "NVIDIA Proprietary Software",
+"about": "CUFFT native runtime libraries"
+},
+"pypi:nvidia-curand-cu12@10.3.3.141": {
+"license": "NVIDIA Proprietary Software",
+"about": "CURAND native runtime libraries"
+},
+"pypi:ocrmypdf@17.12.1": {
+"license": "MPL-2.0",
+"about": "OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched"
+},
+"pypi:ollama@0.6.1": {
+"license": "MIT",
+"about": "The official Python client for Ollama."
+},
+"pypi:onnx@1.23.2": {
+"license": "Apache-2.0",
+"about": "Open Neural Network Exchange"
+},
+"pypi:onnxruntime-ep-nv-tensorrt-rtx-cu12@0.4.0": {
+"license": "Apache-2.0",
+"about": "ONNX Runtime plugin package for the NVIDIA TensorRT RTX execution provider (EP ABI)"
+},
+"pypi:onnxruntime-migraphx@1.27.1": {
+"license": "MIT",
+"about": "ONNX Runtime is a runtime accelerator for Machine Learning models"
+},
+"pypi:onnxruntime-openvino@1.24.1": {
+"license": "MIT",
+"about": "ONNX Runtime is a runtime accelerator for Machine Learning models"
+},
+"pypi:onnxruntime@1.32.0": {
+"license": "MIT",
+"about": "ONNX Runtime is a runtime accelerator for Machine Learning models"
+},
+"pypi:openai@2.48.0": {
+"license": "Apache-2.0",
+"about": "The official Python library for the openai API"
+},
+"pypi:opencv-python-headless@4.14.0.94": {
+"license": "Apache-2.0",
+"about": "Wrapper package for OpenCV python bindings."
+},
+"pypi:orjson@3.13.0": {
+"license": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+"about": "Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy"
+},
+"pypi:pathvalidate@3.3.1": {
+"license": "MIT",
+"about": "pathvalidate is a Python library to sanitize/validate a string such as filenames/file-paths/etc."
+},
+"pypi:pdf2image@1.17.0": {
+"license": "MIT",
+"about": "A wrapper around the pdftoppm and pdftocairo command line tools to convert PDF to a PIL Image list."
+},
+"pypi:pikepdf@10.13.0.post1": {
+"license": "MPL-2.0",
+"about": "Read, write, repair, and transform PDFs in Python, powered by qpdf"
+},
+"pypi:pillow@13.0.0": {
+"license": "MIT-CMU",
+"about": "Python Imaging Library (fork)"
+},
+"pypi:psycopg-c@3.3.8": {
+"license": "LGPL-3.0-only",
+"about": "PostgreSQL database adapter for Python -- C optimisation distribution"
+},
+"pypi:psycopg-pool@3.3.3": {
+"license": "LGPL-3.0-only",
+"about": "Connection Pool for Psycopg"
+},
+"pypi:psycopg@3.3.8": {
+"license": "LGPL-3.0-only",
+"about": "PostgreSQL database adapter for Python"
+},
+"pypi:pydantic-settings@2.16.4": {
+"license": "MIT",
+"about": "Settings management using Pydantic"
+},
+"pypi:pydantic@2.14.4": {
+"license": "MIT",
+"about": "Data validation using Python type hints"
+},
+"pypi:python-dateutil@2.9.0.post0": {
+"license": "Dual License",
+"about": "Extensions to the standard Python datetime module"
+},
+"pypi:python-dotenv@1.2.4": {
+"license": "BSD-3-Clause",
+"about": "Read key-value pairs from a .env file and set them as environment variables"
+},
+"pypi:python-gnupg@0.5.7": {
+"license": "BSD",
+"about": "A wrapper for the Gnu Privacy Guard (GPG or GnuPG)"
+},
+"pypi:python-ipware@3.0.0": {
+"license": "MIT",
+"about": "A Python package to retrieve user's IP address"
+},
+"pypi:python-magic@0.4.27": {
+"license": "MIT",
+"about": "File type identification using libmagic"
+},
+"pypi:python-multipart@0.0.36": {
+"license": "Apache-2.0",
+"about": "A streaming multipart parser for Python"
+},
+"pypi:rapidfuzz@3.14.6": {
+"license": "MIT",
+"about": "rapid fuzzy string matching"
+},
+"pypi:rapidocr@3.10.1": {
+"license": "Apache-2.0",
+"about": "Awesome OCR Library"
+},
+"pypi:redis@6.4.0": {
+"license": "MIT",
+"about": "Python client for Redis database and key-value store"
+},
+"pypi:regex@2026.9.10": {
+"license": "Apache-2.0 AND CNRI-Python",
+"about": "Alternative regular expression module, to replace re."
+},
+"pypi:rich@15.0.0": {
+"license": "MIT",
+"about": "Render rich text, tables, progress bars, syntax highlighting, markdown and more to the terminal"
+},
+"pypi:scikit-learn@1.9.1": {
+"license": "BSD-3-Clause",
+"about": "A set of python modules for machine learning and data mining"
+},
+"pypi:sentence-transformers@6.1.0": {
+"license": "Apache-2.0",
+"about": "Embeddings, Retrieval, and Reranking"
+},
+"pypi:setproctitle@1.3.8": {
+"license": "BSD-3-Clause",
+"about": "A Python module to customize the process title"
+},
+"pypi:tantivy@0.27.0": {
+"license": "MIT",
+"about": "Official Python bindings for the Tantivy search engine"
+},
+"pypi:tika-client@2.0.0": {
+"license": "MPL-2.0",
+"about": "A modern REST client for Apache Tika server"
+},
+"pypi:tokenizers@0.23.3": {
+"license": "Apache-2.0",
+"about": ""
+},
+"pypi:turbohtml@1.16.5": {
+"license": "MIT",
+"about": "A fast, fully typed HTML toolkit for Python, powered by a C-accelerated core."
+},
+"pypi:uvicorn@0.58.0": {
+"license": "BSD-3-Clause",
+"about": "The lightning-fast ASGI server."
+},
+"pypi:watchfiles@1.3.0": {
+"license": "MIT",
+"about": "Simple, modern and high performance file watching and code reload in python."
+},
+"pypi:whitenoise@6.12.0": {
+"license": "MIT",
+"about": "Radically simplified static file serving for WSGI applications"
+},
+"pypi:whoosh-compat@0.3.0": {
+"license": "BSD-2-Clause",
+"about": "Whoosh query-language parser emitting programmatic tantivy queries"
+},
+"pypi:zxing-cpp@3.1.1": {
+"license": "Apache-2.0",
+"about": "Python bindings for the zxing-cpp barcode library"
+},
+"swift:combine-schedulers@1.1.0": {
+"license": "MIT",
+"about": "⏰ A few schedulers that make working with Combine more testable and more versatile."
+},
+"swift:grdb.swift@7.8.0": {
+"license": "MIT",
+"about": "A toolkit for SQLite databases, with a focus on application development"
+},
+"swift:grdb.swift@7.9.0": {
+"license": "MIT",
+"about": "A toolkit for SQLite databases, with a focus on application development"
+},
+"swift:grmustache.swift@4.2.0": {
+"license": "MIT",
+"about": "Flexible Mustache templates for Swift"
+},
+"swift:just@0.8.0": {
+"license": "MIT",
+"about": "Swift HTTP for Humans"
+},
+"swift:maplibre-gl-native-distribution@6.28.0": {
+"license": "BSD-2-Clause",
+"about": "MapLibre Native for iOS distributed via the Swift Package Manager."
+},
+"swift:promisekit@6.22.1": {
+"license": "MIT",
+"about": "Promises for Swift & ObjC."
+},
+"swift:sqlite-data@1.6.1": {
+"license": "MIT",
+"about": "A fast, lightweight replacement for SwiftData, powered by SQL and supporting CloudKit synchronization."
+},
+"swift:swift-clocks@1.0.6": {
+"license": "MIT",
+"about": "⏰ A few clocks that make working with Swift concurrency more testable and more versatile."
+},
+"swift:swift-collections@1.3.0": {
+"license": "Apache-2.0",
+"about": "Commonly used data structures for Swift"
+},
+"swift:swift-concurrency-extras@1.3.2": {
+"license": "MIT",
+"about": "Useful, testable Swift concurrency."
+},
+"swift:swift-custom-dump@1.3.3": {
+"license": "MIT",
+"about": "A collection of tools for debugging, diffing, and testing your application's data structures."
+},
+"swift:swift-dependencies@1.10.0": {
+"license": "MIT",
+"about": "A dependency management library inspired by SwiftUI's \"environment.\""
+},
+"swift:swift-http-structured-headers@1.6.0": {
+"license": "Apache-2.0",
+"about": "A Swift implementation of the HTTP Structured Header Field specification."
+},
+"swift:swift-identified-collections@1.1.1": {
+"license": "MIT",
+"about": "A library of data structures for working with collections of identifiable elements in an ergonomic, performant way."
+},
+"swift:swift-perception@2.0.9": {
+"license": "MIT",
+"about": "Observable tools, backported."
+},
+"swift:swift-sharing@2.7.4": {
+"license": "MIT",
+"about": "A universal solution to persistence and data sharing in surprisingly little code."
+},
+"swift:swift-sharing@2.9.1": {
+"license": "MIT",
+"about": "A universal solution to persistence and data sharing in surprisingly little code."
+},
+"swift:swift-snapshot-testing@1.18.7": {
+"license": "MIT",
+"about": "📸 Delightful Swift snapshot testing."
+},
+"swift:swift-structured-queries@0.31.1": {
+"license": "MIT",
+"about": "Truly type-safe SQL."
+},
+"swift:swift-structured-queries@0.34.0": {
+"license": "MIT",
+"about": "Truly type-safe SQL."
+},
+"swift:swift-syntax@602.0.0": {
+"license": "Apache-2.0",
+"about": "A set of Swift libraries for parsing, inspecting, generating, and transforming Swift source code."
+},
+"swift:xctest-dynamic-overlay@1.7.0": {
+"license": "MIT",
+"about": "Report issues in your application and library code as Xcode runtime warnings, breakpoints, assertions, and do so in a testable manner."
+},
+"vcpkg:botan@": {
+"license": "BSD-2-Clause",
+"about": "A cryptography library written in C++11"
+},
+"vcpkg:cpu-features@": {
+"license": "Apache-2.0",
+"about": "A cross-platform C library to retrieve CPU features (such as available instructions) at runtime"
+},
+"vcpkg:libjpeg-turbo@": {
+"license": "BSD-3-Clause AND IJG",
+"about": "libjpeg-turbo is a JPEG image codec that uses SIMD instructions (MMX, SSE2, NEON, AltiVec) to accelerate baseline JPEG compression and decompression on x86, x86-64, ARM, and PowerPC systems."
+},
+"vcpkg:libsodium@": {
+"license": "ISC",
+"about": "A modern and easy-to-use crypto library"
+},
+"vcpkg:libusb@": {
+"license": "LGPL-2.1-or-later",
+"about": "a cross-platform library to access USB devices"
+},
+"vcpkg:minizip@": {
+"license": "Zlib",
+"about": "Minizip zip file manipulation library"
+},
+"vcpkg:zlib@": {
+"license": "Zlib",
+"about": "A compression library"
+}
+}

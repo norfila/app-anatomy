@@ -1,0 +1,228 @@
+{
+  "functions": [
+    "interface",
+    "media",
+    "data",
+    "system",
+    "ai",
+    "assets",
+    "online",
+    "build",
+    "unsorted"
+  ],
+  "languages": {
+    "rust": {
+      "light": "#257de0",
+      "dark": "#338ced",
+      "shape": "M5 0A5 5 0 1 1 5 10A5 5 0 1 1 5 0Z"
+    },
+    "web": {
+      "light": "#00b894",
+      "dark": "#00a888",
+      "shape": "M.7 .7H9.3V9.3H.7Z"
+    },
+    "native": {
+      "light": "#f47230",
+      "dark": "#e76624",
+      "shape": "M5 .3L10 9.5H0Z"
+    },
+    "kotlin": {
+      "light": "#6a4ce2",
+      "dark": "#9887ef",
+      "shape": "M5 -.4L10.4 5L5 10.4L-.4 5Z"
+    },
+    "python": {
+      "light": "#f2a600",
+      "dark": "#d28e05",
+      "shape": "M3.3 0H6.7V3.3H10V6.7H6.7V10H3.3V6.7H0V3.3H3.3Z"
+    },
+    "csharp": {
+      "light": "#ee7fac",
+      "dark": "#e24d8b",
+      "shape": "M.7 .7H9.3V9.3H.7Z"
+    },
+    "go": {
+      "light": "#008a17",
+      "dark": "#0aac23",
+      "shape": "M5 -.4L10.4 5L5 10.4L-.4 5Z"
+    },
+    "swift": {
+      "light": "#ec4647",
+      "dark": "#eb6263",
+      "shape": "M0 .5H10L5 9.7Z"
+    },
+    "dart": {
+      "light": "#257de0",
+      "dark": "#338ced",
+      "shape": "M0 .5H10L5 9.7Z"
+    },
+    "php": {
+      "light": "#6a4ce2",
+      "dark": "#9887ef",
+      "shape": "M5 0A5 5 0 1 1 5 10A5 5 0 1 1 5 0Z"
+    },
+    "ruby": {
+      "light": "#ec4647",
+      "dark": "#eb6263",
+      "shape": "M5 -.4L10.4 5L5 10.4L-.4 5Z"
+    },
+    "other": {
+      "light": "#767676",
+      "dark": "#9c9c9c",
+      "shape": "M5 0A5 5 0 1 1 5 10A5 5 0 1 1 5 0ZM5 2.4A2.6 2.6 0 1 0 5 7.6A2.6 2.6 0 1 0 5 2.4Z"
+    }
+  },
+  "licenses": [
+    "permissive",
+    "copyleft",
+    "special",
+    "unclear"
+  ],
+  "license_names": {
+    "permissive": [
+      "MIT",
+      "MIT-0",
+      "MIT-CMU",
+      "Apache-2.0",
+      "0BSD",
+      "BSD-1-Clause",
+      "BSD-2-Clause",
+      "BSD-3-Clause",
+      "ISC",
+      "Zlib",
+      "CC0-1.0",
+      "Unlicense",
+      "WTFPL",
+      "BSL-1.0",
+      "Unicode-3.0",
+      "Unicode-DFS-2016",
+      "PSF-2.0",
+      "Python-2.0",
+      "OFL-1.1",
+      "Ubuntu-font-1.0",
+      "IJG",
+      "curl",
+      "CC-BY-3.0",
+      "CC-BY-4.0",
+      "NCSA",
+      "bzip2-1.0.6",
+      "CDLA-Permissive-2.0",
+      "BlueOak-1.0.0",
+      "Public domain",
+      "BSD",
+      "Ruby",
+      "Artistic-2.0",
+      "Python Software Foundation License",
+      "HPND",
+      "BSD-3-Clause-Clear",
+      "blessing",
+      "ICU",
+      "libpng-2.0",
+      "libtiff",
+      "X11",
+      "MulanPSL-2.0",
+      "AFL-2.1"
+    ],
+    "copyleft": [
+      "GPL",
+      "LGPL",
+      "AGPL",
+      "MPL",
+      "EPL",
+      "CDDL",
+      "CC-BY-SA",
+      "EUPL"
+    ],
+    "special": [
+      "android software development kit",
+      "microsoft software license",
+      "proprietary",
+      "commercial",
+      "sspl",
+      "busl",
+      "elastic",
+      "ml kit terms",
+      "google apis terms",
+      "see license",
+      "oracle"
+    ]
+  },
+  "ecosystems": {
+    "cargo": {
+      "language": "rust",
+      "url": "https://crates.io/crates/{name}"
+    },
+    "npm": {
+      "language": "web",
+      "url": "https://www.npmjs.com/package/{name}"
+    },
+    "gradle": {
+      "language": "kotlin",
+      "url": "https://central.sonatype.com/artifact/{group}/{artifact}"
+    },
+    "maven": {
+      "language": "kotlin",
+      "url": "https://central.sonatype.com/artifact/{group}/{artifact}"
+    },
+    "pypi": {
+      "language": "python",
+      "url": "https://pypi.org/project/{name}/"
+    },
+    "go": {
+      "language": "go",
+      "url": "https://pkg.go.dev/{name}"
+    },
+    "nuget": {
+      "language": "csharp",
+      "url": "https://www.nuget.org/packages/{name}"
+    },
+    "pub": {
+      "language": "dart",
+      "url": "https://pub.dev/packages/{name}"
+    },
+    "swift": {
+      "language": "swift",
+      "url": ""
+    },
+    "composer": {
+      "language": "php",
+      "url": "https://packagist.org/packages/{name}"
+    },
+    "gem": {
+      "language": "ruby",
+      "url": "https://rubygems.org/gems/{name}"
+    },
+    "pod": {
+      "language": "swift",
+      "url": "https://cocoapods.org/pods/{name}"
+    },
+    "vcpkg": {
+      "language": "native",
+      "url": "https://vcpkg.io/en/package/{name}"
+    },
+    "conan": {
+      "language": "native",
+      "url": "https://conan.io/center/recipes/{name}"
+    },
+    "cmake": {
+      "language": "native",
+      "url": ""
+    },
+    "xcode": {
+      "language": "native",
+      "url": ""
+    },
+    "docker": {
+      "language": "other",
+      "url": ""
+    },
+    "apt": {
+      "language": "native",
+      "url": "https://packages.debian.org/{name}"
+    },
+    "file": {
+      "language": "other",
+      "url": ""
+    }
+  }
+}

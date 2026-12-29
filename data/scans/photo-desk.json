@@ -1,0 +1,3925 @@
+{
+ "date": "2026-12-28",
+ "app_version": "2.1.0",
+ "readers": [
+  "cargo",
+  "file"
+ ],
+ "complete": true,
+ "gaps": [],
+ "direct": [
+  {
+   "id": "cargo:block2",
+   "version": "0.6.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Apple's C language extension of blocks"
+  },
+  {
+   "id": "cargo:eframe",
+   "version": "0.37.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "egui framework - write GUI apps that compiles to web and/or natively"
+  },
+  {
+   "id": "cargo:egui",
+   "version": "0.37.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "An easy-to-use immediate mode GUI that runs on both web and native"
+  },
+  {
+   "id": "cargo:egui-winit",
+   "version": "0.37.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": [
+    "linux"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Bindings for using egui with winit"
+  },
+  {
+   "id": "cargo:flate2",
+   "version": "1.1.11",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "DEFLATE compression and decompression exposed as Read/BufRead/Write streams. Supports miniz_oxide and multiple zlib implementations. Supports zlib, gzip, and raw deflate streams."
+  },
+  {
+   "id": "cargo:glutin",
+   "version": "0.32.3",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "systems": [
+    "linux"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Cross-platform OpenGL context provider."
+  },
+  {
+   "id": "cargo:glutin-winit",
+   "version": "0.5.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": [
+    "linux"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Glutin bootstrapping helpers with winit"
+  },
+  {
+   "id": "cargo:image",
+   "version": "0.25.10",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Imaging library. Provides basic image processing and encoders/decoders for common image formats."
+  },
+  {
+   "id": "cargo:jpeg2k",
+   "version": "0.10.1",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "JPEG 2000 image loader."
+  },
+  {
+   "id": "cargo:kamadak-exif",
+   "version": "0.6.1",
+   "license": "BSD-2-Clause",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Exif parsing library written in pure Rust"
+  },
+  {
+   "id": "cargo:libloading",
+   "version": "0.8.6",
+   "license": "ISC",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Bindings around the platform's dynamic library loading primitives with greatly improved memory safety."
+  },
+  {
+   "id": "cargo:moxcms",
+   "version": "0.8.1",
+   "license": "BSD-3-Clause OR Apache-2.0",
+   "kind": "runtime",
+   "systems": [
+    "linux"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Simple Color Management in Rust"
+  },
+  {
+   "id": "cargo:objc2",
+   "version": "0.6.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Objective-C interface and runtime bindings"
+  },
+  {
+   "id": "cargo:objc2-app-kit",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Bindings to the AppKit framework"
+  },
+  {
+   "id": "cargo:objc2-core-foundation",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Bindings to the CoreFoundation framework"
+  },
+  {
+   "id": "cargo:objc2-core-graphics",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Bindings to the CoreGraphics framework"
+  },
+  {
+   "id": "cargo:objc2-foundation",
+   "version": "0.3.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Bindings to the Foundation framework"
+  },
+  {
+   "id": "cargo:objc2-image-io",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Bindings to the ImageIO framework"
+  },
+  {
+   "id": "cargo:objc2-uniform-type-identifiers",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Bindings to the UniformTypeIdentifiers framework"
+  },
+  {
+   "id": "cargo:pcx",
+   "version": "0.2.5",
+   "license": "MIT OR Apache-2.0 OR WTFPL",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Library for reading & writing PCX images."
+  },
+  {
+   "id": "cargo:psd",
+   "version": "0.3.5",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "A Rust API for parsing and working with PSD files."
+  },
+  {
+   "id": "cargo:quick-xml",
+   "version": "0.41.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "High performance xml reader and writer"
+  },
+  {
+   "id": "cargo:raw-window-handle",
+   "version": "0.6.2",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "kind": "runtime",
+   "systems": [
+    "linux"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Interoperability library for Rust Windowing applications."
+  },
+  {
+   "id": "cargo:rfd",
+   "version": "0.18.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": [
+    "linux"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Rusty File Dialog"
+  },
+  {
+   "id": "cargo:rustix",
+   "version": "1.1.6",
+   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "systems": [
+    "macos",
+    "linux"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Safe Rust bindings to POSIX/Unix/Linux/Winsock-like syscalls"
+  },
+  {
+   "id": "cargo:serde",
+   "version": "1.0.229",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "A generic serialization/deserialization framework"
+  },
+  {
+   "id": "cargo:serde_json",
+   "version": "1.0.154",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "A JSON serialization file format"
+  },
+  {
+   "id": "cargo:webbrowser",
+   "version": "1.2.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Open URLs in web browsers available on a platform"
+  },
+  {
+   "id": "cargo:windows",
+   "version": "0.58.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Rust for Windows"
+  },
+  {
+   "id": "cargo:x11rb",
+   "version": "0.13.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "systems": [
+    "linux"
+   ],
+   "parts": [
+    "rust-viewer"
+   ],
+   "about": "Rust bindings to X11"
+  },
+  {
+   "id": "file:de265-0",
+   "version": "",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer/assets/codecs"
+   ],
+   "sort": "native"
+  },
+  {
+   "id": "file:gcc_s_seh-1",
+   "version": "",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer/assets/codecs"
+   ],
+   "sort": "native"
+  },
+  {
+   "id": "file:heif",
+   "version": "",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer/assets/codecs"
+   ],
+   "sort": "native"
+  },
+  {
+   "id": "file:msvcp140",
+   "version": "14.44.35211.0",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer/assets/codecs"
+   ],
+   "sort": "native"
+  },
+  {
+   "id": "file:raw_r",
+   "version": "",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer/assets/codecs"
+   ],
+   "sort": "native"
+  },
+  {
+   "id": "file:stdc++-6",
+   "version": "",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer/assets/codecs"
+   ],
+   "sort": "native"
+  },
+  {
+   "id": "file:tabler-icons",
+   "version": "1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "systems": null,
+   "parts": [
+    "rust-viewer/assets/icons"
+   ],
+   "sort": "font"
+  },
+  {
+   "id": "file:vcomp140",
+   "version": "14.44.35211.0",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer/assets/codecs"
+   ],
+   "sort": "native"
+  },
+  {
+   "id": "file:vcruntime140",
+   "version": "14.44.35211.0",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer/assets/codecs"
+   ],
+   "sort": "native"
+  },
+  {
+   "id": "file:winpthread-1",
+   "version": "1.0.0.0",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer/assets/codecs"
+   ],
+   "sort": "native"
+  },
+  {
+   "id": "file:x265-217",
+   "version": "4.3",
+   "license": "",
+   "kind": "runtime",
+   "systems": [
+    "windows"
+   ],
+   "parts": [
+    "rust-viewer/assets/codecs"
+   ],
+   "sort": "native"
+  }
+ ],
+ "indirect": [
+  {
+   "id": "cargo:accesskit",
+   "version": "0.25.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:adler2",
+   "version": "2.0.1",
+   "license": "0BSD OR MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "flate2",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:ahash",
+   "version": "0.8.12",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:android-activity",
+   "version": "0.6.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:android-properties",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:anyhow",
+   "version": "1.0.104",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:arboard",
+   "version": "3.7.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:arrayvec",
+   "version": "0.7.8",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:as-raw-xcb-connection",
+   "version": "1.0.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:atomic-waker",
+   "version": "1.1.2",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:autocfg",
+   "version": "1.5.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "image",
+    "jpeg2k",
+    "moxcms"
+   ]
+  },
+  {
+   "id": "cargo:bit_field",
+   "version": "0.10.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:bitflags",
+   "version": "1.3.2",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:bitflags",
+   "version": "2.13.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "image",
+    "jpeg2k",
+    "objc2-app-kit",
+    "objc2-core-foundation",
+    "objc2-core-graphics",
+    "objc2-foundation",
+    "objc2-image-io",
+    "objc2-uniform-type-identifiers",
+    "rfd",
+    "rustix",
+    "webbrowser",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:block2",
+   "version": "0.5.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:bumpalo",
+   "version": "3.20.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:bytemuck",
+   "version": "1.25.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:bytemuck_derive",
+   "version": "1.12.1",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:byteorder",
+   "version": "1.5.0",
+   "license": "Unlicense OR MIT",
+   "kind": "runtime",
+   "via": [
+    "jpeg2k",
+    "pcx"
+   ]
+  },
+  {
+   "id": "cargo:byteorder-lite",
+   "version": "0.1.0",
+   "license": "Unlicense OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:bytes",
+   "version": "1.12.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:calloop",
+   "version": "0.13.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:calloop",
+   "version": "0.14.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:calloop-wayland-source",
+   "version": "0.4.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:cc",
+   "version": "1.11.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:cfg-if",
+   "version": "1.0.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "flate2",
+    "glutin",
+    "glutin-winit",
+    "image",
+    "jpeg2k",
+    "libloading",
+    "rfd",
+    "webbrowser",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:cfg_aliases",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:cgl",
+   "version": "0.3.2",
+   "license": "MIT / Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:clipboard-win",
+   "version": "5.4.3",
+   "license": "BSL-1.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:color",
+   "version": "0.3.3",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:color_quant",
+   "version": "1.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:combine",
+   "version": "4.6.9",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:concurrent-queue",
+   "version": "2.5.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:core-foundation",
+   "version": "0.9.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:core-foundation-sys",
+   "version": "0.8.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:core-graphics",
+   "version": "0.23.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:core-graphics-types",
+   "version": "0.1.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:crc32fast",
+   "version": "1.5.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "flate2",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:crossbeam-utils",
+   "version": "0.8.23",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:crunchy",
+   "version": "0.2.4",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:cursor-icon",
+   "version": "1.2.0",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:dispatch",
+   "version": "0.2.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:dispatch2",
+   "version": "0.3.1",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "objc2-app-kit",
+    "objc2-core-foundation",
+    "objc2-core-graphics",
+    "objc2-foundation",
+    "objc2-image-io",
+    "objc2-uniform-type-identifiers",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:displaydoc",
+   "version": "0.2.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:dlib",
+   "version": "0.5.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:document-features",
+   "version": "0.2.12",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe"
+   ]
+  },
+  {
+   "id": "cargo:downcast-rs",
+   "version": "1.2.1",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:dpi",
+   "version": "0.1.2",
+   "license": "Apache-2.0 AND MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:ecolor",
+   "version": "0.37.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:egui_glow",
+   "version": "0.37.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe"
+   ]
+  },
+  {
+   "id": "cargo:either",
+   "version": "1.19.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:emath",
+   "version": "0.37.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:epaint",
+   "version": "0.37.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:epaint_default_fonts",
+   "version": "0.37.0",
+   "license": "(MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:equivalent",
+   "version": "1.0.3",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:errno",
+   "version": "0.3.14",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "rustix",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:error-code",
+   "version": "3.4.0",
+   "license": "BSL-1.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:euclid",
+   "version": "0.22.14",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:exr",
+   "version": "1.74.3",
+   "license": "BSD-3-Clause",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:fax",
+   "version": "0.2.7",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:fdeflate",
+   "version": "0.3.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:fearless_simd",
+   "version": "0.4.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:find-msvc-tools",
+   "version": "0.1.15",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:foldhash",
+   "version": "0.2.0",
+   "license": "Zlib",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:font-types",
+   "version": "0.12.7",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:foreign-types",
+   "version": "0.5.0",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:foreign-types-macros",
+   "version": "0.2.4",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:foreign-types-shared",
+   "version": "0.3.1",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:form_urlencoded",
+   "version": "1.2.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:futures-core",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:futures-task",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:futures-util",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:gethostname",
+   "version": "1.1.0",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:getrandom",
+   "version": "0.4.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:gif",
+   "version": "0.14.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:gl_generator",
+   "version": "0.14.0",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:glifo",
+   "version": "0.3.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:glow",
+   "version": "0.17.0",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "kind": "runtime",
+   "via": [
+    "eframe"
+   ]
+  },
+  {
+   "id": "cargo:glutin_egl_sys",
+   "version": "0.7.1",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:glutin_glx_sys",
+   "version": "0.6.1",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:glutin_wgl_sys",
+   "version": "0.6.1",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:guillotiere",
+   "version": "0.7.0",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:half",
+   "version": "2.7.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:harfrust",
+   "version": "0.12.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:hashbrown",
+   "version": "0.17.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:hermit-abi",
+   "version": "0.5.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:icu_collections",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:icu_locale_core",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:icu_normalizer",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:icu_normalizer_data",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:icu_properties",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:icu_properties_data",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:icu_provider",
+   "version": "2.4.0",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:idna",
+   "version": "1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:idna_adapter",
+   "version": "1.2.2",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:image-webp",
+   "version": "0.2.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:indexmap",
+   "version": "2.14.2",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:itertools",
+   "version": "0.15.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:itoa",
+   "version": "1.0.19",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "serde_json"
+   ]
+  },
+  {
+   "id": "cargo:jni",
+   "version": "0.22.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:jni-macros",
+   "version": "0.22.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:jni-sys",
+   "version": "0.3.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:jni-sys",
+   "version": "0.4.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:jni-sys-macros",
+   "version": "0.4.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:jobserver",
+   "version": "0.1.35",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:js-sys",
+   "version": "0.3.107",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:khronos_api",
+   "version": "3.1.0",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:kurbo",
+   "version": "0.13.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:lebe",
+   "version": "0.5.3",
+   "license": "BSD-3-Clause",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:libc",
+   "version": "0.2.191",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "objc2-app-kit",
+    "objc2-core-foundation",
+    "objc2-core-graphics",
+    "objc2-foundation",
+    "objc2-image-io",
+    "objc2-uniform-type-identifiers",
+    "rfd",
+    "rustix",
+    "webbrowser",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:libredox",
+   "version": "0.1.25",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:linebender_resource_handle",
+   "version": "0.1.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:linux-raw-sys",
+   "version": "0.12.1",
+   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "rustix",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:linux-raw-sys",
+   "version": "0.4.15",
+   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:litemap",
+   "version": "0.8.3",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:litrs",
+   "version": "1.0.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe"
+   ]
+  },
+  {
+   "id": "cargo:lock_api",
+   "version": "0.4.14",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:log",
+   "version": "0.4.35",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "jpeg2k",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:memchr",
+   "version": "2.8.3",
+   "license": "Unlicense OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "quick-xml",
+    "serde_json",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:memmap2",
+   "version": "0.9.12",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:miniz_oxide",
+   "version": "0.8.9",
+   "license": "MIT OR Zlib OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:miniz_oxide",
+   "version": "0.9.1",
+   "license": "MIT OR Zlib OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "flate2",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:multiversion",
+   "version": "0.8.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:multiversion-macros",
+   "version": "0.8.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:mutate_once",
+   "version": "0.1.2",
+   "license": "BSD-2-Clause",
+   "kind": "runtime",
+   "via": [
+    "kamadak-exif"
+   ]
+  },
+  {
+   "id": "cargo:ndk",
+   "version": "0.9.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:ndk-context",
+   "version": "0.1.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:ndk-sys",
+   "version": "0.6.0+11769913",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:nohash-hasher",
+   "version": "0.2.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:num-traits",
+   "version": "0.2.19",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "image",
+    "jpeg2k",
+    "moxcms"
+   ]
+  },
+  {
+   "id": "cargo:num_enum",
+   "version": "0.7.6",
+   "license": "BSD-3-Clause OR MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:num_enum_derive",
+   "version": "0.7.6",
+   "license": "BSD-3-Clause OR MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc-sys",
+   "version": "0.3.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2",
+   "version": "0.5.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-app-kit",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-cloud-kit",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-contacts",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-core-data",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-core-image",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-core-location",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-encode",
+   "version": "4.1.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "block2",
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "objc2",
+    "objc2-app-kit",
+    "objc2-core-foundation",
+    "objc2-core-graphics",
+    "objc2-foundation",
+    "objc2-image-io",
+    "objc2-uniform-type-identifiers",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:objc2-foundation",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-io-surface",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "objc2-app-kit",
+    "objc2-core-graphics",
+    "objc2-image-io",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:objc2-link-presentation",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-metal",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-quartz-core",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-symbols",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-ui-kit",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-ui-kit",
+   "version": "0.3.2",
+   "license": "Zlib OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-uniform-type-identifiers",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:objc2-user-notifications",
+   "version": "0.2.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:once_cell",
+   "version": "1.21.4",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:openjp2",
+   "version": "0.6.1",
+   "license": "BSD-2-Clause",
+   "kind": "runtime",
+   "via": [
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:orbclient",
+   "version": "0.3.55",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:parking_lot",
+   "version": "0.12.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:parking_lot_core",
+   "version": "0.9.12",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:peniko",
+   "version": "0.6.1",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:percent-encoding",
+   "version": "2.3.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:pin-project",
+   "version": "1.1.13",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:pin-project-internal",
+   "version": "1.1.13",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:pin-project-lite",
+   "version": "0.2.17",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:pkg-config",
+   "version": "0.3.34",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:plain",
+   "version": "0.2.3",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:png",
+   "version": "0.18.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:polling",
+   "version": "3.11.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:pollster",
+   "version": "1.0.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "rfd"
+   ]
+  },
+  {
+   "id": "cargo:polycool",
+   "version": "0.4.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:potential_utf",
+   "version": "0.1.6",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:proc-macro-crate",
+   "version": "3.5.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:proc-macro2",
+   "version": "1.0.107",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "image",
+    "jpeg2k",
+    "psd",
+    "rfd",
+    "serde",
+    "serde_json",
+    "webbrowser",
+    "windows"
+   ]
+  },
+  {
+   "id": "cargo:profiling",
+   "version": "1.0.18",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:pxfm",
+   "version": "0.1.30",
+   "license": "BSD-3-Clause OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k",
+    "moxcms"
+   ]
+  },
+  {
+   "id": "cargo:qoi",
+   "version": "0.4.1",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:quick-error",
+   "version": "2.0.1",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:quote",
+   "version": "1.0.47",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "image",
+    "jpeg2k",
+    "psd",
+    "rfd",
+    "serde",
+    "serde_json",
+    "webbrowser",
+    "windows"
+   ]
+  },
+  {
+   "id": "cargo:r-efi",
+   "version": "6.0.0",
+   "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:read-fonts",
+   "version": "0.41.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:redox_syscall",
+   "version": "0.4.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:redox_syscall",
+   "version": "0.5.18",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:redox_syscall",
+   "version": "0.9.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:rustc_version",
+   "version": "0.4.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:rustix",
+   "version": "0.38.44",
+   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:rustversion",
+   "version": "1.0.23",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:same-file",
+   "version": "1.0.6",
+   "license": "Unlicense/MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:scoped-tls",
+   "version": "1.0.1",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:scopeguard",
+   "version": "1.2.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:self_cell",
+   "version": "1.3.0",
+   "license": "Apache-2.0 OR GPL-2.0-only",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:semver",
+   "version": "1.0.28",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:send_wrapper",
+   "version": "0.6.0",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe"
+   ]
+  },
+  {
+   "id": "cargo:serde_core",
+   "version": "1.0.229",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "serde",
+    "serde_json",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:serde_derive",
+   "version": "1.0.229",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "serde",
+    "serde_json",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:shlex",
+   "version": "2.0.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:simd-adler32",
+   "version": "0.3.10",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "flate2",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:simd_cesu8",
+   "version": "1.2.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:simdutf8",
+   "version": "0.1.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:skrifa",
+   "version": "0.44.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:slab",
+   "version": "0.4.12",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:slotmap",
+   "version": "1.1.1",
+   "license": "Zlib",
+   "kind": "runtime",
+   "via": [
+    "eframe"
+   ]
+  },
+  {
+   "id": "cargo:smallvec",
+   "version": "1.16.5",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "image",
+    "jpeg2k",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:smithay-client-toolkit",
+   "version": "0.20.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:smithay-clipboard",
+   "version": "0.7.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:smol_str",
+   "version": "0.2.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:sprintf",
+   "version": "0.1.4",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:stable_deref_trait",
+   "version": "1.2.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:static_assertions",
+   "version": "1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe"
+   ]
+  },
+  {
+   "id": "cargo:syn",
+   "version": "2.0.119",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "image",
+    "jpeg2k",
+    "psd",
+    "webbrowser",
+    "windows"
+   ]
+  },
+  {
+   "id": "cargo:syn",
+   "version": "3.0.10",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "image",
+    "jpeg2k",
+    "rfd",
+    "serde",
+    "serde_json",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:synstructure",
+   "version": "0.14.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:target-features",
+   "version": "0.1.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:thiserror",
+   "version": "1.0.69",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "jpeg2k",
+    "psd"
+   ]
+  },
+  {
+   "id": "cargo:thiserror",
+   "version": "2.0.21",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:thiserror-impl",
+   "version": "1.0.69",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "jpeg2k",
+    "psd"
+   ]
+  },
+  {
+   "id": "cargo:thiserror-impl",
+   "version": "2.0.21",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:tiff",
+   "version": "0.11.3",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:tinystr",
+   "version": "0.8.5",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:tokio",
+   "version": "1.54.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "rfd"
+   ]
+  },
+  {
+   "id": "cargo:toml_datetime",
+   "version": "1.1.3+spec-1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:toml_edit",
+   "version": "0.25.19+spec-1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:toml_parser",
+   "version": "1.1.5+spec-1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:tracing",
+   "version": "0.1.44",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:tracing-core",
+   "version": "0.1.36",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:unicode-general-category",
+   "version": "1.1.0",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:unicode-ident",
+   "version": "1.0.27",
+   "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "image",
+    "jpeg2k",
+    "psd",
+    "rfd",
+    "serde",
+    "serde_json",
+    "webbrowser",
+    "windows"
+   ]
+  },
+  {
+   "id": "cargo:unicode-properties",
+   "version": "0.1.5",
+   "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:unicode-segmentation",
+   "version": "1.13.3",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:url",
+   "version": "2.5.8",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:utf8_iter",
+   "version": "1.1.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:utf_types",
+   "version": "1.0.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:uuid",
+   "version": "1.29.3",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:vello_common",
+   "version": "0.2.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:vello_cpu",
+   "version": "0.2.0",
+   "license": "Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:version_check",
+   "version": "0.9.5",
+   "license": "MIT/Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:walkdir",
+   "version": "2.5.0",
+   "license": "Unlicense/MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:wasm-bindgen",
+   "version": "0.2.130",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:wasm-bindgen-futures",
+   "version": "0.4.80",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "rfd"
+   ]
+  },
+  {
+   "id": "cargo:wasm-bindgen-macro",
+   "version": "0.2.130",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:wasm-bindgen-macro-support",
+   "version": "0.2.130",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:wasm-bindgen-shared",
+   "version": "0.2.130",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:wayland-backend",
+   "version": "0.3.17",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:wayland-client",
+   "version": "0.31.15",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:wayland-csd-frame",
+   "version": "0.3.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:wayland-cursor",
+   "version": "0.31.14",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:wayland-protocols",
+   "version": "0.32.13",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:wayland-protocols-experimental",
+   "version": "20250721.0.1",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:wayland-protocols-misc",
+   "version": "0.3.12",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:wayland-protocols-wlr",
+   "version": "0.3.12",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:wayland-scanner",
+   "version": "0.31.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:wayland-sys",
+   "version": "0.31.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:web-sys",
+   "version": "0.3.107",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:web-time",
+   "version": "1.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:weezl",
+   "version": "0.1.12",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:winapi-util",
+   "version": "0.1.11",
+   "license": "Unlicense OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:windows-core",
+   "version": "0.58.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "windows"
+   ]
+  },
+  {
+   "id": "cargo:windows-implement",
+   "version": "0.58.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "windows"
+   ]
+  },
+  {
+   "id": "cargo:windows-interface",
+   "version": "0.58.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "windows"
+   ]
+  },
+  {
+   "id": "cargo:windows-link",
+   "version": "0.2.1",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "rustix",
+    "webbrowser",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:windows-result",
+   "version": "0.2.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "windows"
+   ]
+  },
+  {
+   "id": "cargo:windows-strings",
+   "version": "0.1.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "windows"
+   ]
+  },
+  {
+   "id": "cargo:windows-sys",
+   "version": "0.52.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:windows-sys",
+   "version": "0.59.0",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:windows-sys",
+   "version": "0.61.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "rfd",
+    "rustix",
+    "webbrowser",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:windows-targets",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "libloading",
+    "windows",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:windows_aarch64_gnullvm",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "libloading",
+    "windows",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:windows_aarch64_msvc",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "libloading",
+    "windows",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:windows_i686_gnu",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "libloading",
+    "windows",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:windows_i686_gnullvm",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "libloading",
+    "windows",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:windows_i686_msvc",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "libloading",
+    "windows",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:windows_x86_64_gnu",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "libloading",
+    "windows",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:windows_x86_64_gnullvm",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "libloading",
+    "windows",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:windows_x86_64_msvc",
+   "version": "0.52.6",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit",
+    "libloading",
+    "windows",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:winit",
+   "version": "0.30.13",
+   "license": "Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:winnow",
+   "version": "1.0.5",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:writeable",
+   "version": "0.6.4",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:x11-dl",
+   "version": "2.21.0",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:x11rb-protocol",
+   "version": "0.13.2",
+   "license": "MIT OR Apache-2.0",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit",
+    "x11rb"
+   ]
+  },
+  {
+   "id": "cargo:xcursor",
+   "version": "0.3.11",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit"
+   ]
+  },
+  {
+   "id": "cargo:xkbcommon-dl",
+   "version": "0.4.2",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:xkeysym",
+   "version": "0.2.1",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:xml-rs",
+   "version": "0.8.29",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "glutin",
+    "glutin-winit"
+   ]
+  },
+  {
+   "id": "cargo:yoke",
+   "version": "0.8.4",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:yoke-derive",
+   "version": "0.8.4",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:zerocopy",
+   "version": "0.8.63",
+   "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:zerocopy-derive",
+   "version": "0.8.63",
+   "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:zerofrom",
+   "version": "0.1.8",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:zerofrom-derive",
+   "version": "0.1.8",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:zerotrie",
+   "version": "0.2.5",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:zerovec",
+   "version": "0.11.9",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:zerovec-derive",
+   "version": "0.11.7",
+   "license": "Unicode-3.0",
+   "kind": "runtime",
+   "via": [
+    "webbrowser"
+   ]
+  },
+  {
+   "id": "cargo:zlib-rs",
+   "version": "0.6.8",
+   "license": "Zlib",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "flate2",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:zmij",
+   "version": "1.0.23",
+   "license": "MIT",
+   "kind": "runtime",
+   "via": [
+    "serde_json"
+   ]
+  },
+  {
+   "id": "cargo:zune-core",
+   "version": "0.5.3",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:zune-inflate",
+   "version": "0.2.54",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  },
+  {
+   "id": "cargo:zune-jpeg",
+   "version": "0.5.15",
+   "license": "MIT OR Apache-2.0 OR Zlib",
+   "kind": "runtime",
+   "via": [
+    "eframe",
+    "egui-winit",
+    "image",
+    "jpeg2k"
+   ]
+  }
+ ]
+}

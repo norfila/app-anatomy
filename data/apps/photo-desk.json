@@ -1,0 +1,367 @@
+{
+  "id": "photo-desk",
+  "name": "Photo Desk",
+  "summary": {
+    "en": "Photo viewer for looking through and sorting photos",
+    "de": "Fotobetrachter zum Durchsehen und Sortieren von Fotos"
+  },
+  "repo": "../desktop-apps/photo-desk",
+  "version_from": "rust-viewer/Cargo.toml",
+  "offline": false,
+  "overrides": {
+    "serde": {
+      "use": {
+        "en": "Settings, presets and the review index",
+        "de": "Einstellungen, Vorlagen und der Bewertungsindex"
+      }
+    },
+    "quick-xml": {
+      "use": {
+        "en": "Ratings, flags and keywords in XMP",
+        "de": "Bewertungen, Markierungen und Stichwörter in XMP"
+      }
+    },
+    "flate2": {
+      "use": {
+        "en": "Packed text in PNG files",
+        "de": "Gepackte Texte in PNG-Dateien"
+      }
+    },
+    "libloading": {
+      "use": {
+        "en": "Loads LibRaw and libheif",
+        "de": "Lädt LibRaw und libheif"
+      }
+    },
+    "x11rb": {
+      "use": {
+        "en": "Finds out which monitors are connected",
+        "de": "Stellt fest, welche Bildschirme angeschlossen sind"
+      }
+    },
+    "webbrowser": {
+      "use": {
+        "en": "Opens the link to the map makers",
+        "de": "Öffnet den Link zu den Kartenanbietern"
+      }
+    }
+  },
+  "extras": [
+    {
+      "id": "libraw",
+      "name": "LibRaw",
+      "function": "media",
+      "license": "LGPL-2.1 OR CDDL-1.0",
+      "use": {
+        "en": "Reads RAW files of cameras",
+        "de": "Liest RAW-Dateien von Kameras"
+      },
+      "language": "native",
+      "version": "0.22.2",
+      "url": "https://www.libraw.org",
+      "note": {
+        "en": "Taken from rawpy 0.28.0 on Windows, built from source for macOS and Linux.",
+        "de": "Unter Windows aus rawpy 0.28.0, für macOS und Linux selbst gebaut."
+      },
+      "packages": [
+        "file:raw_r"
+      ]
+    },
+    {
+      "id": "libjpeg-turbo",
+      "name": "libjpeg-turbo",
+      "function": "media",
+      "license": "IJG AND BSD-3-Clause",
+      "use": {
+        "en": "Lossy DNG files and previews in RAW files, inside LibRaw",
+        "de": "Verlustbehaftete DNG-Dateien und Vorschauen in RAW-Dateien, in LibRaw enthalten"
+      },
+      "language": "native",
+      "version": "3.2.2",
+      "systems": [
+        "macos",
+        "linux"
+      ],
+      "url": "https://libjpeg-turbo.org"
+    },
+    {
+      "id": "libheif",
+      "name": "libheif",
+      "function": "media",
+      "license": "LGPL-3.0",
+      "use": {
+        "en": "Reads HEIC and AVIF files",
+        "de": "Liest HEIC- und AVIF-Dateien"
+      },
+      "language": "native",
+      "url": "https://github.com/strukturag/libheif",
+      "variants": [
+        {
+          "system": "windows",
+          "version": "pillow-heif 1.8.1"
+        },
+        {
+          "system": "linux",
+          "version": {
+            "en": "the system's own",
+            "de": "die des Systems"
+          }
+        }
+      ],
+      "packages": [
+        "file:heif"
+      ]
+    },
+    {
+      "id": "libde265",
+      "name": "libde265",
+      "function": "media",
+      "license": "LGPL-3.0",
+      "use": {
+        "en": "Decodes HEVC for libheif",
+        "de": "Entschlüsselt HEVC für libheif"
+      },
+      "language": "native",
+      "version": "pillow-heif 1.8.1",
+      "systems": [
+        "windows"
+      ],
+      "url": "https://github.com/strukturag/libde265",
+      "packages": [
+        "file:de265*"
+      ]
+    },
+    {
+      "id": "x265",
+      "name": "x265",
+      "function": "media",
+      "license": "GPL-2.0",
+      "use": {
+        "en": "Comes with the libheif file, not used for reading",
+        "de": "Liegt der libheif-Datei bei, wird zum Lesen nicht benutzt"
+      },
+      "language": "native",
+      "version": "pillow-heif 1.8.1",
+      "systems": [
+        "windows"
+      ],
+      "packages": [
+        "file:x265*"
+      ]
+    },
+    {
+      "id": "mingw-runtime",
+      "name": "MinGW-w64 runtime",
+      "function": "system",
+      "license": "GPL-3.0 WITH GCC-exception-3.1",
+      "use": {
+        "en": "Base files that libheif needs",
+        "de": "Grunddateien, die libheif braucht"
+      },
+      "language": "native",
+      "version": "pillow-heif 1.8.1",
+      "systems": [
+        "windows"
+      ],
+      "note": {
+        "en": "The exception allows use in programs under any license. Parts are MIT or BSD.",
+        "de": "Die Ausnahme erlaubt die Nutzung in Programmen mit beliebiger Lizenz. Teile stehen unter MIT oder BSD."
+      },
+      "packages": [
+        "file:gcc_s*",
+        "file:stdc++*",
+        "file:winpthread*"
+      ]
+    },
+    {
+      "id": "vc-runtime",
+      "name": "Visual C++ runtime",
+      "function": "system",
+      "license": "Microsoft redistributable license",
+      "use": {
+        "en": "Base files that LibRaw needs",
+        "de": "Grunddateien, die LibRaw braucht"
+      },
+      "language": "native",
+      "version": "14.x",
+      "systems": [
+        "windows"
+      ],
+      "license_group": "special",
+      "packages": [
+        "file:msvcp*",
+        "file:vcomp*",
+        "file:vcruntime*"
+      ]
+    },
+    {
+      "id": "libcurl",
+      "name": "libcurl",
+      "function": "online",
+      "license": "curl",
+      "use": {
+        "en": "Fetches map images from the web",
+        "de": "Holt Kartenbilder aus dem Internet"
+      },
+      "language": "native",
+      "version": {
+        "en": "the system's own",
+        "de": "die des Systems"
+      },
+      "systems": [
+        "linux"
+      ],
+      "url": "https://curl.se/libcurl/"
+    },
+    {
+      "id": "egui-fonts",
+      "name": "egui default fonts",
+      "function": "assets",
+      "license": "Ubuntu-font-1.0 AND MIT AND OFL-1.1",
+      "use": {
+        "en": "Fonts of the interface: Ubuntu Light, Hack, Noto Emoji and icons",
+        "de": "Schriften der Oberfläche: Ubuntu Light, Hack, Noto Emoji und Symbole"
+      },
+      "version": "0.37.0"
+    },
+    {
+      "id": "tabler-icons",
+      "name": "Tabler Icons",
+      "function": "assets",
+      "license": "MIT",
+      "use": {
+        "en": "Icons",
+        "de": "Icons"
+      },
+      "version": "3.56.0",
+      "url": "https://tabler.io/icons",
+      "packages": [
+        "file:tabler-icons"
+      ]
+    },
+    {
+      "id": "natural-earth",
+      "name": "Natural Earth",
+      "function": "assets",
+      "license": "Public domain",
+      "use": {
+        "en": "Country outlines for the built-in offline map",
+        "de": "Ländergrenzen für die eingebaute Offline-Karte"
+      },
+      "url": "https://www.naturalearthdata.com"
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "function": "online",
+      "license": "ODbL, tile usage policy",
+      "use": {
+        "en": "Street map, only if switched on",
+        "de": "Straßenkarte, nur wenn eingeschaltet"
+      },
+      "license_group": "special",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "sentinel-2",
+      "name": "Sentinel-2 cloudless by EOX",
+      "function": "online",
+      "license": "CC BY-NC-SA 4.0",
+      "use": {
+        "en": "Satellite map, only if switched on",
+        "de": "Satellitenkarte, nur wenn eingeschaltet"
+      },
+      "version": "2024",
+      "license_group": "special",
+      "url": "https://s2maps.eu",
+      "note": {
+        "en": "Non-commercial use only.",
+        "de": "Nur für nicht kommerzielle Nutzung."
+      }
+    },
+    {
+      "id": "rust-toolchain",
+      "name": "Rust",
+      "language": "rust",
+      "function": "build",
+      "license": "MIT OR Apache-2.0",
+      "url": "https://www.rust-lang.org",
+      "use": {
+        "en": "Compiler, package manager and tests",
+        "de": "Compiler, Paketverwaltung und Tests"
+      },
+      "version": "1.100.0"
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "function": "build",
+      "license": "MIT",
+      "use": {
+        "en": "Puts icon and app details into the Windows program",
+        "de": "Setzt Symbol und Programmdaten in das Windows-Programm ein"
+      },
+      "version": "0.17.1",
+      "url": "https://ziglang.org"
+    },
+    {
+      "id": "inno-setup",
+      "name": "Inno Setup",
+      "function": "build",
+      "license": "Inno Setup License",
+      "use": {
+        "en": "Makes the Windows installer",
+        "de": "Erstellt die Installationsdatei für Windows"
+      },
+      "version": "6.7.1",
+      "license_group": "special",
+      "url": "https://jrsoftware.org/isinfo.php"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "function": "build",
+      "license": "PSF-2.0",
+      "use": {
+        "en": "Scripts for packages, LibRaw and the map",
+        "de": "Skripte für Pakete, LibRaw und die Karte"
+      },
+      "language": "python",
+      "version": "3"
+    },
+    {
+      "id": "fonttools",
+      "name": "fontTools",
+      "function": "build",
+      "license": "MIT",
+      "use": {
+        "en": "Cuts the icon font down to the icons in use",
+        "de": "Kürzt die Icon-Schrift auf die benutzten Icons"
+      },
+      "language": "python",
+      "version": "4.62.1"
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions",
+      "function": "build",
+      "license": "MIT",
+      "use": {
+        "en": "Get the code and hand files on during the build on GitHub",
+        "de": "Holen den Code und reichen Dateien beim Bauen auf GitHub weiter"
+      },
+      "version": "checkout 7.0.1, upload 7.0.2, download 8.0.2"
+    },
+    {
+      "id": "apple-container",
+      "name": "Apple container",
+      "version": "1.8.0",
+      "function": "build",
+      "license": "Apache-2.0",
+      "use": {
+        "en": "Builds the Linux packages on a Mac",
+        "de": "Baut die Linux-Pakete auf dem Mac"
+      }
+    }
+  ]
+}

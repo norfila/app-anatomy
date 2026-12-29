@@ -1,0 +1,202 @@
+{
+  "id": "song-player",
+  "name": "Song Player",
+  "summary": {
+    "en": "Player for your own music collection",
+    "de": "Player für die eigene Musiksammlung"
+  },
+  "repo": "../desktop-apps/song-player",
+  "version_from": "package.json",
+  "offline": true,
+  "overrides": {
+    "serde": {
+      "use": {
+        "en": "Settings and exports",
+        "de": "Einstellungen und Exporte"
+      }
+    },
+    "rusqlite": {
+      "use": {
+        "en": "Library, playlists and listening history, with SQLite built in",
+        "de": "Bibliothek, Playlists und Hörverlauf, mit eingebautem SQLite"
+      }
+    },
+    "uuid": {
+      "use": {
+        "en": "Ids for tracks, playlists and queues",
+        "de": "Kennungen für Titel, Playlists und Warteschlangen"
+      }
+    },
+    "libloading": {
+      "use": {
+        "en": "Loads libmpv",
+        "de": "Lädt libmpv"
+      }
+    },
+    "libc": {
+      "use": {
+        "en": "Number format for libmpv",
+        "de": "Zahlenformat für libmpv"
+      }
+    },
+    "notify": {
+      "use": {
+        "en": "Notices new and changed music files",
+        "de": "Bemerkt neue und geänderte Musikdateien"
+      }
+    },
+    "walkdir": {
+      "use": {
+        "en": "Goes through the music folders",
+        "de": "Durchläuft die Musikordner"
+      }
+    },
+    "tauri-global-shortcut": {
+      "use": {
+        "en": "Quick search from other programs",
+        "de": "Schnellsuche aus anderen Programmen"
+      }
+    }
+  },
+  "extras": [
+    {
+      "id": "libmpv",
+      "name": "libmpv",
+      "function": "media",
+      "license": "",
+      "use": {
+        "en": "Plays the music",
+        "de": "Spielt die Musik ab"
+      },
+      "language": "native",
+      "url": "https://mpv.io",
+      "variants": [
+        {
+          "system": "windows",
+          "version": "20261111",
+          "license": "GPL-2.0-or-later"
+        },
+        {
+          "system": "macos",
+          "version": "0.36.0",
+          "license": "LGPL-2.1-or-later"
+        },
+        {
+          "system": "linux",
+          "version": {
+            "en": "the system's own",
+            "de": "die des Systems"
+          },
+          "license": {
+            "en": "as in the system",
+            "de": "wie im System"
+          }
+        }
+      ],
+      "license_group": "copyleft",
+      "packages": [
+        "file:mpv"
+      ]
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "function": "media",
+      "license": "",
+      "use": {
+        "en": "Loudness, waveform and export in the audio editor",
+        "de": "Lautstärke, Wellenform und Export im Audio-Editor"
+      },
+      "language": "native",
+      "url": "https://ffmpeg.org",
+      "variants": [
+        {
+          "system": "windows",
+          "version": "9.0.2",
+          "license": "GPL-3.0"
+        },
+        {
+          "system": "macos",
+          "version": "6.1.7",
+          "license": "LGPL-2.1-or-later"
+        },
+        {
+          "system": "linux",
+          "version": {
+            "en": "the system's own",
+            "de": "die des Systems"
+          },
+          "license": {
+            "en": "as in the system",
+            "de": "wie im System"
+          }
+        }
+      ],
+      "license_group": "copyleft"
+    },
+    {
+      "id": "gsttauriasset",
+      "name": "libgsttauriasset",
+      "function": "media",
+      "license": "MIT OR Apache-2.0",
+      "use": {
+        "en": "Sound of the preview in the audio editor",
+        "de": "Ton der Vorschau im Audio-Editor"
+      },
+      "language": "native",
+      "version": "0.0.2",
+      "systems": [
+        "linux"
+      ]
+    },
+    {
+      "id": "rust-toolchain",
+      "name": "Rust",
+      "language": "rust",
+      "function": "build",
+      "license": "MIT OR Apache-2.0",
+      "url": "https://www.rust-lang.org",
+      "use": {
+        "en": "Compiler, package manager and tests",
+        "de": "Compiler, Paketverwaltung und Tests"
+      },
+      "version": "1.100.1"
+    },
+    {
+      "id": "nsis",
+      "name": "NSIS",
+      "function": "build",
+      "license": "Zlib",
+      "use": {
+        "en": "Makes the Windows installer",
+        "de": "Erstellt die Installationsdatei für Windows"
+      },
+      "url": "https://nsis.sourceforge.io"
+    },
+    {
+      "id": "meson",
+      "name": "Meson, Ninja, pkgconf",
+      "function": "build",
+      "license": "Apache-2.0 AND MIT",
+      "use": {
+        "en": "Build libmpv for macOS",
+        "de": "Bauen libmpv für macOS"
+      },
+      "version": "1.13.1, 1.13.2, 3.0.7",
+      "systems": [
+        "macos"
+      ]
+    },
+    {
+      "id": "apple-container",
+      "name": "Apple container",
+      "version": "1.8.0",
+      "function": "build",
+      "license": "Apache-2.0",
+      "use": {
+        "en": "Builds the Linux packages on a Mac",
+        "de": "Baut die Linux-Pakete auf dem Mac"
+      }
+    }
+  ]
+}
