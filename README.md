@@ -2,6 +2,8 @@
 
 Shows what an app is made of: every library, native part, font and online service, with version, license and purpose. Each app gets the same page, grouped by function, language or license.
 
+![Example: the libraries in Song Player, grouped by what they are for, with versions and marks for language and license](docs/example.png)
+
 Runs on macOS, Windows and Linux with Python 3.11 or newer. There is nothing to install, and the apps' folders are only read: `src/guard.py` refuses any writing outside this tool's own `data/apps/`, `data/scans/` and `out/`, and any connection to the internet. Only `lookup` goes online, and only when you start it; it may write only its own list of answers, `data/known.json`. On Windows write `py` instead of `python3`.
 
 ## Two ways to use it
@@ -139,6 +141,7 @@ settings.json        languages, copyright name, look of the website part
 data/                what it knows
 src/                 the program
 tests/
+docs/                the picture in this file
 out/                 what it makes
 ```
 
